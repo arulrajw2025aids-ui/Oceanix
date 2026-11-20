@@ -1,0 +1,1402 @@
+[
+  {
+    "vessel_id": "VES-IN-OD-001",
+    "name": "Ocean Vessel 1",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 19.5351,
+      "longitude": 86.8407
+    },
+    "speed_knots": 14.7,
+    "heading_deg": 306.5,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-002",
+    "name": "Ocean Vessel 2",
+    "type": "Longliner",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 17.5384,
+      "longitude": 83.4005
+    },
+    "speed_knots": 3.4,
+    "heading_deg": 27.5,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-AN-003",
+    "name": "Ocean Vessel 3",
+    "type": "Gillnetter",
+    "port_of_origin": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "coordinates": {
+      "latitude": 11.0989,
+      "longitude": 93.2863
+    },
+    "speed_knots": 14.5,
+    "heading_deg": 332.5,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-OD-004",
+    "name": "Ocean Vessel 4",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.5211,
+      "longitude": 87.0577
+    },
+    "speed_knots": 1,
+    "heading_deg": 79.8,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-TA-005",
+    "name": "Ocean Vessel 5",
+    "type": "Longliner",
+    "port_of_origin": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.4888,
+      "longitude": 80.4015
+    },
+    "speed_knots": 2.9,
+    "heading_deg": 313.4,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KA-006",
+    "name": "Ocean Vessel 6",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.8659,
+      "longitude": 74.0062
+    },
+    "speed_knots": 16.4,
+    "heading_deg": 288.8,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-007",
+    "name": "Ocean Vessel 7",
+    "type": "Longliner",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.1568,
+      "longitude": 79.9241
+    },
+    "speed_knots": 5.1,
+    "heading_deg": 192.2,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KE-008",
+    "name": "Ocean Vessel 8",
+    "type": "Purse Seiner",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 10.2437,
+      "longitude": 76.0733
+    },
+    "speed_knots": 10,
+    "heading_deg": 102.7,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-OD-009",
+    "name": "Ocean Vessel 9",
+    "type": "Gillnetter",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 19.8522,
+      "longitude": 86.1174
+    },
+    "speed_knots": 11.1,
+    "heading_deg": 14.5,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-MA-010",
+    "name": "Ocean Vessel 10",
+    "type": "Longliner",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 16.3366,
+      "longitude": 72.8618
+    },
+    "speed_knots": 15.9,
+    "heading_deg": 40.6,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-AN-011",
+    "name": "Ocean Vessel 11",
+    "type": "Gillnetter",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 17.4184,
+      "longitude": 84.2636
+    },
+    "speed_knots": 4,
+    "heading_deg": 116,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-KE-012",
+    "name": "Ocean Vessel 12",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.4219,
+      "longitude": 76.0267
+    },
+    "speed_knots": 6.3,
+    "heading_deg": 218,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-013",
+    "name": "Ocean Vessel 13",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 9.0806,
+      "longitude": 78.1368
+    },
+    "speed_knots": 11.7,
+    "heading_deg": 134.1,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-GU-014",
+    "name": "Ocean Vessel 14",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 20.8689,
+      "longitude": 69.9853
+    },
+    "speed_knots": 1.7,
+    "heading_deg": 88.6,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-015",
+    "name": "Ocean Vessel 15",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "coordinates": {
+      "latitude": 11.9454,
+      "longitude": 93.0475
+    },
+    "speed_knots": 7.8,
+    "heading_deg": 128.6,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-KA-016",
+    "name": "Ocean Vessel 16",
+    "type": "Purse Seiner",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 12.5236,
+      "longitude": 74.7768
+    },
+    "speed_knots": 10,
+    "heading_deg": 280.4,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-TA-017",
+    "name": "Ocean Vessel 17",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.5224,
+      "longitude": 80.4298
+    },
+    "speed_knots": 17.7,
+    "heading_deg": 72.2,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-AN-018",
+    "name": "Ocean Vessel 18",
+    "type": "Trawler",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 16.9857,
+      "longitude": 83.5177
+    },
+    "speed_knots": 13.1,
+    "heading_deg": 63.8,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-MA-019",
+    "name": "Ocean Vessel 19",
+    "type": "Gillnetter",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 17.6909,
+      "longitude": 72.5777
+    },
+    "speed_knots": 14.6,
+    "heading_deg": 341.9,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-MA-020",
+    "name": "Ocean Vessel 20",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 16.1584,
+      "longitude": 73.1653
+    },
+    "speed_knots": 16.5,
+    "heading_deg": 29.4,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-OD-021",
+    "name": "Ocean Vessel 21",
+    "type": "Trawler",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.7895,
+      "longitude": 86.6509
+    },
+    "speed_knots": 0.6,
+    "heading_deg": 217.6,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-022",
+    "name": "Ocean Vessel 22",
+    "type": "Trawler",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.4897,
+      "longitude": 79.9917
+    },
+    "speed_knots": 5.8,
+    "heading_deg": 273.2,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-023",
+    "name": "Ocean Vessel 23",
+    "type": "Longliner",
+    "port_of_origin": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "coordinates": {
+      "latitude": 12.6603,
+      "longitude": 92.6447
+    },
+    "speed_knots": 7.9,
+    "heading_deg": 127.9,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-024",
+    "name": "Ocean Vessel 24",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 17.9142,
+      "longitude": 84.0948
+    },
+    "speed_knots": 17.9,
+    "heading_deg": 124.8,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KA-025",
+    "name": "Ocean Vessel 25",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.6781,
+      "longitude": 74.4615
+    },
+    "speed_knots": 5.2,
+    "heading_deg": 16.3,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-GU-026",
+    "name": "Ocean Vessel 26",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 20.5899,
+      "longitude": 70.1906
+    },
+    "speed_knots": 14.7,
+    "heading_deg": 266.1,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-MA-027",
+    "name": "Ocean Vessel 27",
+    "type": "Purse Seiner",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 16.9002,
+      "longitude": 73.3376
+    },
+    "speed_knots": 14.9,
+    "heading_deg": 277.4,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-GU-028",
+    "name": "Ocean Vessel 28",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 21.1139,
+      "longitude": 70.2072
+    },
+    "speed_knots": 8,
+    "heading_deg": 54.4,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-OD-029",
+    "name": "Ocean Vessel 29",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.6696,
+      "longitude": 86.808
+    },
+    "speed_knots": 8.1,
+    "heading_deg": 263.5,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-TA-030",
+    "name": "Ocean Vessel 30",
+    "type": "Trawler",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.3724,
+      "longitude": 80.3693
+    },
+    "speed_knots": 12.3,
+    "heading_deg": 309.7,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-031",
+    "name": "Ocean Vessel 31",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 8.2423,
+      "longitude": 78.5422
+    },
+    "speed_knots": 5.4,
+    "heading_deg": 61.3,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-AN-032",
+    "name": "Ocean Vessel 32",
+    "type": "Purse Seiner",
+    "port_of_origin": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "coordinates": {
+      "latitude": 12.515,
+      "longitude": 92.1051
+    },
+    "speed_knots": 15.7,
+    "heading_deg": 117.9,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-GU-033",
+    "name": "Ocean Vessel 33",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 20.9736,
+      "longitude": 70.4174
+    },
+    "speed_knots": 10.1,
+    "heading_deg": 102.2,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-034",
+    "name": "Ocean Vessel 34",
+    "type": "Trawler",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 9.0801,
+      "longitude": 78.8503
+    },
+    "speed_knots": 16.8,
+    "heading_deg": 195.3,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-OD-035",
+    "name": "Ocean Vessel 35",
+    "type": "Longliner",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 19.966,
+      "longitude": 87.4385
+    },
+    "speed_knots": 15.5,
+    "heading_deg": 280,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-036",
+    "name": "Ocean Vessel 36",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 17.1004,
+      "longitude": 84.0932
+    },
+    "speed_knots": 12,
+    "heading_deg": 193.1,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KE-037",
+    "name": "Ocean Vessel 37",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.918,
+      "longitude": 75.5834
+    },
+    "speed_knots": 0.9,
+    "heading_deg": 193.4,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-038",
+    "name": "Ocean Vessel 38",
+    "type": "Longliner",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 17.2085,
+      "longitude": 83.6502
+    },
+    "speed_knots": 10.4,
+    "heading_deg": 6.8,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KA-039",
+    "name": "Ocean Vessel 39",
+    "type": "Purse Seiner",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.3448,
+      "longitude": 74.4921
+    },
+    "speed_knots": 14.4,
+    "heading_deg": 283.1,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-GU-040",
+    "name": "Ocean Vessel 40",
+    "type": "Purse Seiner",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 21.9123,
+      "longitude": 70.0212
+    },
+    "speed_knots": 14.1,
+    "heading_deg": 37.3,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KA-041",
+    "name": "Ocean Vessel 41",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 12.2232,
+      "longitude": 74.74
+    },
+    "speed_knots": 11.5,
+    "heading_deg": 300.6,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-042",
+    "name": "Ocean Vessel 42",
+    "type": "Gillnetter",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.4409,
+      "longitude": 80.0189
+    },
+    "speed_knots": 18,
+    "heading_deg": 41.5,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-043",
+    "name": "Ocean Vessel 43",
+    "type": "Gillnetter",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 8.9993,
+      "longitude": 78.508
+    },
+    "speed_knots": 10.5,
+    "heading_deg": 34.9,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-OD-044",
+    "name": "Ocean Vessel 44",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.9549,
+      "longitude": 86.2581
+    },
+    "speed_knots": 5.6,
+    "heading_deg": 40.7,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KA-045",
+    "name": "Ocean Vessel 45",
+    "type": "Gillnetter",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.5927,
+      "longitude": 74.8924
+    },
+    "speed_knots": 6.5,
+    "heading_deg": 64.8,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-TA-046",
+    "name": "Ocean Vessel 46",
+    "type": "Gillnetter",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.4401,
+      "longitude": 79.5713
+    },
+    "speed_knots": 3.5,
+    "heading_deg": 69.5,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KE-047",
+    "name": "Ocean Vessel 47",
+    "type": "Longliner",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.2278,
+      "longitude": 76.3444
+    },
+    "speed_knots": 5.8,
+    "heading_deg": 17.7,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KA-048",
+    "name": "Ocean Vessel 48",
+    "type": "Purse Seiner",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 12.2146,
+      "longitude": 74.0722
+    },
+    "speed_knots": 1.9,
+    "heading_deg": 331.3,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-049",
+    "name": "Ocean Vessel 49",
+    "type": "Trawler",
+    "port_of_origin": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.1695,
+      "longitude": 80.183
+    },
+    "speed_knots": 13.9,
+    "heading_deg": 153.8,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-050",
+    "name": "Ocean Vessel 50",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 9.132,
+      "longitude": 78.1977
+    },
+    "speed_knots": 13.8,
+    "heading_deg": 145.1,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-MA-051",
+    "name": "Ocean Vessel 51",
+    "type": "Purse Seiner",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 16.3701,
+      "longitude": 72.5235
+    },
+    "speed_knots": 9.8,
+    "heading_deg": 184.5,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-TA-052",
+    "name": "Ocean Vessel 52",
+    "type": "Gillnetter",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 9.309,
+      "longitude": 78.1027
+    },
+    "speed_knots": 13.1,
+    "heading_deg": 210.1,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-MA-053",
+    "name": "Ocean Vessel 53",
+    "type": "Trawler",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 17.9832,
+      "longitude": 72.8422
+    },
+    "speed_knots": 9.1,
+    "heading_deg": 301.5,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-MA-054",
+    "name": "Ocean Vessel 54",
+    "type": "Gillnetter",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 16.4978,
+      "longitude": 72.7066
+    },
+    "speed_knots": 12.6,
+    "heading_deg": 283,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-AN-055",
+    "name": "Ocean Vessel 55",
+    "type": "Longliner",
+    "port_of_origin": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "coordinates": {
+      "latitude": 12.2412,
+      "longitude": 92.6994
+    },
+    "speed_knots": 5.6,
+    "heading_deg": 154.5,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KE-056",
+    "name": "Ocean Vessel 56",
+    "type": "Purse Seiner",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.042,
+      "longitude": 75.5537
+    },
+    "speed_knots": 1.5,
+    "heading_deg": 316.3,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-057",
+    "name": "Ocean Vessel 57",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "coordinates": {
+      "latitude": 12.8306,
+      "longitude": 92.7785
+    },
+    "speed_knots": 15,
+    "heading_deg": 189.4,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-TA-058",
+    "name": "Ocean Vessel 58",
+    "type": "Trawler",
+    "port_of_origin": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 10.3959,
+      "longitude": 79.5533
+    },
+    "speed_knots": 13.6,
+    "heading_deg": 244.9,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-OD-059",
+    "name": "Ocean Vessel 59",
+    "type": "Longliner",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.795,
+      "longitude": 87.294
+    },
+    "speed_knots": 10.4,
+    "heading_deg": 325.8,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-GU-060",
+    "name": "Ocean Vessel 60",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 21.8581,
+      "longitude": 70.7051
+    },
+    "speed_knots": 12.9,
+    "heading_deg": 155.4,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-KE-061",
+    "name": "Ocean Vessel 61",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.7671,
+      "longitude": 75.747
+    },
+    "speed_knots": 13.5,
+    "heading_deg": 270.4,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-TA-062",
+    "name": "Ocean Vessel 62",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 9.3785,
+      "longitude": 78.5276
+    },
+    "speed_knots": 3.2,
+    "heading_deg": 163.2,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-KE-063",
+    "name": "Ocean Vessel 63",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 10.1188,
+      "longitude": 76.1771
+    },
+    "speed_knots": 10.8,
+    "heading_deg": 311.6,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-MA-064",
+    "name": "Ocean Vessel 64",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 17.5222,
+      "longitude": 73.3097
+    },
+    "speed_knots": 12.8,
+    "heading_deg": 337.3,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-AN-065",
+    "name": "Ocean Vessel 65",
+    "type": "Trawler",
+    "port_of_origin": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "coordinates": {
+      "latitude": 12.0332,
+      "longitude": 93.2813
+    },
+    "speed_knots": 15.7,
+    "heading_deg": 95.2,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-AN-066",
+    "name": "Ocean Vessel 66",
+    "type": "Purse Seiner",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 17.5506,
+      "longitude": 83.4307
+    },
+    "speed_knots": 16.1,
+    "heading_deg": 89.4,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-OD-067",
+    "name": "Ocean Vessel 67",
+    "type": "Longliner",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.2332,
+      "longitude": 86.971
+    },
+    "speed_knots": 12.6,
+    "heading_deg": 298.8,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-TA-068",
+    "name": "Ocean Vessel 68",
+    "type": "Gillnetter",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.3313,
+      "longitude": 79.8279
+    },
+    "speed_knots": 6.4,
+    "heading_deg": 329.7,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-OD-069",
+    "name": "Ocean Vessel 69",
+    "type": "Trawler",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.2489,
+      "longitude": 87.132
+    },
+    "speed_knots": 8.4,
+    "heading_deg": 172,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KA-070",
+    "name": "Ocean Vessel 70",
+    "type": "Trawler",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.7721,
+      "longitude": 74.4511
+    },
+    "speed_knots": 12.7,
+    "heading_deg": 272.7,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-TA-071",
+    "name": "Ocean Vessel 71",
+    "type": "Trawler",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.2772,
+      "longitude": 80.2223
+    },
+    "speed_knots": 1.4,
+    "heading_deg": 207.4,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-AN-072",
+    "name": "Ocean Vessel 72",
+    "type": "Gillnetter",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 16.9782,
+      "longitude": 83.0648
+    },
+    "speed_knots": 17.8,
+    "heading_deg": 3.5,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-GU-073",
+    "name": "Ocean Vessel 73",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 20.1262,
+      "longitude": 70.0719
+    },
+    "speed_knots": 12.3,
+    "heading_deg": 219.3,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KE-074",
+    "name": "Ocean Vessel 74",
+    "type": "Trawler",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.686,
+      "longitude": 76.2437
+    },
+    "speed_knots": 1.2,
+    "heading_deg": 297,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-TA-075",
+    "name": "Ocean Vessel 75",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.7874,
+      "longitude": 79.8424
+    },
+    "speed_knots": 6.4,
+    "heading_deg": 337.5,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-OD-076",
+    "name": "Ocean Vessel 76",
+    "type": "Trawler",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 19.729,
+      "longitude": 86.0713
+    },
+    "speed_knots": 17.4,
+    "heading_deg": 188.9,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-077",
+    "name": "Ocean Vessel 77",
+    "type": "Longliner",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 8.4084,
+      "longitude": 78.344
+    },
+    "speed_knots": 16,
+    "heading_deg": 288.8,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-078",
+    "name": "Ocean Vessel 78",
+    "type": "Longliner",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 8.2885,
+      "longitude": 78.6254
+    },
+    "speed_knots": 13.8,
+    "heading_deg": 236.1,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KE-079",
+    "name": "Ocean Vessel 79",
+    "type": "Gillnetter",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.046,
+      "longitude": 75.6493
+    },
+    "speed_knots": 10.5,
+    "heading_deg": 136.1,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-KA-080",
+    "name": "Ocean Vessel 80",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.2364,
+      "longitude": 74.8033
+    },
+    "speed_knots": 1.4,
+    "heading_deg": 8.4,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KA-081",
+    "name": "Ocean Vessel 81",
+    "type": "Gillnetter",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.9548,
+      "longitude": 74.5861
+    },
+    "speed_knots": 11.3,
+    "heading_deg": 259.2,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-TA-082",
+    "name": "Ocean Vessel 82",
+    "type": "Longliner",
+    "port_of_origin": "Tuticorin",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 8.1328,
+      "longitude": 78.7955
+    },
+    "speed_knots": 0.6,
+    "heading_deg": 38.5,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-MA-083",
+    "name": "Ocean Vessel 83",
+    "type": "Trawler",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 17.43,
+      "longitude": 72.9723
+    },
+    "speed_knots": 14.5,
+    "heading_deg": 54.4,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-MA-084",
+    "name": "Ocean Vessel 84",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 16.09,
+      "longitude": 73.4502
+    },
+    "speed_knots": 7.9,
+    "heading_deg": 101.7,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-OD-085",
+    "name": "Ocean Vessel 85",
+    "type": "Gillnetter",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.1826,
+      "longitude": 86.2874
+    },
+    "speed_knots": 15.8,
+    "heading_deg": 122.5,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-086",
+    "name": "Ocean Vessel 86",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 10.4949,
+      "longitude": 80.1012
+    },
+    "speed_knots": 15.7,
+    "heading_deg": 64.6,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-087",
+    "name": "Ocean Vessel 87",
+    "type": "Purse Seiner",
+    "port_of_origin": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 10.5769,
+      "longitude": 79.5796
+    },
+    "speed_knots": 8.6,
+    "heading_deg": 44.4,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-TA-088",
+    "name": "Ocean Vessel 88",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Cuddalore",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.0448,
+      "longitude": 79.6999
+    },
+    "speed_knots": 7.5,
+    "heading_deg": 92.6,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-OD-089",
+    "name": "Ocean Vessel 89",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.3249,
+      "longitude": 86.0637
+    },
+    "speed_knots": 10.1,
+    "heading_deg": 308.3,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-KE-090",
+    "name": "Ocean Vessel 90",
+    "type": "Tuna Clipper",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.0284,
+      "longitude": 75.5836
+    },
+    "speed_knots": 3.6,
+    "heading_deg": 333.2,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KE-091",
+    "name": "Ocean Vessel 91",
+    "type": "Trawler",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 10.1563,
+      "longitude": 75.9264
+    },
+    "speed_knots": 15.9,
+    "heading_deg": 54.3,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-OD-092",
+    "name": "Ocean Vessel 92",
+    "type": "Trawler",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.732,
+      "longitude": 86.1122
+    },
+    "speed_knots": 7.7,
+    "heading_deg": 5.8,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KE-093",
+    "name": "Ocean Vessel 93",
+    "type": "Trawler",
+    "port_of_origin": "Kochi",
+    "state": "Kerala",
+    "coordinates": {
+      "latitude": 9.2964,
+      "longitude": 75.9926
+    },
+    "speed_knots": 8,
+    "heading_deg": 238.2,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-OD-094",
+    "name": "Ocean Vessel 94",
+    "type": "Deep Sea Trawler",
+    "port_of_origin": "Paradeep",
+    "state": "Odisha",
+    "coordinates": {
+      "latitude": 20.8978,
+      "longitude": 86.784
+    },
+    "speed_knots": 7.3,
+    "heading_deg": 223.1,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-GU-095",
+    "name": "Ocean Vessel 95",
+    "type": "Purse Seiner",
+    "port_of_origin": "Veraval",
+    "state": "Gujarat",
+    "coordinates": {
+      "latitude": 21.5842,
+      "longitude": 70.5897
+    },
+    "speed_knots": 8,
+    "heading_deg": 167.7,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KA-096",
+    "name": "Ocean Vessel 96",
+    "type": "Trawler",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 12.8685,
+      "longitude": 74.178
+    },
+    "speed_knots": 17.4,
+    "heading_deg": 75.8,
+    "status": "NET_DEPLOYED"
+  },
+  {
+    "vessel_id": "VES-IN-TA-097",
+    "name": "Ocean Vessel 97",
+    "type": "Purse Seiner",
+    "port_of_origin": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "coordinates": {
+      "latitude": 11.1149,
+      "longitude": 79.8124
+    },
+    "speed_knots": 1,
+    "heading_deg": 353.9,
+    "status": "TRANSIT"
+  },
+  {
+    "vessel_id": "VES-IN-AN-098",
+    "name": "Ocean Vessel 98",
+    "type": "Purse Seiner",
+    "port_of_origin": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coordinates": {
+      "latitude": 17.0572,
+      "longitude": 83.0094
+    },
+    "speed_knots": 5.6,
+    "heading_deg": 307.4,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-KA-099",
+    "name": "Ocean Vessel 99",
+    "type": "Trawler",
+    "port_of_origin": "Mangalore",
+    "state": "Karnataka",
+    "coordinates": {
+      "latitude": 13.4117,
+      "longitude": 74.3699
+    },
+    "speed_knots": 12.6,
+    "heading_deg": 209.3,
+    "status": "FISHING"
+  },
+  {
+    "vessel_id": "VES-IN-MA-100",
+    "name": "Ocean Vessel 100",
+    "type": "Gillnetter",
+    "port_of_origin": "Ratnagiri",
+    "state": "Maharashtra",
+    "coordinates": {
+      "latitude": 16.8272,
+      "longitude": 73.2163
+    },
+    "speed_knots": 11.3,
+    "heading_deg": 37.7,
+    "status": "TRANSIT"
+  }
+]

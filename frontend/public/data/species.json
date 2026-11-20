@@ -1,0 +1,4002 @@
+[
+  {
+    "species_id": "SPEC-001",
+    "common_name": "Oil Sardine Variant 1",
+    "scientific_name": "Sardinella longiceps sub. 1",
+    "local_names": {
+      "tamil": "TamilName 1",
+      "malayalam": "MalayalamName 1",
+      "marathi": "MarathiName 1"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 30
+    },
+    "depth_range_meters": [
+      12,
+      363
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-002",
+    "common_name": "Yellowfin Tuna Variant 2",
+    "scientific_name": "Thunnus albacares sub. 2",
+    "local_names": {
+      "tamil": "TamilName 2",
+      "malayalam": "MalayalamName 2",
+      "marathi": "MarathiName 2"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.3,
+      "max": 30.9
+    },
+    "depth_range_meters": [
+      22,
+      65
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-003",
+    "common_name": "King Seer Fish Variant 3",
+    "scientific_name": "Scomberomorus commerson sub. 3",
+    "local_names": {
+      "tamil": "TamilName 3",
+      "malayalam": "MalayalamName 3",
+      "marathi": "MarathiName 3"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.2,
+      "max": 28.9
+    },
+    "depth_range_meters": [
+      30,
+      228
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-004",
+    "common_name": "Silver Pomfret Variant 4",
+    "scientific_name": "Pampus argenteus sub. 4",
+    "local_names": {
+      "tamil": "TamilName 4",
+      "malayalam": "MalayalamName 4",
+      "marathi": "MarathiName 4"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 29.7
+    },
+    "depth_range_meters": [
+      14,
+      462
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-005",
+    "common_name": "Bombay Duck Variant 5",
+    "scientific_name": "Harpadon nehereus sub. 5",
+    "local_names": {
+      "tamil": "TamilName 5",
+      "malayalam": "MalayalamName 5",
+      "marathi": "MarathiName 5"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.7,
+      "max": 28.6
+    },
+    "depth_range_meters": [
+      25,
+      106
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-006",
+    "common_name": "Malabar Trevally Variant 6",
+    "scientific_name": "Carangoides malabaricus sub. 6",
+    "local_names": {
+      "tamil": "TamilName 6",
+      "malayalam": "MalayalamName 6",
+      "marathi": "MarathiName 6"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 28.5
+    },
+    "depth_range_meters": [
+      21,
+      177
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-007",
+    "common_name": "Ribbon Fish Variant 7",
+    "scientific_name": "Trichiurus lepturus sub. 7",
+    "local_names": {
+      "tamil": "TamilName 7",
+      "malayalam": "MalayalamName 7",
+      "marathi": "MarathiName 7"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 23.6,
+      "max": 30.3
+    },
+    "depth_range_meters": [
+      15,
+      493
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-008",
+    "common_name": "Emperor Fish Variant 8",
+    "scientific_name": "Lethrinus microdon sub. 8",
+    "local_names": {
+      "tamil": "TamilName 8",
+      "malayalam": "MalayalamName 8",
+      "marathi": "MarathiName 8"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.1,
+      "max": 28
+    },
+    "depth_range_meters": [
+      13,
+      367
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-009",
+    "common_name": "Skipjack Tuna Variant 9",
+    "scientific_name": "Katsuwonus pelamis sub. 9",
+    "local_names": {
+      "tamil": "TamilName 9",
+      "malayalam": "MalayalamName 9",
+      "marathi": "MarathiName 9"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.9,
+      "max": 30.9
+    },
+    "depth_range_meters": [
+      23,
+      408
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-010",
+    "common_name": "Indian Mackerel Variant 10",
+    "scientific_name": "Rastrelliger kanagurta sub. 10",
+    "local_names": {
+      "tamil": "TamilName 10",
+      "malayalam": "MalayalamName 10",
+      "marathi": "MarathiName 10"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23,
+      "max": 30.8
+    },
+    "depth_range_meters": [
+      26,
+      194
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-011",
+    "common_name": "Oil Sardine Variant 11",
+    "scientific_name": "Sardinella longiceps sub. 11",
+    "local_names": {
+      "tamil": "TamilName 11",
+      "malayalam": "MalayalamName 11",
+      "marathi": "MarathiName 11"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 23.2,
+      "max": 27.6
+    },
+    "depth_range_meters": [
+      9,
+      189
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-012",
+    "common_name": "Yellowfin Tuna Variant 12",
+    "scientific_name": "Thunnus albacares sub. 12",
+    "local_names": {
+      "tamil": "TamilName 12",
+      "malayalam": "MalayalamName 12",
+      "marathi": "MarathiName 12"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 30.9
+    },
+    "depth_range_meters": [
+      29,
+      456
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-013",
+    "common_name": "King Seer Fish Variant 13",
+    "scientific_name": "Scomberomorus commerson sub. 13",
+    "local_names": {
+      "tamil": "TamilName 13",
+      "malayalam": "MalayalamName 13",
+      "marathi": "MarathiName 13"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.9,
+      "max": 28.6
+    },
+    "depth_range_meters": [
+      20,
+      252
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-014",
+    "common_name": "Silver Pomfret Variant 14",
+    "scientific_name": "Pampus argenteus sub. 14",
+    "local_names": {
+      "tamil": "TamilName 14",
+      "malayalam": "MalayalamName 14",
+      "marathi": "MarathiName 14"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 30.6
+    },
+    "depth_range_meters": [
+      8,
+      150
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-015",
+    "common_name": "Bombay Duck Variant 15",
+    "scientific_name": "Harpadon nehereus sub. 15",
+    "local_names": {
+      "tamil": "TamilName 15",
+      "malayalam": "MalayalamName 15",
+      "marathi": "MarathiName 15"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 25.3,
+      "max": 28.8
+    },
+    "depth_range_meters": [
+      15,
+      318
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-016",
+    "common_name": "Malabar Trevally Variant 16",
+    "scientific_name": "Carangoides malabaricus sub. 16",
+    "local_names": {
+      "tamil": "TamilName 16",
+      "malayalam": "MalayalamName 16",
+      "marathi": "MarathiName 16"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25,
+      "max": 29.9
+    },
+    "depth_range_meters": [
+      29,
+      118
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-017",
+    "common_name": "Ribbon Fish Variant 17",
+    "scientific_name": "Trichiurus lepturus sub. 17",
+    "local_names": {
+      "tamil": "TamilName 17",
+      "malayalam": "MalayalamName 17",
+      "marathi": "MarathiName 17"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.5,
+      "max": 29
+    },
+    "depth_range_meters": [
+      20,
+      445
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-018",
+    "common_name": "Emperor Fish Variant 18",
+    "scientific_name": "Lethrinus microdon sub. 18",
+    "local_names": {
+      "tamil": "TamilName 18",
+      "malayalam": "MalayalamName 18",
+      "marathi": "MarathiName 18"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22.5,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      29,
+      86
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-019",
+    "common_name": "Skipjack Tuna Variant 19",
+    "scientific_name": "Katsuwonus pelamis sub. 19",
+    "local_names": {
+      "tamil": "TamilName 19",
+      "malayalam": "MalayalamName 19",
+      "marathi": "MarathiName 19"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 27.6
+    },
+    "depth_range_meters": [
+      6,
+      291
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-020",
+    "common_name": "Indian Mackerel Variant 20",
+    "scientific_name": "Rastrelliger kanagurta sub. 20",
+    "local_names": {
+      "tamil": "TamilName 20",
+      "malayalam": "MalayalamName 20",
+      "marathi": "MarathiName 20"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.6,
+      "max": 28.5
+    },
+    "depth_range_meters": [
+      26,
+      163
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-021",
+    "common_name": "Oil Sardine Variant 21",
+    "scientific_name": "Sardinella longiceps sub. 21",
+    "local_names": {
+      "tamil": "TamilName 21",
+      "malayalam": "MalayalamName 21",
+      "marathi": "MarathiName 21"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.8,
+      "max": 27.8
+    },
+    "depth_range_meters": [
+      8,
+      471
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-022",
+    "common_name": "Yellowfin Tuna Variant 22",
+    "scientific_name": "Thunnus albacares sub. 22",
+    "local_names": {
+      "tamil": "TamilName 22",
+      "malayalam": "MalayalamName 22",
+      "marathi": "MarathiName 22"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.5,
+      "max": 27.8
+    },
+    "depth_range_meters": [
+      20,
+      247
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-023",
+    "common_name": "King Seer Fish Variant 23",
+    "scientific_name": "Scomberomorus commerson sub. 23",
+    "local_names": {
+      "tamil": "TamilName 23",
+      "malayalam": "MalayalamName 23",
+      "marathi": "MarathiName 23"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.3,
+      "max": 29.5
+    },
+    "depth_range_meters": [
+      6,
+      268
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-024",
+    "common_name": "Silver Pomfret Variant 24",
+    "scientific_name": "Pampus argenteus sub. 24",
+    "local_names": {
+      "tamil": "TamilName 24",
+      "malayalam": "MalayalamName 24",
+      "marathi": "MarathiName 24"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 22.5,
+      "max": 30
+    },
+    "depth_range_meters": [
+      13,
+      372
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-025",
+    "common_name": "Bombay Duck Variant 25",
+    "scientific_name": "Harpadon nehereus sub. 25",
+    "local_names": {
+      "tamil": "TamilName 25",
+      "malayalam": "MalayalamName 25",
+      "marathi": "MarathiName 25"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.1,
+      "max": 29.9
+    },
+    "depth_range_meters": [
+      24,
+      479
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-026",
+    "common_name": "Malabar Trevally Variant 26",
+    "scientific_name": "Carangoides malabaricus sub. 26",
+    "local_names": {
+      "tamil": "TamilName 26",
+      "malayalam": "MalayalamName 26",
+      "marathi": "MarathiName 26"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 22.8,
+      "max": 30.5
+    },
+    "depth_range_meters": [
+      21,
+      236
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-027",
+    "common_name": "Ribbon Fish Variant 27",
+    "scientific_name": "Trichiurus lepturus sub. 27",
+    "local_names": {
+      "tamil": "TamilName 27",
+      "malayalam": "MalayalamName 27",
+      "marathi": "MarathiName 27"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 29.8
+    },
+    "depth_range_meters": [
+      29,
+      225
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-028",
+    "common_name": "Emperor Fish Variant 28",
+    "scientific_name": "Lethrinus microdon sub. 28",
+    "local_names": {
+      "tamil": "TamilName 28",
+      "malayalam": "MalayalamName 28",
+      "marathi": "MarathiName 28"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.1,
+      "max": 30.4
+    },
+    "depth_range_meters": [
+      25,
+      378
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-029",
+    "common_name": "Skipjack Tuna Variant 29",
+    "scientific_name": "Katsuwonus pelamis sub. 29",
+    "local_names": {
+      "tamil": "TamilName 29",
+      "malayalam": "MalayalamName 29",
+      "marathi": "MarathiName 29"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.4,
+      "max": 28
+    },
+    "depth_range_meters": [
+      10,
+      458
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-030",
+    "common_name": "Indian Mackerel Variant 30",
+    "scientific_name": "Rastrelliger kanagurta sub. 30",
+    "local_names": {
+      "tamil": "TamilName 30",
+      "malayalam": "MalayalamName 30",
+      "marathi": "MarathiName 30"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 23.2,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      21,
+      323
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-031",
+    "common_name": "Oil Sardine Variant 31",
+    "scientific_name": "Sardinella longiceps sub. 31",
+    "local_names": {
+      "tamil": "TamilName 31",
+      "malayalam": "MalayalamName 31",
+      "marathi": "MarathiName 31"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 27.1
+    },
+    "depth_range_meters": [
+      28,
+      380
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-032",
+    "common_name": "Yellowfin Tuna Variant 32",
+    "scientific_name": "Thunnus albacares sub. 32",
+    "local_names": {
+      "tamil": "TamilName 32",
+      "malayalam": "MalayalamName 32",
+      "marathi": "MarathiName 32"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.2,
+      "max": 30.3
+    },
+    "depth_range_meters": [
+      12,
+      489
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-033",
+    "common_name": "King Seer Fish Variant 33",
+    "scientific_name": "Scomberomorus commerson sub. 33",
+    "local_names": {
+      "tamil": "TamilName 33",
+      "malayalam": "MalayalamName 33",
+      "marathi": "MarathiName 33"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.6,
+      "max": 30.6
+    },
+    "depth_range_meters": [
+      8,
+      205
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-034",
+    "common_name": "Silver Pomfret Variant 34",
+    "scientific_name": "Pampus argenteus sub. 34",
+    "local_names": {
+      "tamil": "TamilName 34",
+      "malayalam": "MalayalamName 34",
+      "marathi": "MarathiName 34"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      27,
+      458
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-035",
+    "common_name": "Bombay Duck Variant 35",
+    "scientific_name": "Harpadon nehereus sub. 35",
+    "local_names": {
+      "tamil": "TamilName 35",
+      "malayalam": "MalayalamName 35",
+      "marathi": "MarathiName 35"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 29.1
+    },
+    "depth_range_meters": [
+      12,
+      141
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-036",
+    "common_name": "Malabar Trevally Variant 36",
+    "scientific_name": "Carangoides malabaricus sub. 36",
+    "local_names": {
+      "tamil": "TamilName 36",
+      "malayalam": "MalayalamName 36",
+      "marathi": "MarathiName 36"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 28
+    },
+    "depth_range_meters": [
+      25,
+      336
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-037",
+    "common_name": "Ribbon Fish Variant 37",
+    "scientific_name": "Trichiurus lepturus sub. 37",
+    "local_names": {
+      "tamil": "TamilName 37",
+      "malayalam": "MalayalamName 37",
+      "marathi": "MarathiName 37"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.6,
+      "max": 27
+    },
+    "depth_range_meters": [
+      23,
+      153
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-038",
+    "common_name": "Emperor Fish Variant 38",
+    "scientific_name": "Lethrinus microdon sub. 38",
+    "local_names": {
+      "tamil": "TamilName 38",
+      "malayalam": "MalayalamName 38",
+      "marathi": "MarathiName 38"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 30.6
+    },
+    "depth_range_meters": [
+      29,
+      232
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-039",
+    "common_name": "Skipjack Tuna Variant 39",
+    "scientific_name": "Katsuwonus pelamis sub. 39",
+    "local_names": {
+      "tamil": "TamilName 39",
+      "malayalam": "MalayalamName 39",
+      "marathi": "MarathiName 39"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 28.1
+    },
+    "depth_range_meters": [
+      23,
+      138
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-040",
+    "common_name": "Indian Mackerel Variant 40",
+    "scientific_name": "Rastrelliger kanagurta sub. 40",
+    "local_names": {
+      "tamil": "TamilName 40",
+      "malayalam": "MalayalamName 40",
+      "marathi": "MarathiName 40"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 30.1
+    },
+    "depth_range_meters": [
+      8,
+      135
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-041",
+    "common_name": "Oil Sardine Variant 41",
+    "scientific_name": "Sardinella longiceps sub. 41",
+    "local_names": {
+      "tamil": "TamilName 41",
+      "malayalam": "MalayalamName 41",
+      "marathi": "MarathiName 41"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 25.6,
+      "max": 29.5
+    },
+    "depth_range_meters": [
+      23,
+      360
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-042",
+    "common_name": "Yellowfin Tuna Variant 42",
+    "scientific_name": "Thunnus albacares sub. 42",
+    "local_names": {
+      "tamil": "TamilName 42",
+      "malayalam": "MalayalamName 42",
+      "marathi": "MarathiName 42"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 22.7,
+      "max": 28.6
+    },
+    "depth_range_meters": [
+      22,
+      236
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-043",
+    "common_name": "King Seer Fish Variant 43",
+    "scientific_name": "Scomberomorus commerson sub. 43",
+    "local_names": {
+      "tamil": "TamilName 43",
+      "malayalam": "MalayalamName 43",
+      "marathi": "MarathiName 43"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 25.7,
+      "max": 31
+    },
+    "depth_range_meters": [
+      19,
+      154
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-044",
+    "common_name": "Silver Pomfret Variant 44",
+    "scientific_name": "Pampus argenteus sub. 44",
+    "local_names": {
+      "tamil": "TamilName 44",
+      "malayalam": "MalayalamName 44",
+      "marathi": "MarathiName 44"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 27.9
+    },
+    "depth_range_meters": [
+      13,
+      449
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-045",
+    "common_name": "Bombay Duck Variant 45",
+    "scientific_name": "Harpadon nehereus sub. 45",
+    "local_names": {
+      "tamil": "TamilName 45",
+      "malayalam": "MalayalamName 45",
+      "marathi": "MarathiName 45"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 28.6
+    },
+    "depth_range_meters": [
+      8,
+      473
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-046",
+    "common_name": "Malabar Trevally Variant 46",
+    "scientific_name": "Carangoides malabaricus sub. 46",
+    "local_names": {
+      "tamil": "TamilName 46",
+      "malayalam": "MalayalamName 46",
+      "marathi": "MarathiName 46"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.5,
+      "max": 27.7
+    },
+    "depth_range_meters": [
+      30,
+      377
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-047",
+    "common_name": "Ribbon Fish Variant 47",
+    "scientific_name": "Trichiurus lepturus sub. 47",
+    "local_names": {
+      "tamil": "TamilName 47",
+      "malayalam": "MalayalamName 47",
+      "marathi": "MarathiName 47"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22.5,
+      "max": 29.5
+    },
+    "depth_range_meters": [
+      6,
+      420
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-048",
+    "common_name": "Emperor Fish Variant 48",
+    "scientific_name": "Lethrinus microdon sub. 48",
+    "local_names": {
+      "tamil": "TamilName 48",
+      "malayalam": "MalayalamName 48",
+      "marathi": "MarathiName 48"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.7,
+      "max": 30.3
+    },
+    "depth_range_meters": [
+      18,
+      427
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-049",
+    "common_name": "Skipjack Tuna Variant 49",
+    "scientific_name": "Katsuwonus pelamis sub. 49",
+    "local_names": {
+      "tamil": "TamilName 49",
+      "malayalam": "MalayalamName 49",
+      "marathi": "MarathiName 49"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      25,
+      265
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-050",
+    "common_name": "Indian Mackerel Variant 50",
+    "scientific_name": "Rastrelliger kanagurta sub. 50",
+    "local_names": {
+      "tamil": "TamilName 50",
+      "malayalam": "MalayalamName 50",
+      "marathi": "MarathiName 50"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 30.8
+    },
+    "depth_range_meters": [
+      10,
+      143
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-051",
+    "common_name": "Oil Sardine Variant 51",
+    "scientific_name": "Sardinella longiceps sub. 51",
+    "local_names": {
+      "tamil": "TamilName 51",
+      "malayalam": "MalayalamName 51",
+      "marathi": "MarathiName 51"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24.3,
+      "max": 30
+    },
+    "depth_range_meters": [
+      15,
+      184
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-052",
+    "common_name": "Yellowfin Tuna Variant 52",
+    "scientific_name": "Thunnus albacares sub. 52",
+    "local_names": {
+      "tamil": "TamilName 52",
+      "malayalam": "MalayalamName 52",
+      "marathi": "MarathiName 52"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.5,
+      "max": 29.3
+    },
+    "depth_range_meters": [
+      6,
+      185
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-053",
+    "common_name": "King Seer Fish Variant 53",
+    "scientific_name": "Scomberomorus commerson sub. 53",
+    "local_names": {
+      "tamil": "TamilName 53",
+      "malayalam": "MalayalamName 53",
+      "marathi": "MarathiName 53"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 22.2,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      11,
+      348
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-054",
+    "common_name": "Silver Pomfret Variant 54",
+    "scientific_name": "Pampus argenteus sub. 54",
+    "local_names": {
+      "tamil": "TamilName 54",
+      "malayalam": "MalayalamName 54",
+      "marathi": "MarathiName 54"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.7,
+      "max": 27.6
+    },
+    "depth_range_meters": [
+      16,
+      390
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-055",
+    "common_name": "Bombay Duck Variant 55",
+    "scientific_name": "Harpadon nehereus sub. 55",
+    "local_names": {
+      "tamil": "TamilName 55",
+      "malayalam": "MalayalamName 55",
+      "marathi": "MarathiName 55"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      17,
+      224
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-056",
+    "common_name": "Malabar Trevally Variant 56",
+    "scientific_name": "Carangoides malabaricus sub. 56",
+    "local_names": {
+      "tamil": "TamilName 56",
+      "malayalam": "MalayalamName 56",
+      "marathi": "MarathiName 56"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.6,
+      "max": 29.9
+    },
+    "depth_range_meters": [
+      17,
+      247
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-057",
+    "common_name": "Ribbon Fish Variant 57",
+    "scientific_name": "Trichiurus lepturus sub. 57",
+    "local_names": {
+      "tamil": "TamilName 57",
+      "malayalam": "MalayalamName 57",
+      "marathi": "MarathiName 57"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.6,
+      "max": 30.2
+    },
+    "depth_range_meters": [
+      27,
+      76
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-058",
+    "common_name": "Emperor Fish Variant 58",
+    "scientific_name": "Lethrinus microdon sub. 58",
+    "local_names": {
+      "tamil": "TamilName 58",
+      "malayalam": "MalayalamName 58",
+      "marathi": "MarathiName 58"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22.2,
+      "max": 30.9
+    },
+    "depth_range_meters": [
+      8,
+      388
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-059",
+    "common_name": "Skipjack Tuna Variant 59",
+    "scientific_name": "Katsuwonus pelamis sub. 59",
+    "local_names": {
+      "tamil": "TamilName 59",
+      "malayalam": "MalayalamName 59",
+      "marathi": "MarathiName 59"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.7,
+      "max": 30.2
+    },
+    "depth_range_meters": [
+      23,
+      88
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-060",
+    "common_name": "Indian Mackerel Variant 60",
+    "scientific_name": "Rastrelliger kanagurta sub. 60",
+    "local_names": {
+      "tamil": "TamilName 60",
+      "malayalam": "MalayalamName 60",
+      "marathi": "MarathiName 60"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 30.1
+    },
+    "depth_range_meters": [
+      28,
+      135
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-061",
+    "common_name": "Oil Sardine Variant 61",
+    "scientific_name": "Sardinella longiceps sub. 61",
+    "local_names": {
+      "tamil": "TamilName 61",
+      "malayalam": "MalayalamName 61",
+      "marathi": "MarathiName 61"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 22.7,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      18,
+      430
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-062",
+    "common_name": "Yellowfin Tuna Variant 62",
+    "scientific_name": "Thunnus albacares sub. 62",
+    "local_names": {
+      "tamil": "TamilName 62",
+      "malayalam": "MalayalamName 62",
+      "marathi": "MarathiName 62"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 30.5
+    },
+    "depth_range_meters": [
+      17,
+      412
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-063",
+    "common_name": "King Seer Fish Variant 63",
+    "scientific_name": "Scomberomorus commerson sub. 63",
+    "local_names": {
+      "tamil": "TamilName 63",
+      "malayalam": "MalayalamName 63",
+      "marathi": "MarathiName 63"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 22.9,
+      "max": 27.6
+    },
+    "depth_range_meters": [
+      18,
+      408
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-064",
+    "common_name": "Silver Pomfret Variant 64",
+    "scientific_name": "Pampus argenteus sub. 64",
+    "local_names": {
+      "tamil": "TamilName 64",
+      "malayalam": "MalayalamName 64",
+      "marathi": "MarathiName 64"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24.9,
+      "max": 30.2
+    },
+    "depth_range_meters": [
+      5,
+      91
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-065",
+    "common_name": "Bombay Duck Variant 65",
+    "scientific_name": "Harpadon nehereus sub. 65",
+    "local_names": {
+      "tamil": "TamilName 65",
+      "malayalam": "MalayalamName 65",
+      "marathi": "MarathiName 65"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.8,
+      "max": 27.5
+    },
+    "depth_range_meters": [
+      21,
+      126
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-066",
+    "common_name": "Malabar Trevally Variant 66",
+    "scientific_name": "Carangoides malabaricus sub. 66",
+    "local_names": {
+      "tamil": "TamilName 66",
+      "malayalam": "MalayalamName 66",
+      "marathi": "MarathiName 66"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 25,
+      "max": 30.5
+    },
+    "depth_range_meters": [
+      20,
+      331
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-067",
+    "common_name": "Ribbon Fish Variant 67",
+    "scientific_name": "Trichiurus lepturus sub. 67",
+    "local_names": {
+      "tamil": "TamilName 67",
+      "malayalam": "MalayalamName 67",
+      "marathi": "MarathiName 67"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 24,
+      "max": 29.6
+    },
+    "depth_range_meters": [
+      28,
+      134
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-068",
+    "common_name": "Emperor Fish Variant 68",
+    "scientific_name": "Lethrinus microdon sub. 68",
+    "local_names": {
+      "tamil": "TamilName 68",
+      "malayalam": "MalayalamName 68",
+      "marathi": "MarathiName 68"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 29.5
+    },
+    "depth_range_meters": [
+      11,
+      245
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-069",
+    "common_name": "Skipjack Tuna Variant 69",
+    "scientific_name": "Katsuwonus pelamis sub. 69",
+    "local_names": {
+      "tamil": "TamilName 69",
+      "malayalam": "MalayalamName 69",
+      "marathi": "MarathiName 69"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 27.3
+    },
+    "depth_range_meters": [
+      29,
+      246
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-070",
+    "common_name": "Indian Mackerel Variant 70",
+    "scientific_name": "Rastrelliger kanagurta sub. 70",
+    "local_names": {
+      "tamil": "TamilName 70",
+      "malayalam": "MalayalamName 70",
+      "marathi": "MarathiName 70"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 30.8
+    },
+    "depth_range_meters": [
+      26,
+      203
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-071",
+    "common_name": "Oil Sardine Variant 71",
+    "scientific_name": "Sardinella longiceps sub. 71",
+    "local_names": {
+      "tamil": "TamilName 71",
+      "malayalam": "MalayalamName 71",
+      "marathi": "MarathiName 71"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.1,
+      "max": 28
+    },
+    "depth_range_meters": [
+      8,
+      181
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-072",
+    "common_name": "Yellowfin Tuna Variant 72",
+    "scientific_name": "Thunnus albacares sub. 72",
+    "local_names": {
+      "tamil": "TamilName 72",
+      "malayalam": "MalayalamName 72",
+      "marathi": "MarathiName 72"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24,
+      "max": 27.6
+    },
+    "depth_range_meters": [
+      26,
+      129
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-073",
+    "common_name": "King Seer Fish Variant 73",
+    "scientific_name": "Scomberomorus commerson sub. 73",
+    "local_names": {
+      "tamil": "TamilName 73",
+      "malayalam": "MalayalamName 73",
+      "marathi": "MarathiName 73"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 29.6
+    },
+    "depth_range_meters": [
+      21,
+      455
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-074",
+    "common_name": "Silver Pomfret Variant 74",
+    "scientific_name": "Pampus argenteus sub. 74",
+    "local_names": {
+      "tamil": "TamilName 74",
+      "malayalam": "MalayalamName 74",
+      "marathi": "MarathiName 74"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.4,
+      "max": 29.3
+    },
+    "depth_range_meters": [
+      25,
+      88
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-075",
+    "common_name": "Bombay Duck Variant 75",
+    "scientific_name": "Harpadon nehereus sub. 75",
+    "local_names": {
+      "tamil": "TamilName 75",
+      "malayalam": "MalayalamName 75",
+      "marathi": "MarathiName 75"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      27,
+      365
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-076",
+    "common_name": "Malabar Trevally Variant 76",
+    "scientific_name": "Carangoides malabaricus sub. 76",
+    "local_names": {
+      "tamil": "TamilName 76",
+      "malayalam": "MalayalamName 76",
+      "marathi": "MarathiName 76"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.9,
+      "max": 30.9
+    },
+    "depth_range_meters": [
+      13,
+      324
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-077",
+    "common_name": "Ribbon Fish Variant 77",
+    "scientific_name": "Trichiurus lepturus sub. 77",
+    "local_names": {
+      "tamil": "TamilName 77",
+      "malayalam": "MalayalamName 77",
+      "marathi": "MarathiName 77"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 28.3
+    },
+    "depth_range_meters": [
+      21,
+      58
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-078",
+    "common_name": "Emperor Fish Variant 78",
+    "scientific_name": "Lethrinus microdon sub. 78",
+    "local_names": {
+      "tamil": "TamilName 78",
+      "malayalam": "MalayalamName 78",
+      "marathi": "MarathiName 78"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 29.2
+    },
+    "depth_range_meters": [
+      15,
+      377
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-079",
+    "common_name": "Skipjack Tuna Variant 79",
+    "scientific_name": "Katsuwonus pelamis sub. 79",
+    "local_names": {
+      "tamil": "TamilName 79",
+      "malayalam": "MalayalamName 79",
+      "marathi": "MarathiName 79"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24,
+      "max": 31
+    },
+    "depth_range_meters": [
+      12,
+      438
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-080",
+    "common_name": "Indian Mackerel Variant 80",
+    "scientific_name": "Rastrelliger kanagurta sub. 80",
+    "local_names": {
+      "tamil": "TamilName 80",
+      "malayalam": "MalayalamName 80",
+      "marathi": "MarathiName 80"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24,
+      "max": 30.5
+    },
+    "depth_range_meters": [
+      21,
+      462
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-081",
+    "common_name": "Oil Sardine Variant 81",
+    "scientific_name": "Sardinella longiceps sub. 81",
+    "local_names": {
+      "tamil": "TamilName 81",
+      "malayalam": "MalayalamName 81",
+      "marathi": "MarathiName 81"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 25.8,
+      "max": 30.2
+    },
+    "depth_range_meters": [
+      27,
+      210
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-082",
+    "common_name": "Yellowfin Tuna Variant 82",
+    "scientific_name": "Thunnus albacares sub. 82",
+    "local_names": {
+      "tamil": "TamilName 82",
+      "malayalam": "MalayalamName 82",
+      "marathi": "MarathiName 82"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 28.7
+    },
+    "depth_range_meters": [
+      13,
+      246
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-083",
+    "common_name": "King Seer Fish Variant 83",
+    "scientific_name": "Scomberomorus commerson sub. 83",
+    "local_names": {
+      "tamil": "TamilName 83",
+      "malayalam": "MalayalamName 83",
+      "marathi": "MarathiName 83"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 22.2,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      29,
+      493
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-084",
+    "common_name": "Silver Pomfret Variant 84",
+    "scientific_name": "Pampus argenteus sub. 84",
+    "local_names": {
+      "tamil": "TamilName 84",
+      "malayalam": "MalayalamName 84",
+      "marathi": "MarathiName 84"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 25.7,
+      "max": 27.8
+    },
+    "depth_range_meters": [
+      20,
+      460
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-085",
+    "common_name": "Bombay Duck Variant 85",
+    "scientific_name": "Harpadon nehereus sub. 85",
+    "local_names": {
+      "tamil": "TamilName 85",
+      "malayalam": "MalayalamName 85",
+      "marathi": "MarathiName 85"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24.7,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      25,
+      177
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-086",
+    "common_name": "Malabar Trevally Variant 86",
+    "scientific_name": "Carangoides malabaricus sub. 86",
+    "local_names": {
+      "tamil": "TamilName 86",
+      "malayalam": "MalayalamName 86",
+      "marathi": "MarathiName 86"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 25.9,
+      "max": 30.4
+    },
+    "depth_range_meters": [
+      14,
+      378
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-087",
+    "common_name": "Ribbon Fish Variant 87",
+    "scientific_name": "Trichiurus lepturus sub. 87",
+    "local_names": {
+      "tamil": "TamilName 87",
+      "malayalam": "MalayalamName 87",
+      "marathi": "MarathiName 87"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22,
+      "max": 31
+    },
+    "depth_range_meters": [
+      11,
+      148
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-088",
+    "common_name": "Emperor Fish Variant 88",
+    "scientific_name": "Lethrinus microdon sub. 88",
+    "local_names": {
+      "tamil": "TamilName 88",
+      "malayalam": "MalayalamName 88",
+      "marathi": "MarathiName 88"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.7,
+      "max": 29.9
+    },
+    "depth_range_meters": [
+      24,
+      261
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-089",
+    "common_name": "Skipjack Tuna Variant 89",
+    "scientific_name": "Katsuwonus pelamis sub. 89",
+    "local_names": {
+      "tamil": "TamilName 89",
+      "malayalam": "MalayalamName 89",
+      "marathi": "MarathiName 89"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      16,
+      384
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-090",
+    "common_name": "Indian Mackerel Variant 90",
+    "scientific_name": "Rastrelliger kanagurta sub. 90",
+    "local_names": {
+      "tamil": "TamilName 90",
+      "malayalam": "MalayalamName 90",
+      "marathi": "MarathiName 90"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.7,
+      "max": 30.3
+    },
+    "depth_range_meters": [
+      30,
+      410
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-091",
+    "common_name": "Oil Sardine Variant 91",
+    "scientific_name": "Sardinella longiceps sub. 91",
+    "local_names": {
+      "tamil": "TamilName 91",
+      "malayalam": "MalayalamName 91",
+      "marathi": "MarathiName 91"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.5,
+      "max": 29.5
+    },
+    "depth_range_meters": [
+      8,
+      78
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-092",
+    "common_name": "Yellowfin Tuna Variant 92",
+    "scientific_name": "Thunnus albacares sub. 92",
+    "local_names": {
+      "tamil": "TamilName 92",
+      "malayalam": "MalayalamName 92",
+      "marathi": "MarathiName 92"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 23,
+      "max": 30
+    },
+    "depth_range_meters": [
+      19,
+      496
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-093",
+    "common_name": "King Seer Fish Variant 93",
+    "scientific_name": "Scomberomorus commerson sub. 93",
+    "local_names": {
+      "tamil": "TamilName 93",
+      "malayalam": "MalayalamName 93",
+      "marathi": "MarathiName 93"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.2,
+      "max": 29.6
+    },
+    "depth_range_meters": [
+      10,
+      417
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-094",
+    "common_name": "Silver Pomfret Variant 94",
+    "scientific_name": "Pampus argenteus sub. 94",
+    "local_names": {
+      "tamil": "TamilName 94",
+      "malayalam": "MalayalamName 94",
+      "marathi": "MarathiName 94"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.9,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      29,
+      83
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-095",
+    "common_name": "Bombay Duck Variant 95",
+    "scientific_name": "Harpadon nehereus sub. 95",
+    "local_names": {
+      "tamil": "TamilName 95",
+      "malayalam": "MalayalamName 95",
+      "marathi": "MarathiName 95"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 25.5,
+      "max": 28.8
+    },
+    "depth_range_meters": [
+      7,
+      175
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-096",
+    "common_name": "Malabar Trevally Variant 96",
+    "scientific_name": "Carangoides malabaricus sub. 96",
+    "local_names": {
+      "tamil": "TamilName 96",
+      "malayalam": "MalayalamName 96",
+      "marathi": "MarathiName 96"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.1,
+      "max": 30.8
+    },
+    "depth_range_meters": [
+      17,
+      145
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-097",
+    "common_name": "Ribbon Fish Variant 97",
+    "scientific_name": "Trichiurus lepturus sub. 97",
+    "local_names": {
+      "tamil": "TamilName 97",
+      "malayalam": "MalayalamName 97",
+      "marathi": "MarathiName 97"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23,
+      "max": 30.2
+    },
+    "depth_range_meters": [
+      25,
+      175
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-098",
+    "common_name": "Emperor Fish Variant 98",
+    "scientific_name": "Lethrinus microdon sub. 98",
+    "local_names": {
+      "tamil": "TamilName 98",
+      "malayalam": "MalayalamName 98",
+      "marathi": "MarathiName 98"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.3,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      29,
+      344
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-099",
+    "common_name": "Skipjack Tuna Variant 99",
+    "scientific_name": "Katsuwonus pelamis sub. 99",
+    "local_names": {
+      "tamil": "TamilName 99",
+      "malayalam": "MalayalamName 99",
+      "marathi": "MarathiName 99"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 25.9,
+      "max": 30.7
+    },
+    "depth_range_meters": [
+      26,
+      476
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-100",
+    "common_name": "Indian Mackerel Variant 100",
+    "scientific_name": "Rastrelliger kanagurta sub. 100",
+    "local_names": {
+      "tamil": "TamilName 100",
+      "malayalam": "MalayalamName 100",
+      "marathi": "MarathiName 100"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22.4,
+      "max": 30
+    },
+    "depth_range_meters": [
+      6,
+      58
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-101",
+    "common_name": "Oil Sardine Variant 101",
+    "scientific_name": "Sardinella longiceps sub. 101",
+    "local_names": {
+      "tamil": "TamilName 101",
+      "malayalam": "MalayalamName 101",
+      "marathi": "MarathiName 101"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.4,
+      "max": 29.2
+    },
+    "depth_range_meters": [
+      28,
+      215
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-102",
+    "common_name": "Yellowfin Tuna Variant 102",
+    "scientific_name": "Thunnus albacares sub. 102",
+    "local_names": {
+      "tamil": "TamilName 102",
+      "malayalam": "MalayalamName 102",
+      "marathi": "MarathiName 102"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22.7,
+      "max": 29.8
+    },
+    "depth_range_meters": [
+      18,
+      295
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-103",
+    "common_name": "King Seer Fish Variant 103",
+    "scientific_name": "Scomberomorus commerson sub. 103",
+    "local_names": {
+      "tamil": "TamilName 103",
+      "malayalam": "MalayalamName 103",
+      "marathi": "MarathiName 103"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 30.5
+    },
+    "depth_range_meters": [
+      16,
+      472
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-104",
+    "common_name": "Silver Pomfret Variant 104",
+    "scientific_name": "Pampus argenteus sub. 104",
+    "local_names": {
+      "tamil": "TamilName 104",
+      "malayalam": "MalayalamName 104",
+      "marathi": "MarathiName 104"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.6,
+      "max": 30.5
+    },
+    "depth_range_meters": [
+      21,
+      458
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-105",
+    "common_name": "Bombay Duck Variant 105",
+    "scientific_name": "Harpadon nehereus sub. 105",
+    "local_names": {
+      "tamil": "TamilName 105",
+      "malayalam": "MalayalamName 105",
+      "marathi": "MarathiName 105"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 25.4,
+      "max": 30.8
+    },
+    "depth_range_meters": [
+      14,
+      318
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-106",
+    "common_name": "Malabar Trevally Variant 106",
+    "scientific_name": "Carangoides malabaricus sub. 106",
+    "local_names": {
+      "tamil": "TamilName 106",
+      "malayalam": "MalayalamName 106",
+      "marathi": "MarathiName 106"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 30.9
+    },
+    "depth_range_meters": [
+      23,
+      274
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-107",
+    "common_name": "Ribbon Fish Variant 107",
+    "scientific_name": "Trichiurus lepturus sub. 107",
+    "local_names": {
+      "tamil": "TamilName 107",
+      "malayalam": "MalayalamName 107",
+      "marathi": "MarathiName 107"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.6,
+      "max": 28.5
+    },
+    "depth_range_meters": [
+      9,
+      235
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-108",
+    "common_name": "Emperor Fish Variant 108",
+    "scientific_name": "Lethrinus microdon sub. 108",
+    "local_names": {
+      "tamil": "TamilName 108",
+      "malayalam": "MalayalamName 108",
+      "marathi": "MarathiName 108"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24.6,
+      "max": 28.6
+    },
+    "depth_range_meters": [
+      15,
+      493
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-109",
+    "common_name": "Skipjack Tuna Variant 109",
+    "scientific_name": "Katsuwonus pelamis sub. 109",
+    "local_names": {
+      "tamil": "TamilName 109",
+      "malayalam": "MalayalamName 109",
+      "marathi": "MarathiName 109"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 29.6
+    },
+    "depth_range_meters": [
+      7,
+      169
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-110",
+    "common_name": "Indian Mackerel Variant 110",
+    "scientific_name": "Rastrelliger kanagurta sub. 110",
+    "local_names": {
+      "tamil": "TamilName 110",
+      "malayalam": "MalayalamName 110",
+      "marathi": "MarathiName 110"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      18,
+      174
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-111",
+    "common_name": "Oil Sardine Variant 111",
+    "scientific_name": "Sardinella longiceps sub. 111",
+    "local_names": {
+      "tamil": "TamilName 111",
+      "malayalam": "MalayalamName 111",
+      "marathi": "MarathiName 111"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24.6,
+      "max": 28.8
+    },
+    "depth_range_meters": [
+      18,
+      347
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-112",
+    "common_name": "Yellowfin Tuna Variant 112",
+    "scientific_name": "Thunnus albacares sub. 112",
+    "local_names": {
+      "tamil": "TamilName 112",
+      "malayalam": "MalayalamName 112",
+      "marathi": "MarathiName 112"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 22.4,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      6,
+      289
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-113",
+    "common_name": "King Seer Fish Variant 113",
+    "scientific_name": "Scomberomorus commerson sub. 113",
+    "local_names": {
+      "tamil": "TamilName 113",
+      "malayalam": "MalayalamName 113",
+      "marathi": "MarathiName 113"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.1,
+      "max": 30
+    },
+    "depth_range_meters": [
+      17,
+      450
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-114",
+    "common_name": "Silver Pomfret Variant 114",
+    "scientific_name": "Pampus argenteus sub. 114",
+    "local_names": {
+      "tamil": "TamilName 114",
+      "malayalam": "MalayalamName 114",
+      "marathi": "MarathiName 114"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.1,
+      "max": 30.7
+    },
+    "depth_range_meters": [
+      18,
+      57
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-115",
+    "common_name": "Bombay Duck Variant 115",
+    "scientific_name": "Harpadon nehereus sub. 115",
+    "local_names": {
+      "tamil": "TamilName 115",
+      "malayalam": "MalayalamName 115",
+      "marathi": "MarathiName 115"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 27.5
+    },
+    "depth_range_meters": [
+      24,
+      276
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-116",
+    "common_name": "Malabar Trevally Variant 116",
+    "scientific_name": "Carangoides malabaricus sub. 116",
+    "local_names": {
+      "tamil": "TamilName 116",
+      "malayalam": "MalayalamName 116",
+      "marathi": "MarathiName 116"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.1,
+      "max": 28.7
+    },
+    "depth_range_meters": [
+      12,
+      76
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-117",
+    "common_name": "Ribbon Fish Variant 117",
+    "scientific_name": "Trichiurus lepturus sub. 117",
+    "local_names": {
+      "tamil": "TamilName 117",
+      "malayalam": "MalayalamName 117",
+      "marathi": "MarathiName 117"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.2,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      28,
+      83
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-118",
+    "common_name": "Emperor Fish Variant 118",
+    "scientific_name": "Lethrinus microdon sub. 118",
+    "local_names": {
+      "tamil": "TamilName 118",
+      "malayalam": "MalayalamName 118",
+      "marathi": "MarathiName 118"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.4,
+      "max": 29.4
+    },
+    "depth_range_meters": [
+      17,
+      291
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-119",
+    "common_name": "Skipjack Tuna Variant 119",
+    "scientific_name": "Katsuwonus pelamis sub. 119",
+    "local_names": {
+      "tamil": "TamilName 119",
+      "malayalam": "MalayalamName 119",
+      "marathi": "MarathiName 119"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      24,
+      339
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-120",
+    "common_name": "Indian Mackerel Variant 120",
+    "scientific_name": "Rastrelliger kanagurta sub. 120",
+    "local_names": {
+      "tamil": "TamilName 120",
+      "malayalam": "MalayalamName 120",
+      "marathi": "MarathiName 120"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.7,
+      "max": 30.7
+    },
+    "depth_range_meters": [
+      15,
+      270
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-121",
+    "common_name": "Oil Sardine Variant 121",
+    "scientific_name": "Sardinella longiceps sub. 121",
+    "local_names": {
+      "tamil": "TamilName 121",
+      "malayalam": "MalayalamName 121",
+      "marathi": "MarathiName 121"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.5,
+      "max": 28
+    },
+    "depth_range_meters": [
+      6,
+      413
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-122",
+    "common_name": "Yellowfin Tuna Variant 122",
+    "scientific_name": "Thunnus albacares sub. 122",
+    "local_names": {
+      "tamil": "TamilName 122",
+      "malayalam": "MalayalamName 122",
+      "marathi": "MarathiName 122"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 27
+    },
+    "depth_range_meters": [
+      30,
+      400
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-123",
+    "common_name": "King Seer Fish Variant 123",
+    "scientific_name": "Scomberomorus commerson sub. 123",
+    "local_names": {
+      "tamil": "TamilName 123",
+      "malayalam": "MalayalamName 123",
+      "marathi": "MarathiName 123"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.7,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      10,
+      372
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-124",
+    "common_name": "Silver Pomfret Variant 124",
+    "scientific_name": "Pampus argenteus sub. 124",
+    "local_names": {
+      "tamil": "TamilName 124",
+      "malayalam": "MalayalamName 124",
+      "marathi": "MarathiName 124"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 29.2
+    },
+    "depth_range_meters": [
+      13,
+      302
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-125",
+    "common_name": "Bombay Duck Variant 125",
+    "scientific_name": "Harpadon nehereus sub. 125",
+    "local_names": {
+      "tamil": "TamilName 125",
+      "malayalam": "MalayalamName 125",
+      "marathi": "MarathiName 125"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      21,
+      276
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-126",
+    "common_name": "Malabar Trevally Variant 126",
+    "scientific_name": "Carangoides malabaricus sub. 126",
+    "local_names": {
+      "tamil": "TamilName 126",
+      "malayalam": "MalayalamName 126",
+      "marathi": "MarathiName 126"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 30.1
+    },
+    "depth_range_meters": [
+      19,
+      317
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-127",
+    "common_name": "Ribbon Fish Variant 127",
+    "scientific_name": "Trichiurus lepturus sub. 127",
+    "local_names": {
+      "tamil": "TamilName 127",
+      "malayalam": "MalayalamName 127",
+      "marathi": "MarathiName 127"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 30.3
+    },
+    "depth_range_meters": [
+      15,
+      84
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-128",
+    "common_name": "Emperor Fish Variant 128",
+    "scientific_name": "Lethrinus microdon sub. 128",
+    "local_names": {
+      "tamil": "TamilName 128",
+      "malayalam": "MalayalamName 128",
+      "marathi": "MarathiName 128"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24.8,
+      "max": 30.3
+    },
+    "depth_range_meters": [
+      13,
+      114
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-129",
+    "common_name": "Skipjack Tuna Variant 129",
+    "scientific_name": "Katsuwonus pelamis sub. 129",
+    "local_names": {
+      "tamil": "TamilName 129",
+      "malayalam": "MalayalamName 129",
+      "marathi": "MarathiName 129"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.9,
+      "max": 28.3
+    },
+    "depth_range_meters": [
+      9,
+      453
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-130",
+    "common_name": "Indian Mackerel Variant 130",
+    "scientific_name": "Rastrelliger kanagurta sub. 130",
+    "local_names": {
+      "tamil": "TamilName 130",
+      "malayalam": "MalayalamName 130",
+      "marathi": "MarathiName 130"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 22.3,
+      "max": 30.1
+    },
+    "depth_range_meters": [
+      18,
+      174
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-131",
+    "common_name": "Oil Sardine Variant 131",
+    "scientific_name": "Sardinella longiceps sub. 131",
+    "local_names": {
+      "tamil": "TamilName 131",
+      "malayalam": "MalayalamName 131",
+      "marathi": "MarathiName 131"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.8,
+      "max": 30.2
+    },
+    "depth_range_meters": [
+      14,
+      313
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-132",
+    "common_name": "Yellowfin Tuna Variant 132",
+    "scientific_name": "Thunnus albacares sub. 132",
+    "local_names": {
+      "tamil": "TamilName 132",
+      "malayalam": "MalayalamName 132",
+      "marathi": "MarathiName 132"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.1,
+      "max": 29.7
+    },
+    "depth_range_meters": [
+      7,
+      88
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-133",
+    "common_name": "King Seer Fish Variant 133",
+    "scientific_name": "Scomberomorus commerson sub. 133",
+    "local_names": {
+      "tamil": "TamilName 133",
+      "malayalam": "MalayalamName 133",
+      "marathi": "MarathiName 133"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 22.7,
+      "max": 28.8
+    },
+    "depth_range_meters": [
+      26,
+      430
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-134",
+    "common_name": "Silver Pomfret Variant 134",
+    "scientific_name": "Pampus argenteus sub. 134",
+    "local_names": {
+      "tamil": "TamilName 134",
+      "malayalam": "MalayalamName 134",
+      "marathi": "MarathiName 134"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.6,
+      "max": 30.7
+    },
+    "depth_range_meters": [
+      11,
+      75
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-135",
+    "common_name": "Bombay Duck Variant 135",
+    "scientific_name": "Harpadon nehereus sub. 135",
+    "local_names": {
+      "tamil": "TamilName 135",
+      "malayalam": "MalayalamName 135",
+      "marathi": "MarathiName 135"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23,
+      "max": 27.1
+    },
+    "depth_range_meters": [
+      13,
+      284
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-136",
+    "common_name": "Malabar Trevally Variant 136",
+    "scientific_name": "Carangoides malabaricus sub. 136",
+    "local_names": {
+      "tamil": "TamilName 136",
+      "malayalam": "MalayalamName 136",
+      "marathi": "MarathiName 136"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 25.4,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      14,
+      159
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-137",
+    "common_name": "Ribbon Fish Variant 137",
+    "scientific_name": "Trichiurus lepturus sub. 137",
+    "local_names": {
+      "tamil": "TamilName 137",
+      "malayalam": "MalayalamName 137",
+      "marathi": "MarathiName 137"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      13,
+      319
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-138",
+    "common_name": "Emperor Fish Variant 138",
+    "scientific_name": "Lethrinus microdon sub. 138",
+    "local_names": {
+      "tamil": "TamilName 138",
+      "malayalam": "MalayalamName 138",
+      "marathi": "MarathiName 138"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 27.6
+    },
+    "depth_range_meters": [
+      7,
+      220
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-139",
+    "common_name": "Skipjack Tuna Variant 139",
+    "scientific_name": "Katsuwonus pelamis sub. 139",
+    "local_names": {
+      "tamil": "TamilName 139",
+      "malayalam": "MalayalamName 139",
+      "marathi": "MarathiName 139"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.7,
+      "max": 30.1
+    },
+    "depth_range_meters": [
+      22,
+      260
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-140",
+    "common_name": "Indian Mackerel Variant 140",
+    "scientific_name": "Rastrelliger kanagurta sub. 140",
+    "local_names": {
+      "tamil": "TamilName 140",
+      "malayalam": "MalayalamName 140",
+      "marathi": "MarathiName 140"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.7,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      7,
+      215
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-141",
+    "common_name": "Oil Sardine Variant 141",
+    "scientific_name": "Sardinella longiceps sub. 141",
+    "local_names": {
+      "tamil": "TamilName 141",
+      "malayalam": "MalayalamName 141",
+      "marathi": "MarathiName 141"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.4,
+      "max": 27.9
+    },
+    "depth_range_meters": [
+      9,
+      482
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-142",
+    "common_name": "Yellowfin Tuna Variant 142",
+    "scientific_name": "Thunnus albacares sub. 142",
+    "local_names": {
+      "tamil": "TamilName 142",
+      "malayalam": "MalayalamName 142",
+      "marathi": "MarathiName 142"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24.7,
+      "max": 28.3
+    },
+    "depth_range_meters": [
+      14,
+      448
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-143",
+    "common_name": "King Seer Fish Variant 143",
+    "scientific_name": "Scomberomorus commerson sub. 143",
+    "local_names": {
+      "tamil": "TamilName 143",
+      "malayalam": "MalayalamName 143",
+      "marathi": "MarathiName 143"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.8,
+      "max": 28.6
+    },
+    "depth_range_meters": [
+      19,
+      476
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-144",
+    "common_name": "Silver Pomfret Variant 144",
+    "scientific_name": "Pampus argenteus sub. 144",
+    "local_names": {
+      "tamil": "TamilName 144",
+      "malayalam": "MalayalamName 144",
+      "marathi": "MarathiName 144"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 30.7
+    },
+    "depth_range_meters": [
+      18,
+      261
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-145",
+    "common_name": "Bombay Duck Variant 145",
+    "scientific_name": "Harpadon nehereus sub. 145",
+    "local_names": {
+      "tamil": "TamilName 145",
+      "malayalam": "MalayalamName 145",
+      "marathi": "MarathiName 145"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      7,
+      281
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-146",
+    "common_name": "Malabar Trevally Variant 146",
+    "scientific_name": "Carangoides malabaricus sub. 146",
+    "local_names": {
+      "tamil": "TamilName 146",
+      "malayalam": "MalayalamName 146",
+      "marathi": "MarathiName 146"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.6,
+      "max": 28.9
+    },
+    "depth_range_meters": [
+      28,
+      266
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-147",
+    "common_name": "Ribbon Fish Variant 147",
+    "scientific_name": "Trichiurus lepturus sub. 147",
+    "local_names": {
+      "tamil": "TamilName 147",
+      "malayalam": "MalayalamName 147",
+      "marathi": "MarathiName 147"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 25,
+      "max": 27.7
+    },
+    "depth_range_meters": [
+      29,
+      487
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-148",
+    "common_name": "Emperor Fish Variant 148",
+    "scientific_name": "Lethrinus microdon sub. 148",
+    "local_names": {
+      "tamil": "TamilName 148",
+      "malayalam": "MalayalamName 148",
+      "marathi": "MarathiName 148"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 28.4
+    },
+    "depth_range_meters": [
+      8,
+      420
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-149",
+    "common_name": "Skipjack Tuna Variant 149",
+    "scientific_name": "Katsuwonus pelamis sub. 149",
+    "local_names": {
+      "tamil": "TamilName 149",
+      "malayalam": "MalayalamName 149",
+      "marathi": "MarathiName 149"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.8,
+      "max": 29.4
+    },
+    "depth_range_meters": [
+      19,
+      423
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-150",
+    "common_name": "Indian Mackerel Variant 150",
+    "scientific_name": "Rastrelliger kanagurta sub. 150",
+    "local_names": {
+      "tamil": "TamilName 150",
+      "malayalam": "MalayalamName 150",
+      "marathi": "MarathiName 150"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 26,
+      "max": 30.1
+    },
+    "depth_range_meters": [
+      12,
+      183
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-151",
+    "common_name": "Oil Sardine Variant 151",
+    "scientific_name": "Sardinella longiceps sub. 151",
+    "local_names": {
+      "tamil": "TamilName 151",
+      "malayalam": "MalayalamName 151",
+      "marathi": "MarathiName 151"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 22.9,
+      "max": 27
+    },
+    "depth_range_meters": [
+      6,
+      208
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-152",
+    "common_name": "Yellowfin Tuna Variant 152",
+    "scientific_name": "Thunnus albacares sub. 152",
+    "local_names": {
+      "tamil": "TamilName 152",
+      "malayalam": "MalayalamName 152",
+      "marathi": "MarathiName 152"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 28.6
+    },
+    "depth_range_meters": [
+      25,
+      128
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-153",
+    "common_name": "King Seer Fish Variant 153",
+    "scientific_name": "Scomberomorus commerson sub. 153",
+    "local_names": {
+      "tamil": "TamilName 153",
+      "malayalam": "MalayalamName 153",
+      "marathi": "MarathiName 153"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 29.9
+    },
+    "depth_range_meters": [
+      26,
+      493
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-154",
+    "common_name": "Silver Pomfret Variant 154",
+    "scientific_name": "Pampus argenteus sub. 154",
+    "local_names": {
+      "tamil": "TamilName 154",
+      "malayalam": "MalayalamName 154",
+      "marathi": "MarathiName 154"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 30.6
+    },
+    "depth_range_meters": [
+      26,
+      435
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-155",
+    "common_name": "Bombay Duck Variant 155",
+    "scientific_name": "Harpadon nehereus sub. 155",
+    "local_names": {
+      "tamil": "TamilName 155",
+      "malayalam": "MalayalamName 155",
+      "marathi": "MarathiName 155"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 24.4,
+      "max": 29.4
+    },
+    "depth_range_meters": [
+      15,
+      66
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-156",
+    "common_name": "Malabar Trevally Variant 156",
+    "scientific_name": "Carangoides malabaricus sub. 156",
+    "local_names": {
+      "tamil": "TamilName 156",
+      "malayalam": "MalayalamName 156",
+      "marathi": "MarathiName 156"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 29.3
+    },
+    "depth_range_meters": [
+      15,
+      298
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-157",
+    "common_name": "Ribbon Fish Variant 157",
+    "scientific_name": "Trichiurus lepturus sub. 157",
+    "local_names": {
+      "tamil": "TamilName 157",
+      "malayalam": "MalayalamName 157",
+      "marathi": "MarathiName 157"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24.3,
+      "max": 28.1
+    },
+    "depth_range_meters": [
+      29,
+      101
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-158",
+    "common_name": "Emperor Fish Variant 158",
+    "scientific_name": "Lethrinus microdon sub. 158",
+    "local_names": {
+      "tamil": "TamilName 158",
+      "malayalam": "MalayalamName 158",
+      "marathi": "MarathiName 158"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 28.5
+    },
+    "depth_range_meters": [
+      6,
+      91
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-159",
+    "common_name": "Skipjack Tuna Variant 159",
+    "scientific_name": "Katsuwonus pelamis sub. 159",
+    "local_names": {
+      "tamil": "TamilName 159",
+      "malayalam": "MalayalamName 159",
+      "marathi": "MarathiName 159"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.7,
+      "max": 27.8
+    },
+    "depth_range_meters": [
+      28,
+      317
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-160",
+    "common_name": "Indian Mackerel Variant 160",
+    "scientific_name": "Rastrelliger kanagurta sub. 160",
+    "local_names": {
+      "tamil": "TamilName 160",
+      "malayalam": "MalayalamName 160",
+      "marathi": "MarathiName 160"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.1,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      29,
+      357
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-161",
+    "common_name": "Oil Sardine Variant 161",
+    "scientific_name": "Sardinella longiceps sub. 161",
+    "local_names": {
+      "tamil": "TamilName 161",
+      "malayalam": "MalayalamName 161",
+      "marathi": "MarathiName 161"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25,
+      "max": 27.8
+    },
+    "depth_range_meters": [
+      26,
+      499
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-162",
+    "common_name": "Yellowfin Tuna Variant 162",
+    "scientific_name": "Thunnus albacares sub. 162",
+    "local_names": {
+      "tamil": "TamilName 162",
+      "malayalam": "MalayalamName 162",
+      "marathi": "MarathiName 162"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 25.2,
+      "max": 27.7
+    },
+    "depth_range_meters": [
+      29,
+      343
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-163",
+    "common_name": "King Seer Fish Variant 163",
+    "scientific_name": "Scomberomorus commerson sub. 163",
+    "local_names": {
+      "tamil": "TamilName 163",
+      "malayalam": "MalayalamName 163",
+      "marathi": "MarathiName 163"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 25.6,
+      "max": 28.8
+    },
+    "depth_range_meters": [
+      7,
+      409
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-164",
+    "common_name": "Silver Pomfret Variant 164",
+    "scientific_name": "Pampus argenteus sub. 164",
+    "local_names": {
+      "tamil": "TamilName 164",
+      "malayalam": "MalayalamName 164",
+      "marathi": "MarathiName 164"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 26,
+      "max": 30.7
+    },
+    "depth_range_meters": [
+      26,
+      407
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-165",
+    "common_name": "Bombay Duck Variant 165",
+    "scientific_name": "Harpadon nehereus sub. 165",
+    "local_names": {
+      "tamil": "TamilName 165",
+      "malayalam": "MalayalamName 165",
+      "marathi": "MarathiName 165"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 30.7
+    },
+    "depth_range_meters": [
+      10,
+      248
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-166",
+    "common_name": "Malabar Trevally Variant 166",
+    "scientific_name": "Carangoides malabaricus sub. 166",
+    "local_names": {
+      "tamil": "TamilName 166",
+      "malayalam": "MalayalamName 166",
+      "marathi": "MarathiName 166"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 25.2,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      17,
+      258
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-167",
+    "common_name": "Ribbon Fish Variant 167",
+    "scientific_name": "Trichiurus lepturus sub. 167",
+    "local_names": {
+      "tamil": "TamilName 167",
+      "malayalam": "MalayalamName 167",
+      "marathi": "MarathiName 167"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 29.5
+    },
+    "depth_range_meters": [
+      19,
+      230
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-168",
+    "common_name": "Emperor Fish Variant 168",
+    "scientific_name": "Lethrinus microdon sub. 168",
+    "local_names": {
+      "tamil": "TamilName 168",
+      "malayalam": "MalayalamName 168",
+      "marathi": "MarathiName 168"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.1,
+      "max": 29.6
+    },
+    "depth_range_meters": [
+      27,
+      79
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-169",
+    "common_name": "Skipjack Tuna Variant 169",
+    "scientific_name": "Katsuwonus pelamis sub. 169",
+    "local_names": {
+      "tamil": "TamilName 169",
+      "malayalam": "MalayalamName 169",
+      "marathi": "MarathiName 169"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 22.8,
+      "max": 28.4
+    },
+    "depth_range_meters": [
+      27,
+      410
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-170",
+    "common_name": "Indian Mackerel Variant 170",
+    "scientific_name": "Rastrelliger kanagurta sub. 170",
+    "local_names": {
+      "tamil": "TamilName 170",
+      "malayalam": "MalayalamName 170",
+      "marathi": "MarathiName 170"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.7,
+      "max": 30.8
+    },
+    "depth_range_meters": [
+      16,
+      314
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-171",
+    "common_name": "Oil Sardine Variant 171",
+    "scientific_name": "Sardinella longiceps sub. 171",
+    "local_names": {
+      "tamil": "TamilName 171",
+      "malayalam": "MalayalamName 171",
+      "marathi": "MarathiName 171"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 22.6,
+      "max": 27
+    },
+    "depth_range_meters": [
+      29,
+      76
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-172",
+    "common_name": "Yellowfin Tuna Variant 172",
+    "scientific_name": "Thunnus albacares sub. 172",
+    "local_names": {
+      "tamil": "TamilName 172",
+      "malayalam": "MalayalamName 172",
+      "marathi": "MarathiName 172"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.8,
+      "max": 29.1
+    },
+    "depth_range_meters": [
+      22,
+      153
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-173",
+    "common_name": "King Seer Fish Variant 173",
+    "scientific_name": "Scomberomorus commerson sub. 173",
+    "local_names": {
+      "tamil": "TamilName 173",
+      "malayalam": "MalayalamName 173",
+      "marathi": "MarathiName 173"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 30.6
+    },
+    "depth_range_meters": [
+      20,
+      56
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-174",
+    "common_name": "Silver Pomfret Variant 174",
+    "scientific_name": "Pampus argenteus sub. 174",
+    "local_names": {
+      "tamil": "TamilName 174",
+      "malayalam": "MalayalamName 174",
+      "marathi": "MarathiName 174"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 22.1,
+      "max": 29.3
+    },
+    "depth_range_meters": [
+      26,
+      448
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-175",
+    "common_name": "Bombay Duck Variant 175",
+    "scientific_name": "Harpadon nehereus sub. 175",
+    "local_names": {
+      "tamil": "TamilName 175",
+      "malayalam": "MalayalamName 175",
+      "marathi": "MarathiName 175"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 30.6
+    },
+    "depth_range_meters": [
+      17,
+      330
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-176",
+    "common_name": "Malabar Trevally Variant 176",
+    "scientific_name": "Carangoides malabaricus sub. 176",
+    "local_names": {
+      "tamil": "TamilName 176",
+      "malayalam": "MalayalamName 176",
+      "marathi": "MarathiName 176"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.8,
+      "max": 29
+    },
+    "depth_range_meters": [
+      26,
+      299
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-177",
+    "common_name": "Ribbon Fish Variant 177",
+    "scientific_name": "Trichiurus lepturus sub. 177",
+    "local_names": {
+      "tamil": "TamilName 177",
+      "malayalam": "MalayalamName 177",
+      "marathi": "MarathiName 177"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.5,
+      "max": 28.4
+    },
+    "depth_range_meters": [
+      6,
+      216
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-178",
+    "common_name": "Emperor Fish Variant 178",
+    "scientific_name": "Lethrinus microdon sub. 178",
+    "local_names": {
+      "tamil": "TamilName 178",
+      "malayalam": "MalayalamName 178",
+      "marathi": "MarathiName 178"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 25.3,
+      "max": 28.9
+    },
+    "depth_range_meters": [
+      11,
+      384
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-179",
+    "common_name": "Skipjack Tuna Variant 179",
+    "scientific_name": "Katsuwonus pelamis sub. 179",
+    "local_names": {
+      "tamil": "TamilName 179",
+      "malayalam": "MalayalamName 179",
+      "marathi": "MarathiName 179"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 23.3,
+      "max": 29.8
+    },
+    "depth_range_meters": [
+      23,
+      101
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-180",
+    "common_name": "Indian Mackerel Variant 180",
+    "scientific_name": "Rastrelliger kanagurta sub. 180",
+    "local_names": {
+      "tamil": "TamilName 180",
+      "malayalam": "MalayalamName 180",
+      "marathi": "MarathiName 180"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24.9,
+      "max": 29.8
+    },
+    "depth_range_meters": [
+      16,
+      182
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-181",
+    "common_name": "Oil Sardine Variant 181",
+    "scientific_name": "Sardinella longiceps sub. 181",
+    "local_names": {
+      "tamil": "TamilName 181",
+      "malayalam": "MalayalamName 181",
+      "marathi": "MarathiName 181"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.2,
+      "max": 29.5
+    },
+    "depth_range_meters": [
+      23,
+      394
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-182",
+    "common_name": "Yellowfin Tuna Variant 182",
+    "scientific_name": "Thunnus albacares sub. 182",
+    "local_names": {
+      "tamil": "TamilName 182",
+      "malayalam": "MalayalamName 182",
+      "marathi": "MarathiName 182"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 23.5,
+      "max": 30
+    },
+    "depth_range_meters": [
+      12,
+      471
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-183",
+    "common_name": "King Seer Fish Variant 183",
+    "scientific_name": "Scomberomorus commerson sub. 183",
+    "local_names": {
+      "tamil": "TamilName 183",
+      "malayalam": "MalayalamName 183",
+      "marathi": "MarathiName 183"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 25.7,
+      "max": 27.1
+    },
+    "depth_range_meters": [
+      6,
+      275
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-184",
+    "common_name": "Silver Pomfret Variant 184",
+    "scientific_name": "Pampus argenteus sub. 184",
+    "local_names": {
+      "tamil": "TamilName 184",
+      "malayalam": "MalayalamName 184",
+      "marathi": "MarathiName 184"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24.7,
+      "max": 30.8
+    },
+    "depth_range_meters": [
+      5,
+      184
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-185",
+    "common_name": "Bombay Duck Variant 185",
+    "scientific_name": "Harpadon nehereus sub. 185",
+    "local_names": {
+      "tamil": "TamilName 185",
+      "malayalam": "MalayalamName 185",
+      "marathi": "MarathiName 185"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.6,
+      "max": 29.9
+    },
+    "depth_range_meters": [
+      25,
+      337
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-186",
+    "common_name": "Malabar Trevally Variant 186",
+    "scientific_name": "Carangoides malabaricus sub. 186",
+    "local_names": {
+      "tamil": "TamilName 186",
+      "malayalam": "MalayalamName 186",
+      "marathi": "MarathiName 186"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 23.2,
+      "max": 27.3
+    },
+    "depth_range_meters": [
+      10,
+      170
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-187",
+    "common_name": "Ribbon Fish Variant 187",
+    "scientific_name": "Trichiurus lepturus sub. 187",
+    "local_names": {
+      "tamil": "TamilName 187",
+      "malayalam": "MalayalamName 187",
+      "marathi": "MarathiName 187"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.8,
+      "max": 27.7
+    },
+    "depth_range_meters": [
+      23,
+      497
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-188",
+    "common_name": "Emperor Fish Variant 188",
+    "scientific_name": "Lethrinus microdon sub. 188",
+    "local_names": {
+      "tamil": "TamilName 188",
+      "malayalam": "MalayalamName 188",
+      "marathi": "MarathiName 188"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.1,
+      "max": 27.4
+    },
+    "depth_range_meters": [
+      27,
+      196
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-189",
+    "common_name": "Skipjack Tuna Variant 189",
+    "scientific_name": "Katsuwonus pelamis sub. 189",
+    "local_names": {
+      "tamil": "TamilName 189",
+      "malayalam": "MalayalamName 189",
+      "marathi": "MarathiName 189"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 22.5,
+      "max": 28.5
+    },
+    "depth_range_meters": [
+      30,
+      300
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-190",
+    "common_name": "Indian Mackerel Variant 190",
+    "scientific_name": "Rastrelliger kanagurta sub. 190",
+    "local_names": {
+      "tamil": "TamilName 190",
+      "malayalam": "MalayalamName 190",
+      "marathi": "MarathiName 190"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.6,
+      "max": 27.9
+    },
+    "depth_range_meters": [
+      17,
+      494
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-191",
+    "common_name": "Oil Sardine Variant 191",
+    "scientific_name": "Sardinella longiceps sub. 191",
+    "local_names": {
+      "tamil": "TamilName 191",
+      "malayalam": "MalayalamName 191",
+      "marathi": "MarathiName 191"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 27.9
+    },
+    "depth_range_meters": [
+      6,
+      407
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-192",
+    "common_name": "Yellowfin Tuna Variant 192",
+    "scientific_name": "Thunnus albacares sub. 192",
+    "local_names": {
+      "tamil": "TamilName 192",
+      "malayalam": "MalayalamName 192",
+      "marathi": "MarathiName 192"
+    },
+    "habitat": "Demersal",
+    "optimal_sst_celsius": {
+      "min": 25.8,
+      "max": 31
+    },
+    "depth_range_meters": [
+      7,
+      198
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-193",
+    "common_name": "King Seer Fish Variant 193",
+    "scientific_name": "Scomberomorus commerson sub. 193",
+    "local_names": {
+      "tamil": "TamilName 193",
+      "malayalam": "MalayalamName 193",
+      "marathi": "MarathiName 193"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 27.8
+    },
+    "depth_range_meters": [
+      20,
+      213
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-194",
+    "common_name": "Silver Pomfret Variant 194",
+    "scientific_name": "Pampus argenteus sub. 194",
+    "local_names": {
+      "tamil": "TamilName 194",
+      "malayalam": "MalayalamName 194",
+      "marathi": "MarathiName 194"
+    },
+    "habitat": "Coastal pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.6,
+      "max": 30.1
+    },
+    "depth_range_meters": [
+      21,
+      182
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-195",
+    "common_name": "Bombay Duck Variant 195",
+    "scientific_name": "Harpadon nehereus sub. 195",
+    "local_names": {
+      "tamil": "TamilName 195",
+      "malayalam": "MalayalamName 195",
+      "marathi": "MarathiName 195"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 28.9
+    },
+    "depth_range_meters": [
+      24,
+      148
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-196",
+    "common_name": "Malabar Trevally Variant 196",
+    "scientific_name": "Carangoides malabaricus sub. 196",
+    "local_names": {
+      "tamil": "TamilName 196",
+      "malayalam": "MalayalamName 196",
+      "marathi": "MarathiName 196"
+    },
+    "habitat": "Pelagic-neritic",
+    "optimal_sst_celsius": {
+      "min": 24,
+      "max": 27.2
+    },
+    "depth_range_meters": [
+      15,
+      160
+    ],
+    "conservation_status": "Least Concern"
+  },
+  {
+    "species_id": "SPEC-197",
+    "common_name": "Ribbon Fish Variant 197",
+    "scientific_name": "Trichiurus lepturus sub. 197",
+    "local_names": {
+      "tamil": "TamilName 197",
+      "malayalam": "MalayalamName 197",
+      "marathi": "MarathiName 197"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 25.3,
+      "max": 28.2
+    },
+    "depth_range_meters": [
+      12,
+      240
+    ],
+    "conservation_status": "Near Threatened"
+  },
+  {
+    "species_id": "SPEC-198",
+    "common_name": "Emperor Fish Variant 198",
+    "scientific_name": "Lethrinus microdon sub. 198",
+    "local_names": {
+      "tamil": "TamilName 198",
+      "malayalam": "MalayalamName 198",
+      "marathi": "MarathiName 198"
+    },
+    "habitat": "Oceanic pelagic",
+    "optimal_sst_celsius": {
+      "min": 24.2,
+      "max": 30.5
+    },
+    "depth_range_meters": [
+      24,
+      256
+    ],
+    "conservation_status": "Vulnerable"
+  },
+  {
+    "species_id": "SPEC-199",
+    "common_name": "Skipjack Tuna Variant 199",
+    "scientific_name": "Katsuwonus pelamis sub. 199",
+    "local_names": {
+      "tamil": "TamilName 199",
+      "malayalam": "MalayalamName 199",
+      "marathi": "MarathiName 199"
+    },
+    "habitat": "Benthic",
+    "optimal_sst_celsius": {
+      "min": 25.5,
+      "max": 30.6
+    },
+    "depth_range_meters": [
+      24,
+      404
+    ],
+    "conservation_status": "Data Deficient"
+  },
+  {
+    "species_id": "SPEC-200",
+    "common_name": "Indian Mackerel Variant 200",
+    "scientific_name": "Rastrelliger kanagurta sub. 200",
+    "local_names": {
+      "tamil": "TamilName 200",
+      "malayalam": "MalayalamName 200",
+      "marathi": "MarathiName 200"
+    },
+    "habitat": "Coastal & Offshore Reefs",
+    "optimal_sst_celsius": {
+      "min": 23.6,
+      "max": 27.1
+    },
+    "depth_range_meters": [
+      22,
+      282
+    ],
+    "conservation_status": "Data Deficient"
+  }
+]

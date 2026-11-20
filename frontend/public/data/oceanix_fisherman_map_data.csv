@@ -1,0 +1,462 @@
+layer,name,species,latitude,longitude,availability_percent,temperature_c,depth_m,wave_height_m,fishing_pressure,suitability,status
+port,Chennai Port,,13.0827,80.2707,,,,,,,PORT
+port,Tuticorin Port,,8.7642,78.1348,,,,,,,PORT
+port,Kochi Port,,9.9312,76.2673,,,,,,,PORT
+port,Mangalore Port,,12.9141,74.856,,,,,,,PORT
+port,Mumbai Port,,18.9402,72.8356,,,,,,,PORT
+port,Visakhapatnam Port,,17.6868,83.2185,,,,,,,PORT
+port,Paradip Port,,20.2961,86.611,,,,,,,PORT
+port,Kandla Port,,23.0333,70.2167,,,,,,,PORT
+port,Colombo Port,,6.9271,79.8612,,,,,,,PORT
+fishing_zone,Kerala Offshore Zone,Tuna;Sardine;Mackerel,9.2,75.75,88,27.4,120,0.8,Medium,High,RECOMMENDED
+fishing_zone,Kochi Fishing Ground,Tuna;Sardine;Mackerel,9.6,75.8,91,27.1,95,0.7,High,High,RECOMMENDED
+fishing_zone,Mangalore Fishing Ground,Tuna;Sardine;Mackerel,13.0,74.4,82,26.8,145,1.0,Medium,High,RECOMMENDED
+fishing_zone,Goa Offshore Zone,Tuna;Sardine;Mackerel,15.0,73.3,76,27.0,180,1.2,Medium,Medium,RECOMMENDED
+fishing_zone,Mumbai Offshore Zone,Tuna;Sardine;Mackerel,18.2,72.2,71,28.1,210,1.4,High,Medium,RECOMMENDED
+fishing_zone,Gulf of Mannar Zone,Tuna;Sardine;Mackerel,9.0,78.8,86,28.0,65,0.6,High,High,RECOMMENDED
+fishing_zone,Palk Bay Zone,Tuna;Sardine;Mackerel,9.65,79.2,79,27.8,48,0.5,Medium,High,RECOMMENDED
+fishing_zone,Chennai Offshore Zone,Tuna;Sardine;Mackerel,13.0,80.8,74,28.4,90,0.9,Medium,Medium,RECOMMENDED
+fishing_zone,Andhra Offshore Zone,Tuna;Sardine;Mackerel,15.2,81.2,81,28.0,130,1.0,Medium,High,RECOMMENDED
+fishing_zone,Bay of Bengal Fishing Zone,Tuna;Sardine;Mackerel,17.0,84.0,77,27.6,220,1.3,High,High,RECOMMENDED
+fishing_zone,Odisha Offshore Zone,Tuna;Sardine;Mackerel,19.0,86.0,69,27.3,160,1.4,Medium,Medium,RECOMMENDED
+fishing_zone,West Bengal Offshore Zone,Tuna;Sardine;Mackerel,21.0,88.2,64,27.5,110,1.2,High,Medium,RECOMMENDED
+marine_life,Mackerel Observation 1,Mackerel,9.40761,76.31522,78,27.1,61,1.0,Low,High,ACTIVE
+marine_life,Pomfret Observation 2,Pomfret,8.43573,78.59616,89,29.1,296,0.7,Low,Medium,ACTIVE
+marine_life,Anchovy Observation 3,Anchovy,12.54551,74.53218,72,27.0,44,1.8,High,High,ACTIVE
+marine_life,Anchovy Observation 4,Anchovy,13.96779,73.6539,66,27.4,219,0.5,High,Medium,ACTIVE
+marine_life,Anchovy Observation 5,Anchovy,17.57168,71.93457,73,26.9,35,0.7,High,High,ACTIVE
+marine_life,Mackerel Observation 6,Mackerel,9.20865,79.09373,80,28.9,112,1.3,Medium,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 7,Indian Oil Sardine,13.22609,80.66072,43,28.9,262,0.9,Medium,Medium,ACTIVE
+marine_life,Pomfret Observation 8,Pomfret,16.02708,82.09952,58,26.9,116,1.6,Medium,Medium,ACTIVE
+marine_life,Tuna Observation 9,Tuna,18.21521,84.2555,61,25.6,165,1.0,High,Medium,ACTIVE
+marine_life,Mackerel Observation 10,Mackerel,19.6085,86.27474,65,28.4,53,0.9,Low,High,ACTIVE
+marine_life,Sardine Observation 11,Sardine,21.47203,88.16029,68,28.0,243,1.2,Medium,Medium,ACTIVE
+marine_life,Indian Oil Sardine Observation 12,Indian Oil Sardine,9.57962,75.6478,61,28.6,260,0.7,Medium,Medium,ACTIVE
+marine_life,Sardine Observation 13,Sardine,8.30256,78.67386,73,26.7,192,1.7,High,Medium,ACTIVE
+marine_life,Anchovy Observation 14,Anchovy,12.6835,74.83222,68,29.0,221,1.4,Medium,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 15,Indian Oil Sardine,14.90056,73.67342,52,27.0,312,0.9,High,High,ACTIVE
+marine_life,Tuna Observation 16,Tuna,17.81319,73.02888,69,26.3,166,1.5,Low,Medium,ACTIVE
+marine_life,Tuna Observation 17,Tuna,9.05904,79.11397,97,26.5,108,0.6,Low,High,ACTIVE
+marine_life,Anchovy Observation 18,Anchovy,13.02272,81.21332,70,26.4,252,1.4,Low,Medium,ACTIVE
+marine_life,Sardine Observation 19,Sardine,16.14706,81.19682,63,26.5,320,0.7,Medium,Medium,ACTIVE
+marine_life,Anchovy Observation 20,Anchovy,18.48629,84.83135,72,25.8,148,0.7,Medium,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 21,Indian Oil Sardine,19.96139,86.62845,60,28.6,132,0.7,Low,Medium,ACTIVE
+marine_life,Mackerel Observation 22,Mackerel,21.11816,88.23083,72,28.1,289,0.9,High,High,ACTIVE
+marine_life,Sardine Observation 23,Sardine,10.07268,75.66684,78,28.2,96,1.2,Medium,Medium,ACTIVE
+marine_life,Tuna Observation 24,Tuna,8.54712,78.17744,84,27.4,113,1.8,Medium,High,ACTIVE
+marine_life,Tuna Observation 25,Tuna,12.87578,74.79743,84,28.6,304,1.0,Low,High,ACTIVE
+marine_life,Anchovy Observation 26,Anchovy,14.95621,73.96633,58,28.8,224,0.4,Medium,Medium,ACTIVE
+marine_life,Indian Oil Sardine Observation 27,Indian Oil Sardine,18.21255,71.85658,96,27.9,101,1.4,Low,High,ACTIVE
+marine_life,Mackerel Observation 28,Mackerel,9.47302,79.42044,78,27.9,211,0.5,High,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 29,Indian Oil Sardine,12.89476,80.26719,71,28.9,169,0.9,Low,High,ACTIVE
+marine_life,Anchovy Observation 30,Anchovy,16.2196,81.97342,77,28.2,119,0.4,Low,High,ACTIVE
+marine_life,Pomfret Observation 31,Pomfret,18.08024,84.7726,79,28.3,334,0.9,Medium,Medium,ACTIVE
+marine_life,Anchovy Observation 32,Anchovy,20.09398,86.62443,67,26.6,153,1.6,High,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 33,Indian Oil Sardine,20.83449,87.8631,80,25.9,226,1.8,Medium,Medium,ACTIVE
+marine_life,Tuna Observation 34,Tuna,9.52383,76.29058,94,28.6,73,1.4,High,Medium,ACTIVE
+marine_life,Sardine Observation 35,Sardine,8.63546,78.29572,78,28.5,237,1.4,Medium,High,ACTIVE
+marine_life,Sardine Observation 36,Sardine,13.3026,73.8859,98,25.8,215,0.5,Low,High,ACTIVE
+marine_life,Sardine Observation 37,Sardine,14.55544,73.2225,66,25.6,127,1.2,Low,Medium,ACTIVE
+marine_life,Anchovy Observation 38,Anchovy,18.42623,72.20301,79,27.8,57,0.5,Medium,Medium,ACTIVE
+marine_life,Pomfret Observation 39,Pomfret,9.60582,78.98341,70,27.1,268,0.8,Medium,Medium,ACTIVE
+marine_life,Anchovy Observation 40,Anchovy,12.65513,80.50681,65,27.0,85,0.6,Medium,High,ACTIVE
+marine_life,Pomfret Observation 41,Pomfret,16.06399,81.77897,76,27.8,164,0.7,High,Medium,ACTIVE
+marine_life,Anchovy Observation 42,Anchovy,18.00621,83.99444,93,25.7,43,1.6,Low,High,ACTIVE
+marine_life,Pomfret Observation 43,Pomfret,19.37231,86.34237,55,27.1,157,1.3,Low,High,ACTIVE
+marine_life,Sardine Observation 44,Sardine,20.4089,87.837,70,29.0,190,1.2,Low,High,ACTIVE
+marine_life,Sardine Observation 45,Sardine,9.75061,76.37706,72,29.0,214,0.9,Low,Medium,ACTIVE
+marine_life,Anchovy Observation 46,Anchovy,9.20457,78.81683,66,26.9,337,1.7,Low,Medium,ACTIVE
+marine_life,Pomfret Observation 47,Pomfret,12.42897,74.34044,75,25.8,132,1.6,Medium,High,ACTIVE
+marine_life,Anchovy Observation 48,Anchovy,14.90881,73.21641,63,28.1,141,1.7,Low,Medium,ACTIVE
+marine_life,Pomfret Observation 49,Pomfret,18.60785,72.56236,81,29.2,162,0.9,High,High,ACTIVE
+marine_life,Pomfret Observation 50,Pomfret,9.49304,79.65998,79,26.4,247,1.4,High,Medium,ACTIVE
+marine_life,Anchovy Observation 51,Anchovy,13.04105,80.64463,65,28.8,154,0.4,Low,Medium,ACTIVE
+marine_life,Indian Oil Sardine Observation 52,Indian Oil Sardine,15.46867,81.26511,84,28.0,184,1.1,Low,Medium,ACTIVE
+marine_life,Mackerel Observation 53,Mackerel,18.23117,84.07726,67,28.9,341,1.8,Medium,Medium,ACTIVE
+marine_life,Mackerel Observation 54,Mackerel,19.80815,86.05969,75,25.9,75,1.5,Low,Medium,ACTIVE
+marine_life,Sardine Observation 55,Sardine,21.44002,87.90392,83,26.0,194,0.7,Low,Medium,ACTIVE
+marine_life,Tuna Observation 56,Tuna,9.99447,75.45769,68,27.7,142,1.4,High,Medium,ACTIVE
+marine_life,Sardine Observation 57,Sardine,8.74138,78.66661,68,27.2,48,0.6,Low,Medium,ACTIVE
+marine_life,Pomfret Observation 58,Pomfret,13.06468,74.74915,71,26.4,158,1.1,Low,High,ACTIVE
+marine_life,Sardine Observation 59,Sardine,14.53688,73.41724,74,25.8,207,1.8,Medium,Medium,ACTIVE
+marine_life,Tuna Observation 60,Tuna,18.16822,72.75447,72,27.8,216,1.7,Low,Medium,ACTIVE
+marine_life,Indian Oil Sardine Observation 61,Indian Oil Sardine,9.41525,79.68553,98,26.5,90,1.0,Medium,High,ACTIVE
+marine_life,Tuna Observation 62,Tuna,13.30875,80.35106,61,26.5,175,0.4,Low,Medium,ACTIVE
+marine_life,Pomfret Observation 63,Pomfret,15.88457,81.63362,70,27.7,324,0.5,Medium,High,ACTIVE
+marine_life,Tuna Observation 64,Tuna,18.06706,83.76428,80,28.4,183,1.8,High,Medium,ACTIVE
+marine_life,Mackerel Observation 65,Mackerel,19.72445,85.86089,75,27.2,162,0.8,High,High,ACTIVE
+marine_life,Pomfret Observation 66,Pomfret,21.24923,88.04465,75,29.2,207,1.5,Low,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 67,Indian Oil Sardine,9.95454,75.47155,63,26.5,96,1.6,Medium,High,ACTIVE
+marine_life,Sardine Observation 68,Sardine,8.59927,78.17884,61,27.4,277,1.1,Low,High,ACTIVE
+marine_life,Mackerel Observation 69,Mackerel,13.40837,73.96493,58,25.6,271,1.3,Medium,Medium,ACTIVE
+marine_life,Anchovy Observation 70,Anchovy,14.12685,73.02728,68,29.1,224,1.3,High,Medium,ACTIVE
+marine_life,Tuna Observation 71,Tuna,17.4683,72.79432,91,27.0,229,1.6,Low,Medium,ACTIVE
+marine_life,Sardine Observation 72,Sardine,9.2412,79.65456,72,28.3,51,0.5,Medium,Medium,ACTIVE
+marine_life,Mackerel Observation 73,Mackerel,13.00164,80.32187,70,26.0,70,0.6,Medium,High,ACTIVE
+marine_life,Tuna Observation 74,Tuna,16.18314,81.28644,71,28.8,181,1.3,Medium,Medium,ACTIVE
+marine_life,Pomfret Observation 75,Pomfret,17.99998,83.60313,55,25.6,205,1.1,Medium,High,ACTIVE
+marine_life,Pomfret Observation 76,Pomfret,19.82355,86.00444,55,26.7,59,1.1,Medium,Medium,ACTIVE
+marine_life,Pomfret Observation 77,Pomfret,21.01515,87.55407,74,29.1,201,1.7,Medium,High,ACTIVE
+marine_life,Sardine Observation 78,Sardine,9.83794,75.84065,61,28.3,41,0.8,High,Medium,ACTIVE
+marine_life,Anchovy Observation 79,Anchovy,9.01377,78.41518,70,27.5,107,0.8,Low,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 80,Indian Oil Sardine,12.17609,74.2687,59,26.7,68,1.6,Low,High,ACTIVE
+marine_life,Sardine Observation 81,Sardine,14.31164,73.69347,73,27.7,268,1.0,High,High,ACTIVE
+marine_life,Sardine Observation 82,Sardine,17.71891,72.32201,60,27.7,108,1.1,Medium,Medium,ACTIVE
+marine_life,Pomfret Observation 83,Pomfret,9.69811,79.02548,66,26.1,89,0.8,High,High,ACTIVE
+marine_life,Mackerel Observation 84,Mackerel,13.71580,80.15430,63,25.6,253,1.8,Medium,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 85,Indian Oil Sardine,16.0988,82.04261,71,28.2,292,1.4,High,High,ACTIVE
+marine_life,Pomfret Observation 86,Pomfret,18.46961,84.64016,77,26.2,133,1.0,Low,High,ACTIVE
+marine_life,Sardine Observation 87,Sardine,19.66513,85.49929,69,27.4,328,0.8,High,Medium,ACTIVE
+marine_life,Pomfret Observation 88,Pomfret,20.83,87.94055,73,25.7,346,0.9,Medium,High,ACTIVE
+marine_life,Tuna Observation 89,Tuna,9.18103,76.03595,71,27.7,284,0.5,Low,High,ACTIVE
+marine_life,Pomfret Observation 90,Pomfret,9.07835,78.42249,58,28.2,330,0.7,High,Medium,ACTIVE
+marine_life,Pomfret Observation 91,Pomfret,13.11346,74.59682,76,26.2,82,0.6,Low,Medium,ACTIVE
+marine_life,Anchovy Observation 92,Anchovy,14.71476,73.52999,66,26.7,218,1.4,High,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 93,Indian Oil Sardine,17.84003,72.45148,41,27.6,143,0.9,Medium,High,ACTIVE
+marine_life,Mackerel Observation 94,Mackerel,9.1366,78.74773,91,27.1,136,1.4,Medium,High,ACTIVE
+marine_life,Tuna Observation 95,Tuna,12.76675,81.09222,84,28.4,78,0.8,Low,Medium,ACTIVE
+marine_life,Indian Oil Sardine Observation 96,Indian Oil Sardine,16.31713,81.29359,73,28.1,188,1.5,Medium,High,ACTIVE
+marine_life,Pomfret Observation 97,Pomfret,18.40601,84.18389,68,28.4,77,0.7,Low,High,ACTIVE
+marine_life,Anchovy Observation 98,Anchovy,19.36586,86.12798,59,27.5,110,0.9,High,High,ACTIVE
+marine_life,Sardine Observation 99,Sardine,21.53099,88.10841,74,27.8,35,1.6,Low,High,ACTIVE
+marine_life,Tuna Observation 100,Tuna,8.87993,75.99678,98,27.6,224,1.0,Low,High,ACTIVE
+marine_life,Tuna Observation 101,Tuna,9.46468,78.95324,98,27.0,47,0.9,Low,Medium,ACTIVE
+marine_life,Anchovy Observation 102,Anchovy,12.93484,73.99855,78,27.5,324,0.9,Medium,Medium,ACTIVE
+marine_life,Mackerel Observation 103,Mackerel,14.80875,73.43788,78,26.1,40,0.8,Low,Medium,ACTIVE
+marine_life,Sardine Observation 104,Sardine,17.71086,72.13613,52,28.0,86,1.7,Low,High,ACTIVE
+marine_life,Pomfret Observation 105,Pomfret,9.58901,78.96095,64,26.6,157,1.0,High,High,ACTIVE
+marine_life,Pomfret Observation 106,Pomfret,12.81668,80.29789,60,26.9,297,1.2,Low,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 107,Indian Oil Sardine,16.27828,81.53594,44,27.6,79,0.7,Low,Medium,ACTIVE
+marine_life,Sardine Observation 108,Sardine,18.65569,84.45956,55,28.8,198,1.5,High,High,ACTIVE
+marine_life,Tuna Observation 109,Tuna,20.44173,86.77709,50,26.2,191,1.2,Low,Medium,ACTIVE
+marine_life,Anchovy Observation 110,Anchovy,21.09028,88.5037,76,26.4,61,0.7,Medium,High,ACTIVE
+marine_life,Anchovy Observation 111,Anchovy,9.96241,76.22929,49,25.8,232,1.4,Low,Medium,ACTIVE
+marine_life,Pomfret Observation 112,Pomfret,8.40961,78.88938,60,27.1,315,1.5,High,High,ACTIVE
+marine_life,Anchovy Observation 113,Anchovy,13.22264,74.32198,65,28.4,146,1.6,High,High,ACTIVE
+marine_life,Tuna Observation 114,Tuna,15.11691,73.86369,85,28.7,185,1.7,Low,High,ACTIVE
+marine_life,Sardine Observation 115,Sardine,17.37921,72.19928,54,26.0,297,1.8,Medium,Medium,ACTIVE
+marine_life,Mackerel Observation 116,Mackerel,9.17318,78.80400,81,28.5,199,1.5,Low,High,ACTIVE
+marine_life,Indian Oil Sardine Observation 117,Indian Oil Sardine,12.63733,80.47682,65,25.5,73,1.7,Medium,Medium,ACTIVE
+marine_life,Tuna Observation 118,Tuna,16.12664,81.63067,78,27.3,213,1.6,Low,High,ACTIVE
+marine_life,Sardine Observation 119,Sardine,18.56934,84.38149,78,25.8,223,0.7,Low,Medium,ACTIVE
+marine_life,Tuna Observation 120,Tuna,19.7253,85.81237,62,28.2,225,1.7,High,Medium,ACTIVE
+availability_heatmap,Availability Cell 1,Anchovy,10.12654,75.216,38,25.7,424,1.7,High,Low,HEAT
+availability_heatmap,Availability Cell 2,Sardine,8.95495,78.23479,67,27.1,188,0.9,Low,Medium,HEAT
+availability_heatmap,Availability Cell 3,Mackerel,12.79279,74.80144,41,25.3,26,1.9,Medium,Low,HEAT
+availability_heatmap,Availability Cell 4,Anchovy,15.34437,73.17756,62,28.6,481,1.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 5,Pomfret,18.01361,71.79621,89,28.4,368,1.4,Low,High,HEAT
+availability_heatmap,Availability Cell 6,Mackerel,13.64538,81.03466,72,29.4,473,0.4,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 7,Indian Oil Sardine,16.34122,82.29897,47,25.5,372,0.6,Medium,Low,HEAT
+availability_heatmap,Availability Cell 8,Indian Oil Sardine,17.87482,84.47255,100,25.2,241,1.2,High,High,HEAT
+availability_heatmap,Availability Cell 9,Sardine,19.25921,86.15403,62,29.0,276,1.0,High,Medium,HEAT
+availability_heatmap,Availability Cell 10,Tuna,20.30457,87.70446,64,27.4,339,1.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 11,Mackerel,10.01756,75.98538,71,25.3,29,0.4,Low,Medium,HEAT
+availability_heatmap,Availability Cell 12,Tuna,8.74309,78.4678,89,27.6,154,1.0,Medium,High,HEAT
+availability_heatmap,Availability Cell 13,Mackerel,12.66843,74.37417,54,27.1,166,1.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 14,Tuna,14.77377,72.66735,84,29.1,46,0.5,Low,High,HEAT
+availability_heatmap,Availability Cell 15,Indian Oil Sardine,18.38744,71.84921,67,27.7,454,2.0,High,Medium,HEAT
+availability_heatmap,Availability Cell 16,Anchovy,13.78587,80.37067,55,28.8,134,1.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 17,Mackerel,15.76907,81.08244,58,28.7,405,1.4,High,Medium,HEAT
+availability_heatmap,Availability Cell 18,Sardine,18.61406,84.6844,60,27.4,148,1.2,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 19,Pomfret,19.81363,85.44623,60,27.4,306,1.3,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 20,Mackerel,20.93189,87.82587,81,25.6,447,1.9,Medium,High,HEAT
+availability_heatmap,Availability Cell 21,Anchovy,9.89523,76.04839,54,26.7,148,1.5,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 22,Pomfret,8.95216,79.2394,71,29.0,495,0.4,Low,Medium,HEAT
+availability_heatmap,Availability Cell 23,Sardine,12.76894,74.64785,61,27.4,435,1.5,High,Medium,HEAT
+availability_heatmap,Availability Cell 24,Mackerel,15.78906,72.99246,88,28.9,361,1.7,Low,High,HEAT
+availability_heatmap,Availability Cell 25,Pomfret,18.78814,71.66933,53,29.0,439,0.3,High,Medium,HEAT
+availability_heatmap,Availability Cell 26,Pomfret,12.20823,81.31192,80,28.3,101,1.7,Medium,High,HEAT
+availability_heatmap,Availability Cell 27,Sardine,16.32778,81.39674,81,27.9,281,1.6,Medium,High,HEAT
+availability_heatmap,Availability Cell 28,Tuna,17.65335,83.32948,35,29.3,187,1.4,Medium,Low,HEAT
+availability_heatmap,Availability Cell 29,Anchovy,20.40592,86.76209,79,26.4,361,0.4,Medium,High,HEAT
+availability_heatmap,Availability Cell 30,Mackerel,20.95772,87.29267,58,28.8,495,1.4,High,Medium,HEAT
+availability_heatmap,Availability Cell 31,Mackerel,8.80814,76.21322,67,26.1,25,0.6,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 32,Pomfret,9.69540,79.08189,33,28.8,275,1.7,High,Low,HEAT
+availability_heatmap,Availability Cell 33,Mackerel,12.35323,73.83181,90,28.9,482,0.4,Low,High,HEAT
+availability_heatmap,Availability Cell 34,Mackerel,15.90979,73.27156,93,29.3,386,1.1,High,High,HEAT
+availability_heatmap,Availability Cell 35,Tuna,17.95493,72.93056,57,27.9,200,1.8,High,Medium,HEAT
+availability_heatmap,Availability Cell 36,Tuna,13.74911,80.29684,57,25.4,97,1.1,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 37,Indian Oil Sardine,16.33480,81.41911,73,27.1,25,1.3,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 38,Indian Oil Sardine,18.09690,83.88849,82,26.0,101,1.4,Low,High,HEAT
+availability_heatmap,Availability Cell 39,Pomfret,19.63039,86.47609,61,25.3,211,1.1,High,Medium,HEAT
+availability_heatmap,Availability Cell 40,Tuna,21.35502,88.25117,35,28.9,395,0.4,Medium,Low,HEAT
+availability_heatmap,Availability Cell 41,Indian Oil Sardine,9.79866,75.23348,72,27.8,358,1.3,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 42,Tuna,8.62234,78.52834,53,29.0,64,1.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 43,Sardine,12.63508,73.91235,100,28.7,44,1.4,High,High,HEAT
+availability_heatmap,Availability Cell 44,Tuna,14.59875,74.03395,81,29.2,49,1.2,Medium,High,HEAT
+availability_heatmap,Availability Cell 45,Mackerel,18.99632,73.01576,92,27.2,338,1.2,Medium,High,HEAT
+availability_heatmap,Availability Cell 46,Mackerel,13.50768,80.72371,80,25.2,102,1.0,Medium,High,HEAT
+availability_heatmap,Availability Cell 47,Pomfret,15.49656,81.09537,51,28.0,261,1.2,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 48,Tuna,18.04522,83.73170,60,27.2,63,1.0,Low,Medium,HEAT
+availability_heatmap,Availability Cell 49,Indian Oil Sardine,19.31552,85.24904,65,29.3,222,1.7,Low,Medium,HEAT
+availability_heatmap,Availability Cell 50,Anchovy,20.7535,87.79366,39,27.3,283,1.2,Low,Low,HEAT
+availability_heatmap,Availability Cell 51,Sardine,9.30178,76.16041,89,28.6,336,2.0,Medium,High,HEAT
+availability_heatmap,Availability Cell 52,Pomfret,9.06481,78.53203,69,27.1,422,0.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 53,Indian Oil Sardine,13.14532,74.75445,60,27.3,221,0.4,Low,Medium,HEAT
+availability_heatmap,Availability Cell 54,Indian Oil Sardine,14.79557,73.9932,57,27.3,195,1.3,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 55,Pomfret,18.3434,71.99944,88,26.5,392,0.5,Low,High,HEAT
+availability_heatmap,Availability Cell 56,Sardine,12.57924,80.37548,64,25.3,105,1.2,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 57,Anchovy,16.18818,81.21605,100,28.2,104,0.6,Low,High,HEAT
+availability_heatmap,Availability Cell 58,Anchovy,18.16886,83.87077,47,27.1,425,1.7,High,Low,HEAT
+availability_heatmap,Availability Cell 59,Sardine,19.78923,85.52935,64,25.6,134,0.4,Low,Medium,HEAT
+availability_heatmap,Availability Cell 60,Pomfret,20.39538,87.92352,60,25.4,74,1.3,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 61,Mackerel,9.23581,75.76784,42,27.2,341,0.5,Medium,Low,HEAT
+availability_heatmap,Availability Cell 62,Sardine,8.59269,78.82749,79,28.3,102,0.6,High,High,HEAT
+availability_heatmap,Availability Cell 63,Sardine,13.07616,74.41,66,28.0,489,0.9,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 64,Tuna,15.19548,73.58856,73,25.1,467,1.5,Low,Medium,HEAT
+availability_heatmap,Availability Cell 65,Tuna,18.26098,73.0054,79,25.5,337,2.0,Medium,High,HEAT
+availability_heatmap,Availability Cell 66,Tuna,12.70898,81.3863,87,28.9,396,1.3,Low,High,HEAT
+availability_heatmap,Availability Cell 67,Pomfret,15.57458,81.74082,86,28.6,231,1.7,Medium,High,HEAT
+availability_heatmap,Availability Cell 68,Tuna,17.78834,83.49205,67,26.6,213,1.5,Low,Medium,HEAT
+availability_heatmap,Availability Cell 69,Sardine,19.84720,85.50936,46,27.6,105,1.4,Medium,Low,HEAT
+availability_heatmap,Availability Cell 70,Sardine,20.94159,87.80766,59,29.3,427,1.9,Low,Medium,HEAT
+availability_heatmap,Availability Cell 71,Anchovy,9.146,75.60831,96,27.1,212,1.2,Medium,High,HEAT
+availability_heatmap,Availability Cell 72,Pomfret,9.249,79.22884,37,28.7,229,1.8,Low,Low,HEAT
+availability_heatmap,Availability Cell 73,Sardine,13.43685,74.08957,66,25.7,318,1.2,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 74,Mackerel,14.89166,73.88484,79,27.6,67,1.5,Medium,High,HEAT
+availability_heatmap,Availability Cell 75,Anchovy,17.7362,72.16168,67,25.8,274,1.5,Low,Medium,HEAT
+availability_heatmap,Availability Cell 76,Anchovy,13.1077,80.4105,67,26.9,66,1.7,Low,Medium,HEAT
+availability_heatmap,Availability Cell 77,Indian Oil Sardine,16.41304,82.22225,91,27.7,402,1.4,Medium,High,HEAT
+availability_heatmap,Availability Cell 78,Tuna,17.77724,84.64943,76,26.1,395,0.8,High,High,HEAT
+availability_heatmap,Availability Cell 79,Sardine,20.06188,86.27428,80,27.0,303,0.6,High,High,HEAT
+availability_heatmap,Availability Cell 80,Pomfret,21.59082,87.95663,82,25.4,36,1.4,High,High,HEAT
+availability_heatmap,Availability Cell 81,Indian Oil Sardine,9.47472,75.37112,96,25.6,155,1.3,Medium,High,HEAT
+availability_heatmap,Availability Cell 82,Tuna,8.74691,78.38512,39,28.1,495,0.5,High,Low,HEAT
+availability_heatmap,Availability Cell 83,Anchovy,12.96515,74.23956,73,25.4,449,0.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 84,Anchovy,14.76265,73.16799,74,27.0,420,1.4,High,Medium,HEAT
+availability_heatmap,Availability Cell 85,Anchovy,18.32427,71.93384,100,26.5,183,1.4,High,High,HEAT
+availability_heatmap,Availability Cell 86,Mackerel,12.80556,80.58071,85,28.3,245,0.4,Medium,High,HEAT
+availability_heatmap,Availability Cell 87,Sardine,16.36651,81.54617,52,25.4,238,1.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 88,Mackerel,17.68136,84.76998,81,29.2,136,1.0,Medium,High,HEAT
+availability_heatmap,Availability Cell 89,Pomfret,20.78797,86.98320,91,25.4,147,1.6,Low,High,HEAT
+availability_heatmap,Availability Cell 90,Anchovy,21.17358,88.01094,72,28.2,42,0.8,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 91,Tuna,9.14668,75.60946,48,26.4,213,1.1,Medium,Low,HEAT
+availability_heatmap,Availability Cell 92,Mackerel,8.92509,79.17103,57,27.6,294,1.0,High,Medium,HEAT
+availability_heatmap,Availability Cell 93,Sardine,12.63549,74.56357,96,28.9,407,1.6,Medium,High,HEAT
+availability_heatmap,Availability Cell 94,Sardine,14.52947,73.24477,89,25.7,131,1.9,Medium,High,HEAT
+availability_heatmap,Availability Cell 95,Indian Oil Sardine,18.32556,72.81597,69,29.0,418,0.8,High,Medium,HEAT
+availability_heatmap,Availability Cell 96,Pomfret,12.83786,80.33420,84,25.5,252,1.2,High,High,HEAT
+availability_heatmap,Availability Cell 97,Pomfret,16.34098,81.57925,68,29.2,441,0.8,High,Medium,HEAT
+availability_heatmap,Availability Cell 98,Indian Oil Sardine,18.08390,83.68708,78,27.7,198,1.0,Low,High,HEAT
+availability_heatmap,Availability Cell 99,Tuna,19.74922,85.93568,72,26.9,106,0.4,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 100,Anchovy,20.62462,87.48443,63,27.8,325,0.7,Low,Medium,HEAT
+availability_heatmap,Availability Cell 101,Sardine,9.58435,75.49001,78,25.6,446,1.1,Low,High,HEAT
+availability_heatmap,Availability Cell 102,Indian Oil Sardine,8.66678,78.54081,100,28.7,373,1.6,Medium,High,HEAT
+availability_heatmap,Availability Cell 103,Pomfret,12.39773,73.91409,94,28.4,90,1.2,Low,High,HEAT
+availability_heatmap,Availability Cell 104,Pomfret,14.9176,73.93489,63,29.4,405,1.9,Low,Medium,HEAT
+availability_heatmap,Availability Cell 105,Pomfret,17.47558,72.37674,91,27.2,96,0.9,Medium,High,HEAT
+availability_heatmap,Availability Cell 106,Anchovy,12.96163,80.60142,67,28.9,211,1.9,Low,Medium,HEAT
+availability_heatmap,Availability Cell 107,Anchovy,16.92854,82.25905,90,25.3,157,1.9,Low,High,HEAT
+availability_heatmap,Availability Cell 108,Mackerel,18.52021,84.29272,49,27.0,132,1.8,High,Low,HEAT
+availability_heatmap,Availability Cell 109,Pomfret,19.82945,85.44027,71,25.2,43,1.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 110,Tuna,20.31533,87.31401,100,29.3,375,0.9,Medium,High,HEAT
+availability_heatmap,Availability Cell 111,Pomfret,10.18654,76.15320,50,28.0,388,0.8,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 112,Tuna,8.23219,78.52345,37,26.3,390,1.4,Medium,Low,HEAT
+availability_heatmap,Availability Cell 113,Tuna,13.06776,73.71668,54,27.9,276,0.4,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 114,Mackerel,14.91554,72.80037,54,29.4,310,1.3,High,Medium,HEAT
+availability_heatmap,Availability Cell 115,Tuna,18.13323,72.4864,74,26.7,230,1.0,Low,Medium,HEAT
+availability_heatmap,Availability Cell 116,Anchovy,12.46189,80.43807,53,25.5,118,1.8,Low,Medium,HEAT
+availability_heatmap,Availability Cell 117,Pomfret,15.85745,82.00552,66,26.0,489,1.6,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 118,Mackerel,18.44232,84.24986,75,26.4,382,0.8,Low,High,HEAT
+availability_heatmap,Availability Cell 119,Sardine,19.76472,85.37271,59,26.0,265,1.7,Low,Medium,HEAT
+availability_heatmap,Availability Cell 120,Tuna,20.86147,88.4131,74,27.3,166,1.3,Low,Medium,HEAT
+availability_heatmap,Availability Cell 121,Sardine,8.75001,75.92348,66,27.5,410,1.6,High,Medium,HEAT
+availability_heatmap,Availability Cell 122,Sardine,9.05050,78.49508,88,28.0,172,1.6,Medium,High,HEAT
+availability_heatmap,Availability Cell 123,Anchovy,12.98558,74.00084,91,27.4,427,1.7,Low,High,HEAT
+availability_heatmap,Availability Cell 124,Pomfret,14.41765,73.79927,59,26.7,180,0.6,High,Medium,HEAT
+availability_heatmap,Availability Cell 125,Anchovy,18.05251,72.30328,64,28.2,445,1.3,Low,Medium,HEAT
+availability_heatmap,Availability Cell 126,Pomfret,13.26087,80.40301,53,25.1,104,0.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 127,Pomfret,15.54879,81.64112,100,27.6,291,1.3,Medium,High,HEAT
+availability_heatmap,Availability Cell 128,Mackerel,17.97856,84.15899,64,26.2,416,1.1,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 129,Mackerel,19.4384,86.31267,79,27.0,95,0.9,High,High,HEAT
+availability_heatmap,Availability Cell 130,Tuna,20.57737,87.79428,61,27.7,374,2.0,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 131,Mackerel,9.6281,75.674,91,28.1,495,1.6,High,High,HEAT
+availability_heatmap,Availability Cell 132,Tuna,9.015,78.64043,80,27.5,490,0.6,High,High,HEAT
+availability_heatmap,Availability Cell 133,Pomfret,12.03871,75.03072,72,28.5,51,1.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 134,Pomfret,15.65495,73.80567,38,27.2,231,1.9,Medium,Low,HEAT
+availability_heatmap,Availability Cell 135,Anchovy,18.30987,71.57975,65,28.0,479,0.4,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 136,Mackerel,12.6515,80.41873,52,26.2,398,2.0,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 137,Anchovy,16.08622,82.05166,57,25.2,54,1.8,Low,Medium,HEAT
+availability_heatmap,Availability Cell 138,Mackerel,17.75347,83.7043,61,26.6,452,0.3,High,Medium,HEAT
+availability_heatmap,Availability Cell 139,Tuna,20.17574,86.66196,41,27.2,490,0.5,High,Low,HEAT
+availability_heatmap,Availability Cell 140,Mackerel,20.51696,88.10453,60,26.4,474,1.9,Low,Medium,HEAT
+availability_heatmap,Availability Cell 141,Indian Oil Sardine,8.78255,75.24199,56,27.5,273,0.5,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 142,Indian Oil Sardine,8.74636,78.56807,55,27.5,316,0.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 143,Mackerel,12.77551,73.96524,61,27.9,284,0.4,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 144,Mackerel,15.69025,73.33478,100,28.5,120,0.7,Medium,High,HEAT
+availability_heatmap,Availability Cell 145,Pomfret,17.82834,72.7108,43,28.0,101,0.7,Low,Low,HEAT
+availability_heatmap,Availability Cell 146,Sardine,12.92198,81.57598,71,27.5,287,0.5,High,Medium,HEAT
+availability_heatmap,Availability Cell 147,Anchovy,16.35475,81.56192,52,27.0,213,0.5,Low,Medium,HEAT
+availability_heatmap,Availability Cell 148,Sardine,18.17747,84.09172,69,25.4,194,1.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 149,Sardine,20.21533,86.57666,83,25.7,355,1.6,High,High,HEAT
+availability_heatmap,Availability Cell 150,Mackerel,21.18156,87.78096,66,26.2,492,0.5,Low,Medium,HEAT
+availability_heatmap,Availability Cell 151,Pomfret,8.65341,75.58191,84,27.0,317,0.4,Low,High,HEAT
+availability_heatmap,Availability Cell 152,Tuna,9.08577,78.50833,80,26.9,492,1.4,Low,High,HEAT
+availability_heatmap,Availability Cell 153,Mackerel,12.30469,75.08320,77,27.4,366,1.8,Medium,High,HEAT
+availability_heatmap,Availability Cell 154,Anchovy,15.00644,73.95753,56,28.9,414,1.2,High,Medium,HEAT
+availability_heatmap,Availability Cell 155,Tuna,18.51533,72.88090,74,26.6,259,1.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 156,Sardine,12.47802,81.13922,83,25.5,138,0.5,Low,High,HEAT
+availability_heatmap,Availability Cell 157,Indian Oil Sardine,16.30063,81.28886,49,28.3,407,1.7,High,Low,HEAT
+availability_heatmap,Availability Cell 158,Sardine,18.00250,83.61415,100,26.5,351,0.4,High,High,HEAT
+availability_heatmap,Availability Cell 159,Sardine,19.46741,86.24845,65,27.3,170,0.7,High,Medium,HEAT
+availability_heatmap,Availability Cell 160,Anchovy,21.42105,87.85329,59,29.2,438,1.6,High,Medium,HEAT
+availability_heatmap,Availability Cell 161,Mackerel,8.69455,76.43816,85,27.5,77,1.1,Medium,High,HEAT
+availability_heatmap,Availability Cell 162,Indian Oil Sardine,8.46277,78.31058,76,26.7,488,0.5,Low,High,HEAT
+availability_heatmap,Availability Cell 163,Tuna,12.06724,74.88385,66,26.3,457,1.6,Low,Medium,HEAT
+availability_heatmap,Availability Cell 164,Indian Oil Sardine,15.74314,73.57088,77,28.3,169,1.7,High,High,HEAT
+availability_heatmap,Availability Cell 165,Tuna,18.69641,71.68013,76,26.1,30,1.1,Low,High,HEAT
+availability_heatmap,Availability Cell 166,Tuna,13.51926,80.11879,100,26.3,378,0.4,Medium,High,HEAT
+availability_heatmap,Availability Cell 167,Tuna,16.32707,81.50773,68,26.3,228,0.8,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 168,Pomfret,18.35698,84.24644,66,26.1,129,1.1,Low,Medium,HEAT
+availability_heatmap,Availability Cell 169,Tuna,19.35017,86.6554,87,25.1,354,0.4,Medium,High,HEAT
+availability_heatmap,Availability Cell 170,Tuna,20.89535,88.43821,79,26.5,103,0.6,Low,High,HEAT
+availability_heatmap,Availability Cell 171,Anchovy,9.61009,75.94672,51,25.5,207,1.1,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 172,Mackerel,8.52028,78.13451,84,28.3,265,1.4,Medium,High,HEAT
+availability_heatmap,Availability Cell 173,Mackerel,13.42637,73.70467,71,25.6,156,2.0,Low,Medium,HEAT
+availability_heatmap,Availability Cell 174,Indian Oil Sardine,15.15675,73.59603,61,27.7,158,0.7,Low,Medium,HEAT
+availability_heatmap,Availability Cell 175,Pomfret,18.15921,72.86662,61,27.0,128,1.0,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 176,Pomfret,13.69081,80.63522,83,26.3,413,1.2,High,High,HEAT
+availability_heatmap,Availability Cell 177,Mackerel,16.21186,82.09876,100,27.0,466,0.6,High,High,HEAT
+availability_heatmap,Availability Cell 178,Pomfret,17.85763,84.65218,68,26.2,345,0.8,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 179,Sardine,20.44526,86.79676,72,26.2,341,1.7,Medium,Medium,HEAT
+availability_heatmap,Availability Cell 180,Anchovy,20.34766,88.15411,58,29.1,217,0.8,Low,Medium,HEAT
+environment,Ocean Observation 1,,8.9859,76.18543,,28.4,447,1.8,,,OBSERVATION
+environment,Ocean Observation 2,,9.46114,76.14971,,29.6,742,2.5,,,OBSERVATION
+environment,Ocean Observation 3,,12.24637,74.58261,,29.5,98,1.6,,,OBSERVATION
+environment,Ocean Observation 4,,13.60635,73.46288,,27.1,368,1.5,,,OBSERVATION
+environment,Ocean Observation 5,,16.08492,72.49811,,25.6,679,1.2,,,OBSERVATION
+environment,Ocean Observation 6,,18.25209,72.16752,,29.2,837,1.4,,,OBSERVATION
+environment,Ocean Observation 7,,20.19026,70.25292,,26.5,951,1.4,,,OBSERVATION
+environment,Ocean Observation 8,,10.22822,79.35466,,29.3,1101,1.4,,,OBSERVATION
+environment,Ocean Observation 9,,11.80075,80.09042,,26.9,729,2.1,,,OBSERVATION
+environment,Ocean Observation 10,,14.20725,80.86201,,25.8,528,0.7,,,OBSERVATION
+environment,Ocean Observation 11,,16.32911,81.83047,,25.8,50,1.9,,,OBSERVATION
+environment,Ocean Observation 12,,18.15059,83.82466,,25.4,503,1.1,,,OBSERVATION
+environment,Ocean Observation 13,,20.05341,86.25778,,26.8,277,2.8,,,OBSERVATION
+environment,Ocean Observation 14,,22.02011,88.13639,,25.7,592,0.4,,,OBSERVATION
+environment,Ocean Observation 15,,8.506,76.51042,,26.9,66,0.4,,,OBSERVATION
+environment,Ocean Observation 16,,9.87679,75.62603,,25.1,912,1.4,,,OBSERVATION
+environment,Ocean Observation 17,,11.76817,75.44009,,25.6,1147,1.1,,,OBSERVATION
+environment,Ocean Observation 18,,14.42724,74.11324,,29.1,1181,1.0,,,OBSERVATION
+environment,Ocean Observation 19,,16.50725,72.87843,,26.9,421,1.7,,,OBSERVATION
+environment,Ocean Observation 20,,17.61956,72.05908,,27.7,919,2.4,,,OBSERVATION
+environment,Ocean Observation 21,,19.93449,70.28257,,26.3,249,0.4,,,OBSERVATION
+environment,Ocean Observation 22,,9.61456,78.95940,,29.8,678,1.2,,,OBSERVATION
+environment,Ocean Observation 23,,12.08851,80.00312,,27.2,758,1.5,,,OBSERVATION
+environment,Ocean Observation 24,,13.89196,81.54323,,29.4,755,1.7,,,OBSERVATION
+environment,Ocean Observation 25,,16.13273,81.67144,,27.0,66,1.5,,,OBSERVATION
+environment,Ocean Observation 26,,18.04733,83.70052,,29.8,1093,2.1,,,OBSERVATION
+environment,Ocean Observation 27,,20.03673,86.50697,,25.7,952,0.6,,,OBSERVATION
+environment,Ocean Observation 28,,22.32363,87.95334,,29.4,1133,0.7,,,OBSERVATION
+environment,Ocean Observation 29,,8.45894,76.52909,,27.4,1038,1.8,,,OBSERVATION
+environment,Ocean Observation 30,,9.86286,75.76436,,26.0,918,1.3,,,OBSERVATION
+environment,Ocean Observation 31,,12.0124,74.99156,,27.9,1041,2.8,,,OBSERVATION
+environment,Ocean Observation 32,,13.89834,74.36027,,28.8,696,2.7,,,OBSERVATION
+environment,Ocean Observation 33,,15.67052,72.57019,,29.3,538,2.4,,,OBSERVATION
+environment,Ocean Observation 34,,18.4324,71.5187,,29.4,549,1.6,,,OBSERVATION
+environment,Ocean Observation 35,,20.13925,70.96902,,25.1,582,2.0,,,OBSERVATION
+environment,Ocean Observation 36,,10.24498,79.31179,,25.7,373,1.2,,,OBSERVATION
+environment,Ocean Observation 37,,12.12275,79.96877,,26.1,1149,0.3,,,OBSERVATION
+environment,Ocean Observation 38,,14.5476,81.1945,,29.1,367,0.3,,,OBSERVATION
+environment,Ocean Observation 39,,16.26166,82.36756,,28.7,188,2.2,,,OBSERVATION
+environment,Ocean Observation 40,,18.29582,84.17439,,28.8,1018,1.8,,,OBSERVATION
+environment,Ocean Observation 41,,19.54747,85.98639,,25.4,500,1.3,,,OBSERVATION
+environment,Ocean Observation 42,,21.52261,87.8337,,25.6,973,2.7,,,OBSERVATION
+environment,Ocean Observation 43,,8.02955,76.50063,,27.6,373,0.5,,,OBSERVATION
+environment,Ocean Observation 44,,10.00069,76.22397,,28.5,79,0.5,,,OBSERVATION
+environment,Ocean Observation 45,,11.89316,74.77482,,26.2,351,2.3,,,OBSERVATION
+environment,Ocean Observation 46,,14.47215,73.89561,,29.5,399,1.5,,,OBSERVATION
+environment,Ocean Observation 47,,15.69863,73.15452,,29.9,732,1.2,,,OBSERVATION
+environment,Ocean Observation 48,,18.1626,71.58521,,29.4,613,1.4,,,OBSERVATION
+environment,Ocean Observation 49,,20.09445,70.63726,,25.4,825,0.9,,,OBSERVATION
+environment,Ocean Observation 50,,10.23535,79.35479,,29.0,671,1.6,,,OBSERVATION
+environment,Ocean Observation 51,,11.60716,80.30288,,26.4,606,1.0,,,OBSERVATION
+environment,Ocean Observation 52,,13.59721,81.14251,,25.3,903,1.1,,,OBSERVATION
+environment,Ocean Observation 53,,15.45015,82.01224,,25.2,345,2.1,,,OBSERVATION
+environment,Ocean Observation 54,,17.51896,84.37327,,25.0,311,2.2,,,OBSERVATION
+environment,Ocean Observation 55,,19.7979,85.56208,,26.8,339,2.4,,,OBSERVATION
+environment,Ocean Observation 56,,21.79468,88.51783,,29.5,531,2.6,,,OBSERVATION
+environment,Ocean Observation 57,,8.36505,76.51049,,25.4,830,1.5,,,OBSERVATION
+environment,Ocean Observation 58,,9.87641,76.14598,,28.5,25,0.7,,,OBSERVATION
+environment,Ocean Observation 59,,12.23435,75.08302,,29.8,918,2.7,,,OBSERVATION
+environment,Ocean Observation 60,,14.22279,73.77786,,25.5,942,1.9,,,OBSERVATION
+environment,Ocean Observation 61,,15.503,72.84606,,29.8,610,1.4,,,OBSERVATION
+environment,Ocean Observation 62,,17.95347,71.67977,,26.8,456,0.4,,,OBSERVATION
+environment,Ocean Observation 63,,20.29432,70.40815,,29.1,1023,0.8,,,OBSERVATION
+environment,Ocean Observation 64,,10.17309,79.26951,,29.4,274,2.0,,,OBSERVATION
+environment,Ocean Observation 65,,12.11853,79.97483,,25.7,788,2.1,,,OBSERVATION
+environment,Ocean Observation 66,,13.79719,81.15932,,27.0,861,0.8,,,OBSERVATION
+environment,Ocean Observation 67,,16.35853,81.83686,,26.8,88,0.6,,,OBSERVATION
+environment,Ocean Observation 68,,18.01745,83.74435,,29.2,37,1.2,,,OBSERVATION
+environment,Ocean Observation 69,,19.82108,85.47126,,25.6,508,1.5,,,OBSERVATION
+environment,Ocean Observation 70,,21.89472,88.03403,,28.0,31,1.5,,,OBSERVATION
+environment,Ocean Observation 71,,9.00985,76.02094,,28.4,387,2.2,,,OBSERVATION
+environment,Ocean Observation 72,,10.30021,76.02343,,29.9,168,0.3,,,OBSERVATION
+environment,Ocean Observation 73,,12.29717,75.03787,,25.6,333,0.3,,,OBSERVATION
+environment,Ocean Observation 74,,13.77264,74.30046,,27.6,430,1.2,,,OBSERVATION
+environment,Ocean Observation 75,,15.45149,72.77978,,28.2,1169,2.4,,,OBSERVATION
+environment,Ocean Observation 76,,17.47595,72.43842,,28.9,940,1.4,,,OBSERVATION
+environment,Ocean Observation 77,,19.88781,70.28321,,25.3,289,0.9,,,OBSERVATION
+environment,Ocean Observation 78,,9.98248,79.27219,,27.4,88,2.7,,,OBSERVATION
+environment,Ocean Observation 79,,12.487,80.31371,,30.0,662,2.7,,,OBSERVATION
+environment,Ocean Observation 80,,13.53317,80.85225,,26.1,251,0.7,,,OBSERVATION
+environment,Ocean Observation 81,,16.13466,82.30945,,27.9,193,2.3,,,OBSERVATION
+environment,Ocean Observation 82,,18.14955,83.87698,,28.4,326,1.2,,,OBSERVATION
+environment,Ocean Observation 83,,19.75923,85.76955,,27.3,1070,2.1,,,OBSERVATION
+environment,Ocean Observation 84,,21.51842,87.61203,,25.0,764,1.4,,,OBSERVATION
+environment,Ocean Observation 85,,8.0977,76.50373,,27.6,305,1.6,,,OBSERVATION
+environment,Ocean Observation 86,,10.19758,75.53386,,26.4,972,1.4,,,OBSERVATION
+environment,Ocean Observation 87,,12.05123,74.9261,,25.2,215,1.4,,,OBSERVATION
+environment,Ocean Observation 88,,13.6801,73.50498,,29.2,1177,2.3,,,OBSERVATION
+environment,Ocean Observation 89,,16.38916,72.71617,,29.8,252,2.7,,,OBSERVATION
+environment,Ocean Observation 90,,18.5443,72.2329,,29.9,692,0.9,,,OBSERVATION
+environment,Ocean Observation 91,,19.9307,70.60292,,25.4,754,2.8,,,OBSERVATION
+environment,Ocean Observation 92,,9.65912,79.32185,,29.5,1133,2.7,,,OBSERVATION
+environment,Ocean Observation 93,,12.02361,80.52504,,28.8,210,1.5,,,OBSERVATION
+environment,Ocean Observation 94,,14.24016,80.72207,,28.2,806,0.7,,,OBSERVATION
+environment,Ocean Observation 95,,16.07159,82.29879,,27.5,34,0.3,,,OBSERVATION
+environment,Ocean Observation 96,,17.84273,84.46881,,26.1,768,0.9,,,OBSERVATION
+environment,Ocean Observation 97,,19.80384,86.38285,,28.6,132,1.4,,,OBSERVATION
+environment,Ocean Observation 98,,21.48209,87.97898,,28.3,159,1.0,,,OBSERVATION
+environment,Ocean Observation 99,,8.38762,76.46148,,30.0,72,2.2,,,OBSERVATION
+environment,Ocean Observation 100,,9.8589,75.8817,,28.8,1103,2.7,,,OBSERVATION
+environment,Ocean Observation 101,,12.08483,74.84283,,28.9,316,1.7,,,OBSERVATION
+environment,Ocean Observation 102,,13.84444,74.17229,,26.2,246,2.6,,,OBSERVATION
+environment,Ocean Observation 103,,15.56198,73.00655,,26.1,65,0.4,,,OBSERVATION
+environment,Ocean Observation 104,,17.64274,72.40345,,26.4,1141,1.8,,,OBSERVATION
+environment,Ocean Observation 105,,19.93028,70.5881,,27.6,915,1.0,,,OBSERVATION
+environment,Ocean Observation 106,,9.83836,79.4335,,29.7,1073,1.3,,,OBSERVATION
+environment,Ocean Observation 107,,12.30840,80.07397,,27.5,261,1.8,,,OBSERVATION
+environment,Ocean Observation 108,,13.65475,80.81472,,29.3,264,0.5,,,OBSERVATION
+environment,Ocean Observation 109,,15.52591,82.48486,,27.5,503,2.3,,,OBSERVATION
+environment,Ocean Observation 110,,18.06941,83.81541,,28.5,929,1.9,,,OBSERVATION
+environment,Ocean Observation 111,,19.61675,86.41347,,27.7,353,1.4,,,OBSERVATION
+environment,Ocean Observation 112,,21.49133,87.59065,,28.8,20,1.3,,,OBSERVATION
+environment,Ocean Observation 113,,8.52476,75.5101,,29.9,286,1.1,,,OBSERVATION
+environment,Ocean Observation 114,,9.78434,75.70346,,25.0,880,2.7,,,OBSERVATION
+environment,Ocean Observation 115,,11.69672,75.17935,,28.7,1021,1.4,,,OBSERVATION
+environment,Ocean Observation 116,,13.78322,73.80782,,28.6,983,0.8,,,OBSERVATION
+environment,Ocean Observation 117,,15.85804,73.44213,,29.0,1182,2.2,,,OBSERVATION
+environment,Ocean Observation 118,,17.88251,72.0997,,28.3,112,1.7,,,OBSERVATION
+environment,Ocean Observation 119,,20.23025,70.13405,,28.9,708,2.7,,,OBSERVATION
+environment,Ocean Observation 120,,9.49666,78.94186,,28.0,369,2.1,,,OBSERVATION
+environment,Ocean Observation 121,,12.28491,80.06277,,27.6,620,1.2,,,OBSERVATION
+environment,Ocean Observation 122,,14.47622,81.36026,,28.5,862,1.5,,,OBSERVATION
+environment,Ocean Observation 123,,16.46309,82.21405,,28.6,1036,1.0,,,OBSERVATION
+environment,Ocean Observation 124,,18.03778,83.66476,,26.7,416,2.7,,,OBSERVATION
+environment,Ocean Observation 125,,20.10935,86.50413,,28.6,683,2.7,,,OBSERVATION
+environment,Ocean Observation 126,,21.99588,88.06857,,25.8,947,2.1,,,OBSERVATION
+environment,Ocean Observation 127,,8.37279,75.47771,,29.2,33,2.1,,,OBSERVATION
+environment,Ocean Observation 128,,10.51728,75.93143,,26.2,851,2.3,,,OBSERVATION
+environment,Ocean Observation 129,,11.83894,75.30161,,25.3,615,2.1,,,OBSERVATION
+environment,Ocean Observation 130,,14.3989,73.64718,,29.0,672,1.3,,,OBSERVATION
+environment,Ocean Observation 131,,15.59489,73.40183,,25.8,385,1.0,,,OBSERVATION
+environment,Ocean Observation 132,,18.40856,72.18997,,29.0,315,1.9,,,OBSERVATION
+environment,Ocean Observation 133,,20.07892,70.86611,,29.5,34,2.0,,,OBSERVATION
+environment,Ocean Observation 134,,9.50702,79.05374,,26.4,381,1.2,,,OBSERVATION
+environment,Ocean Observation 135,,12.13342,80.01745,,28.7,497,0.5,,,OBSERVATION
+environment,Ocean Observation 136,,14.31214,80.76433,,27.2,828,1.1,,,OBSERVATION
+environment,Ocean Observation 137,,15.51224,81.86131,,29.7,777,2.0,,,OBSERVATION
+environment,Ocean Observation 138,,18.04551,83.66889,,27.1,906,0.6,,,OBSERVATION
+environment,Ocean Observation 139,,19.75564,85.75395,,27.2,1176,0.5,,,OBSERVATION
+environment,Ocean Observation 140,,21.62057,87.64730,,29.9,153,1.3,,,OBSERVATION

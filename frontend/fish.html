@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>3D Fish Test</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #062a3a; overflow: hidden; }
+    canvas { display: block; }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+// ---------------- Fish ----------------
+const HALF = 1.8;
+
+function createFish({ color = 0x5b8fb9, belly = 0xdfeaf2, length = 4 } = {}) {
+  const group = new THREE.Group();
+  const root = new THREE.Group();
+  root.scale.setScalar(length / (HALF * 2));
+  group.add(root);
+
+  // Body
+  const bodyGeo = new THREE.SphereGeometry(1, 64, 40);
+  const p = bodyGeo.attributes.position;
+  const colors = new Float32Array(p.count * 3);
+  const cTop = new THREE.Color(color);
+  const cBelly = new THREE.Color(belly);
+  const tmp = new THREE.Color();
+
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i) * HALF;
+    let y = p.getY(i) * 0.75;
+    let z = p.getZ(i) * 0.45;
+    const k = THREE.MathUtils.clamp((x + HALF) / 2.2, 0, 1);
+    const s = 0.22 + 0.78 * Math.sin((k * Math.PI) / 2);
+    y *= s; z *= s;
+    p.setXYZ(i, x, y, z);
+    tmp.copy(cBelly).lerp(cTop, THREE.MathUtils.smoothstep(y, -0.35, 0.35));
+    colors.set([tmp.r, tmp.g, tmp.b], i * 3);
+  }
+  bodyGeo.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+  bodyGeo.computeVertexNormals();
+  const basePos = Float32Array.from(p.array);
+
+  const body = new THREE.Mesh(bodyGeo, new THREE.MeshStandardMaterial({
+    vertexColors: true, roughness: 0.35, metalness: 0.25,
+    emissive: 0x0a3a4a, emissiveIntensity: 0.6, transparent: true, opacity: 0.92,
+  }));
+  const wire = new THREE.Mesh(bodyGeo, new THREE.MeshBasicMaterial({
+    color: 0x5ee7ff, wireframe: true, transparent: true, opacity: 0.12,
+  }));
+  root.add(body, wire);
+
+  // Fins
+  const finMat = (c) => new THREE.MeshStandardMaterial({
+    color: c, side: THREE.DoubleSide, transparent: true, opacity: 0.75,
+    roughness: 0.5, emissive: 0x0a3a4a, emissiveIntensity: 0.5,
+  });
+
+  const tailShape = new THREE.Shape();
+  tailShape.moveTo(0, 0.12);
+  tailShape.quadraticCurveTo(-0.6, 0.35, -1.1, 0.95);
+  tailShape.quadraticCurveTo(-0.85, 0.0, -1.1, -0.95);
+  tailShape.quadraticCurveTo(-0.6, -0.35, 0, -0.12);
+  const tailPivot = new THREE.Group();
+  tailPivot.position.set(-HALF + 0.05, 0, 0);
+  tailPivot.add(new THREE.Mesh(new THREE.ShapeGeometry(tailShape, 24), finMat(color)));
+  root.add(tailPivot);
+
+  const dorsalShape = new THREE.Shape();
+  dorsalShape.moveTo(0.8, 0);
+  dorsalShape.quadraticCurveTo(0.3, 0.75, -0.7, 0.55);
+  dorsalShape.quadraticCurveTo(-0.6, 0.25, -0.9, 0);
+  const dorsal = new THREE.Mesh(new THREE.ShapeGeometry(dorsalShape, 16), finMat(color));
+  dorsal.position.set(0, 0.62, 0);
+  root.add(dorsal);
+
+  const pecShape = new THREE.Shape();
+  pecShape.moveTo(0, 0);
+  pecShape.quadraticCurveTo(-0.3, -0.55, -0.75, -0.45);
+  pecShape.quadraticCurveTo(-0.45, -0.1, 0, 0);
+  const pecGeo = new THREE.ShapeGeometry(pecShape, 12);
+  const pecL = new THREE.Group(), pecR = new THREE.Group();
+  const mL = new THREE.Mesh(pecGeo, finMat(belly));
+  const mR = new THREE.Mesh(pecGeo, finMat(belly));
+  mL.rotation.x = Math.PI / 2; mR.rotation.x = Math.PI / 2;
+  pecL.add(mL); pecR.add(mR);
+  pecL.position.set(0.7, -0.2, 0.36);
+  pecR.position.set(0.7, -0.2, -0.36);
+  root.add(pecL, pecR);
+
+  // Eyes
+  const eyeGeo = new THREE.SphereGeometry(0.11, 16, 16);
+  const pupilGeo = new THREE.SphereGeometry(0.06, 12, 12);
+  for (const side of [1, -1]) {
+    const eye = new THREE.Mesh(eyeGeo, new THREE.MeshStandardMaterial({ color: 0xffffff }));
+    const pupil = new THREE.Mesh(pupilGeo, new THREE.MeshBasicMaterial({ color: 0x000000 }));
+    pupil.position.set(0.05, 0, 0.05 * side);
+    eye.add(pupil);
+    eye.position.set(1.15, 0.2, 0.28 * side);
+    root.add(eye);
+  }
+
+  // Animation
+  const AMP = 0.35, FREQ = 1.6, SPEED = 6;
+  function update(time) {
+    const phase = time * SPEED;
+    const pos = bodyGeo.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+      const bx = basePos[i * 3];
+      let w = THREE.MathUtils.clamp((0.4 - bx) / 2.2, 0, 1);
+      w *= w;
+      pos.setXYZ(i, bx, basePos[i * 3 + 1],
+        basePos[i * 3 + 2] + Math.sin(bx * FREQ - phase) * AMP * w);
+    }
+    pos.needsUpdate = true;
+    bodyGeo.computeVertexNormals();
+
+    const tx = -HALF;
+    tailPivot.position.z = Math.sin(tx * FREQ - phase) * AMP;
+    tailPivot.rotation.y = -Math.atan(Math.cos(tx * FREQ - phase) * FREQ * AMP);
+
+    dorsal.rotation.x = Math.sin(phase * 0.5) * 0.05;
+    pecL.rotation.x = Math.sin(phase * 0.6) * 0.35;
+    pecR.rotation.x = -Math.sin(phase * 0.6) * 0.35;
+  }
+  return { group, update };
+}
+
+// ---------------- Scene ----------------
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x062a3a);
+scene.fog = new THREE.FogExp2(0x062a3a, 0.035);
+
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 200);
+camera.position.set(0, 2, 10);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+document.body.appendChild(renderer.domElement);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+scene.add(new THREE.AmbientLight(0x88ccff, 0.7));
+const key = new THREE.DirectionalLight(0xffffff, 1.2);
+key.position.set(3, 5, 4);
+scene.add(key);
+
+const fish = createFish({ color: 0x6f8fa8, length: 4 });
+scene.add(fish.group);
+
+const clock = new THREE.Clock();
+let angle = 0;
+
+function animate() {
+  requestAnimationFrame(animate);
+  const dt = clock.getDelta();
+  const t = clock.elapsedTime;
+
+  fish.update(t);
+
+  angle += dt * 0.25;
+  const R = 5;
+  fish.group.position.set(Math.cos(angle) * R, Math.sin(t * 0.6) * 0.3, Math.sin(angle) * R);
+  fish.group.rotation.y = -Math.atan2(Math.cos(angle), -Math.sin(angle));
+
+  controls.update();
+  renderer.render(scene, camera);
+}
+animate();
+
+addEventListener("resize", () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+</script>
+</body>
+</html>

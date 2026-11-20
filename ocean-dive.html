@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D Ocean Digital Twin – Dive</title>
+<style>
+:root{--bg:#06121c;--ac:#5ff0ee;--tx:#cfeef2;--pn:rgba(8,28,40,.78);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:12px/1.4 "Segoe UI",Arial,sans-serif;overflow:hidden}
+#c{position:fixed;inset:0;width:100%;height:100%}
+.p{position:absolute;background:var(--pn);border:1px solid rgba(95,240,238,.45);padding:8px 10px;backdrop-filter:blur(4px)}
+.p h4{margin:0 0 6px;font-size:11px;letter-spacing:.12em;color:var(--ac)}
+.hide{display:none!important}
+#btn{width:100%;padding:9px;background:rgba(95,240,238,.12);border:1px solid var(--ac);color:var(--ac);letter-spacing:.14em;cursor:pointer;font-weight:600}
+#btn:hover{background:rgba(95,240,238,.3)}
+#obs{left:14px;top:14px;width:190px}#side{right:14px;top:14px;width:210px}
+#ruler{right:40px;top:12%;bottom:12%;width:90px;border-left:1px solid var(--ac);background:none;border-top:0;border-bottom:0;border-right:0;padding:0}
+#ruler span{position:absolute;left:8px;transform:translateY(-50%);color:var(--ac);font-size:12px}
+#ruler span::before{content:"";position:absolute;left:-8px;top:50%;width:6px;border-top:1px solid var(--ac)}
+#read{position:absolute;right:130px;padding:3px 10px;border:1px solid var(--ac);background:var(--pn);color:#fff;font-size:14px;transform:translateY(-50%)}
+#hud{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity 1s}
+#hud .p{pointer-events:auto}
+#cross{position:absolute;left:50%;top:0;bottom:0;border-left:1px solid rgba(95,240,238,.35)}
+#cross2{position:absolute;top:50%;left:0;right:0;border-top:1px solid rgba(95,240,238,.35)}
+#sp{right:24px;top:24px;width:250px}#sp h2{margin:2px 0 8px;font-size:20px;color:#fff}
+.row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(95,240,238,.15);padding:2px 0}
+.g{display:flex;gap:8px;margin-top:8px}.g div{flex:1;text-align:center;border:2px solid var(--ac);border-radius:50%;padding:10px 0;font-size:13px;color:#fff}
+#tag{left:24px;top:24px;width:190px}#tag b{font-size:18px;color:#fff}
+#tag2{left:30%;top:22%}
+#sp2{left:24px;bottom:24px;width:230px}
+canvas#gr{width:100%;height:70px;display:block}
+#fade{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none}
+#rst{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:5}
+#rst button{background:var(--pn);border:1px solid var(--ac);color:var(--ac);padding:6px 14px;cursor:pointer}
+#step{position:fixed;left:50%;top:14px;transform:translateX(-50%);color:var(--ac);letter-spacing:.2em;font-size:11px}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="step">OBSERVATION · SURFACE VIEW</div>
+
+<div id="ui">
+ <div class="p" id="obs"><h4>OBSERVATION</h4>
+  <div class="row"><span>Depth</span><span>1,500 m</span></div>
+  <div class="row"><span>Lat / Lon</span><span>11.4°N 72.1°W</span></div>
+  <div class="row"><span>Temp</span><span>3.9 °C</span></div></div>
+ <div class="p" id="side"><h4>ALL SPECIES</h4>
+  <div class="row"><span>▸ Zoom Fish</span></div><div class="row"><span>▸ Zoom Master</span></div><div class="row"><span>▸ Zoom Moder</span></div>
+  <div style="height:10px"></div><button id="btn">ZOOM TO OBSERVATION</button></div>
+</div>
+
+<div id="hud">
+ <div id="cross"></div><div id="cross2"></div>
+ <div class="p" id="ruler"></div><div id="read">0 m</div>
+ <div class="p hide" id="tag"><h4>OBSERVATIVE</h4><b id="d2">1,500m</b> &nbsp; 125 &nbsp; 291°</div>
+ <div class="p hide" id="sp"><h4>SPECIES</h4><h2>Snowy Grouper</h2>
+  <div class="row"><span>Observed Depth</span><span>1,510 m</span></div>
+  <div class="row"><span>Temperature</span><span>1.85 °C</span></div>
+  <div class="row"><span>Energy Range</span><span>1.37 %</span></div>
+  <div class="row"><span>Cluster Type</span><span>3.88 m</span></div>
+  <div class="row"><span>Confidence</span><span>91 %</span></div>
+  <div class="g"><div>95%</div><div>88%</div><div>91%</div></div></div>
+ <div class="p hide" id="tag2"><h4>SIGNAL</h4>C8.808 &nbsp; 93%</div>
+ <div class="p hide" id="sp2"><h4>DEPTH PROFILE</h4><canvas id="gr" width="220" height="70"></canvas></div>
+</div>
+<div id="fade"></div>
+<div id="rst" class="hide"><button onclick="resetAll()">↺ Replay</button></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const cv=$('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(50,1,.1,500);
+function rs(){R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()}
+addEventListener('resize',rs);rs();
+
+/* ---------- GLOBE ---------- */
+const globe=new THREE.Group();S.add(globe);
+function tex(){const c=document.createElement('canvas');c.width=1024;c.height=512;const g=c.getContext('2d');
+ g.fillStyle='#0b3c6e';g.fillRect(0,0,1024,512);
+ for(let i=0;i<70;i++){const x=Math.random()*1024,y=60+Math.random()*390,r=15+Math.random()*60;
+  g.fillStyle=Math.random()<.5?'#3f7d3a':'#b59a5c';g.beginPath();g.ellipse(x,y,r,r*.6,Math.random()*3,0,7);g.fill()}
+ g.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<50;i++){g.beginPath();g.ellipse(Math.random()*1024,Math.random()*512,30+Math.random()*60,6,0,0,7);g.fill()}
+ return new THREE.CanvasTexture(c)}
+const earth=new THREE.Mesh(new THREE.SphereGeometry(5,64,64),new THREE.MeshPhongMaterial({map:tex(),shininess:20}));
+globe.add(earth);
+globe.add(new THREE.Mesh(new THREE.SphereGeometry(5.25,64,64),new THREE.MeshBasicMaterial({color:0x4fc3ff,transparent:true,opacity:.12,side:THREE.BackSide})));
+S.add(new THREE.AmbientLight(0x88aacc,.7));const sun=new THREE.DirectionalLight(0xffffff,1.1);sun.position.set(10,6,10);S.add(sun);
+// observation marker (lat/lon -> xyz)
+const ll=(la,lo,r)=>{la*=Math.PI/180;lo*=Math.PI/180;return new THREE.Vector3(r*Math.cos(la)*Math.sin(lo),r*Math.sin(la),r*Math.cos(la)*Math.cos(lo))};
+const target=ll(11,-40,5);
+const mk=new THREE.Mesh(new THREE.SphereGeometry(.07,12,12),new THREE.MeshBasicMaterial({color:0x5ff0ee}));mk.position.copy(target);globe.add(mk);
+const ring=new THREE.Mesh(new THREE.RingGeometry(.14,.17,32),new THREE.MeshBasicMaterial({color:0x5ff0ee,side:2}));ring.position.copy(target);ring.lookAt(0,0,0);globe.add(ring);
+const stars=new THREE.Points(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(Array.from({length:900},()=>(Math.random()-.5)*200),3)),new THREE.PointsMaterial({size:.25,color:0xffffff}));S.add(stars);
+
+/* ---------- UNDERWATER ---------- */
+const sea=new THREE.Group();sea.visible=false;S.add(sea);
+const surf=new THREE.Mesh(new THREE.PlaneGeometry(200,200,80,80),new THREE.MeshBasicMaterial({color:0x2fb6d8,wireframe:true,transparent:true,opacity:.5}));
+surf.rotation.x=-Math.PI/2;sea.add(surf);
+const N=70,terr=new THREE.PlaneGeometry(120,120,N,N);
+for(let i=0;i<terr.attributes.position.count;i++){const x=terr.attributes.position.getX(i),y=terr.attributes.position.getY(i);
+ const canyon=Math.min(1,Math.abs(x)/12);terr.attributes.position.setZ(i,canyon*(3+4*Math.sin(x*.3)*Math.cos(y*.25)+2*Math.sin(y*.7+x*.4)))}
+terr.computeVertexNormals();
+const seabed=new THREE.Mesh(terr,new THREE.MeshBasicMaterial({color:0x36b4c8,wireframe:true,transparent:true,opacity:.55}));
+seabed.rotation.x=-Math.PI/2;seabed.position.y=-60;sea.add(seabed);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(120,120),new THREE.MeshBasicMaterial({color:0x04202e}));floor.rotation.x=-Math.PI/2;floor.position.y=-60.2;sea.add(floor);
+const snow=new THREE.Points(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(Array.from({length:1500},(_,i)=>i%3==1?-Math.random()*65:(Math.random()-.5)*60),3)),new THREE.PointsMaterial({size:.12,color:0x9fe9f5,transparent:true,opacity:.6}));sea.add(snow);
+const rays=new THREE.Group();for(let i=0;i<7;i++){const m=new THREE.Mesh(new THREE.PlaneGeometry(2+Math.random()*2,60),new THREE.MeshBasicMaterial({color:0x8feaff,transparent:true,opacity:.07,side:2,depthWrite:false}));m.position.set((i-3)*5,-25,-8-Math.random()*10);m.rotation.z=.15;rays.add(m)}sea.add(rays);
+
+/* ---------- Procedural 3D fish (faces +X, tail waves along Z) ---------- */
+function makeFish(T, { color = 0x6f8fa8, belly = 0xdfeaf2, length = 7 } = {}) {
+  const HALF = 1.8;
+  const group = new T.Group();
+  const root = new T.Group();
+  root.scale.setScalar(length / (HALF * 2));
+  group.add(root);
+
+  // body: sphere -> tapered fish shape, with dark back / light belly
+  const bodyGeo = new T.SphereGeometry(1, 64, 40);
+  const p = bodyGeo.attributes.position;
+  const colors = new Float32Array(p.count * 3);
+  const cTop = new T.Color(color), cBelly = new T.Color(belly), tmp = new T.Color();
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i) * HALF;
+    let y = p.getY(i) * 0.75, z = p.getZ(i) * 0.45;
+    const k = Math.min(1, Math.max(0, (x + HALF) / 2.2));
+    const s = 0.22 + 0.78 * Math.sin(k * Math.PI / 2);
+    y *= s; z *= s;
+    p.setXYZ(i, x, y, z);
+    tmp.copy(cBelly).lerp(cTop, T.MathUtils.smoothstep(y, -0.35, 0.35));
+    colors.set([tmp.r, tmp.g, tmp.b], i * 3);
+  }
+  bodyGeo.setAttribute('color', new T.BufferAttribute(colors, 3));
+  bodyGeo.computeVertexNormals();
+  const basePos = Float32Array.from(p.array);
+
+  root.add(new T.Mesh(bodyGeo, new T.MeshStandardMaterial({
+    vertexColors: true, roughness: 0.35, metalness: 0.25,
+    emissive: 0x0a3a4a, emissiveIntensity: 0.8, transparent: true, opacity: 0.94 })));
+  root.add(new T.Mesh(bodyGeo, new T.MeshBasicMaterial({   // holographic wireframe overlay
+    color: 0x5ee7ff, wireframe: true, transparent: true, opacity: 0.14 })));
+
+  // fins
+  const finMat = (c) => new T.MeshStandardMaterial({
+    color: c, side: T.DoubleSide, transparent: true, opacity: 0.78, roughness: 0.5,
+    emissive: 0x0a3a4a, emissiveIntensity: 0.7 });
+
+  const tailShape = new T.Shape();
+  tailShape.moveTo(0, 0.12);
+  tailShape.quadraticCurveTo(-0.6, 0.35, -1.1, 0.95);
+  tailShape.quadraticCurveTo(-0.85, 0, -1.1, -0.95);
+  tailShape.quadraticCurveTo(-0.6, -0.35, 0, -0.12);
+  const tailPivot = new T.Group();
+  tailPivot.position.set(-HALF + 0.05, 0, 0);
+  tailPivot.add(new T.Mesh(new T.ShapeGeometry(tailShape, 24), finMat(color)));
+  root.add(tailPivot);
+
+  const dShape = new T.Shape();
+  dShape.moveTo(0.8, 0);
+  dShape.quadraticCurveTo(0.3, 0.75, -0.7, 0.55);
+  dShape.quadraticCurveTo(-0.6, 0.25, -0.9, 0);
+  const dorsal = new T.Mesh(new T.ShapeGeometry(dShape, 16), finMat(color));
+  dorsal.position.set(0, 0.62, 0);
+  root.add(dorsal);
+
+  const pShape = new T.Shape();
+  pShape.moveTo(0, 0);
+  pShape.quadraticCurveTo(-0.3, -0.55, -0.75, -0.45);
+  pShape.quadraticCurveTo(-0.45, -0.1, 0, 0);
+  const pGeo = new T.ShapeGeometry(pShape, 12);
+  const pecL = new T.Group(), pecR = new T.Group();
+  const mL = new T.Mesh(pGeo, finMat(belly)), mR = new T.Mesh(pGeo, finMat(belly));
+  mL.rotation.x = mR.rotation.x = Math.PI / 2;
+  pecL.add(mL); pecR.add(mR);
+  pecL.position.set(0.7, -0.2, 0.36); pecR.position.set(0.7, -0.2, -0.36);
+  root.add(pecL, pecR);
+
+  // eyes
+  const eyeGeo = new T.SphereGeometry(0.11, 16, 16), pupGeo = new T.SphereGeometry(0.06, 12, 12);
+  for (const side of [1, -1]) {
+    const eye = new T.Mesh(eyeGeo, new T.MeshStandardMaterial({ color: 0xffffff, emissive: 0x666666 }));
+    const pupil = new T.Mesh(pupGeo, new T.MeshBasicMaterial({ color: 0x000000 }));
+    pupil.position.set(0.05, 0, 0.05 * side);
+    eye.add(pupil); eye.position.set(1.15, 0.2, 0.28 * side); root.add(eye);
+  }
+
+  // swim animation: sine wave travelling from head to tail
+  const AMP = 0.35, FREQ = 1.6, SPEED = 6;
+  function update(time) {
+    const ph = time * SPEED, pos = bodyGeo.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+      const bx = basePos[i * 3];
+      let w = Math.min(1, Math.max(0, (0.4 - bx) / 2.2)); w *= w;
+      pos.setXYZ(i, bx, basePos[i * 3 + 1], basePos[i * 3 + 2] + Math.sin(bx * FREQ - ph) * AMP * w);
+    }
+    pos.needsUpdate = true;
+    bodyGeo.computeVertexNormals();
+    const tx = -HALF;
+    tailPivot.position.z = Math.sin(tx * FREQ - ph) * AMP;
+    tailPivot.rotation.y = -Math.atan(Math.cos(tx * FREQ - ph) * FREQ * AMP);
+    dorsal.rotation.x = Math.sin(ph * 0.5) * 0.05;
+    pecL.rotation.x = Math.sin(ph * 0.6) * 0.35;
+    pecR.rotation.x = -Math.sin(ph * 0.6) * 0.35;
+  }
+  return { group, update };
+}
+
+/* ---------- FISH ---------- */
+const fishRig=new THREE.Group();fishRig.visible=false;fishRig.position.set(0,-50,-12);sea.add(fishRig);
+const fishObj=makeFish(THREE,{length:4.8,color:0x16324f,belly:0xf59e0b});fishRig.add(fishObj.group);
+sea.add(new THREE.AmbientLight(0x88b0cc,1.4));
+const keyL=new THREE.DirectionalLight(0xbfe8ff,1.8);keyL.position.set(3,8,8);sea.add(keyL);
+const fishSpot=new THREE.PointLight(0x7fefff,2.2,35);fishSpot.position.set(0,-48,-7);sea.add(fishSpot);
+
+/* ---------- TIMELINE ---------- */
+let t0=null,phase='idle',camLook=new THREE.Vector3();
+C.position.set(0,0,17);
+const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2,clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,k)=>a+(b-a)*k;
+const rul=$('ruler');for(let d=0;d<=1600;d+=200){const s=document.createElement('span');s.style.top=(d/1600*100)+'%';s.textContent='-'+d+' m';rul.appendChild(s)}
+function graph(){const g=$('gr').getContext('2d');g.clearRect(0,0,220,70);g.strokeStyle='#5ff0ee';g.beginPath();for(let x=0;x<220;x+=4){const y=35+18*Math.sin(x*.05)+8*Math.sin(x*.19);x?g.lineTo(x,y):g.moveTo(x,y)}g.stroke()}
+graph();
+$('btn').onclick=()=>{if(phase!=='idle')return;phase='dive';t0=performance.now();$('ui').classList.add('hide');$('hud').style.opacity=1;$('ruler').classList.add('hide');$('read').classList.add('hide');$('step').textContent='ZOOMING TO OBSERVATION…'};
+function resetAll(){location.reload()}
+function show(id,on){$(id).classList.toggle('hide',!on)}
+
+function frame(now){requestAnimationFrame(frame);const T=t0?(now-t0)/1000:0,tt=now/1000;
+ if(phase==='idle'){globe.rotation.y+=.0012;stars.rotation.y+=.0002;const r=15+Math.sin(tt*.3)*.3;C.position.set(0,0,r);C.lookAt(0,0,0)}
+ else{
+  if(T<3.2){ // globe zoom to marker
+   const k=ease(clamp(T/3.2)),wp=target.clone().applyMatrix4(globe.matrixWorld);
+   const dir=wp.clone().normalize();C.position.lerpVectors(new THREE.Vector3(0,0,15),dir.clone().multiplyScalar(6.4),k);C.lookAt(lerp(0,wp.x,k),lerp(0,wp.y,k),lerp(0,wp.z,k));
+   ring.scale.setScalar(1+Math.sin(tt*6)*.2);
+   $('fade').style.opacity=T>2.4?clamp((T-2.4)/.8):0;
+  }else{
+   if(!sea.visible){sea.visible=true;globe.visible=false;stars.visible=false;fishRig.visible=true;S.background=new THREE.Color(0x0a5a78);S.fog=new THREE.FogExp2(0x062c40,.02);
+    $('ruler').classList.remove('hide');$('read').classList.remove('hide');$('step').textContent='DESCENDING'}
+   const u=T-3.2; // 0..
+   $('fade').style.opacity=clamp(1-u/1.2);
+   // descent 0..6s
+   const k=ease(clamp(u/6.0));C.position.set(Math.sin(u*.3)*1.2,lerp(6,-50,k),lerp(10,4,clamp(u/9.0)));
+   C.lookAt(0,C.position.y-lerp(1,3,k),-20);
+   const depth=Math.round(clamp(-C.position.y/56)*1500);
+   $('read').textContent=depth+' m';$('read').style.top=(clamp(depth/1600)*88+6)+'%';
+   const shade=clamp(u/7.0);S.background.setRGB(lerp(.04,.01,shade),lerp(.35,.07,shade),lerp(.47,.14,shade));S.fog.color.copy(S.background);
+   fishRig.visible=true;
+   const ends=u>6.0;
+   if(ends){show('tag',u>6.5);show('sp',u>7.0);show('tag2',u>7.5);show('sp2',u>7.0);$('ruler').classList.add('hide');$('read').classList.add('hide');$('step').textContent='OBSERVATION · SPECIES INTELLIGENCE';
+    const jk=ease(clamp((u-6.0)/2.5));C.position.z=lerp(4,-1,jk);
+    C.position.y=-50;C.lookAt(0,-50,-12);show('rst',u>8.0)}
+  }
+ }
+ // ambient animation
+ surf.geometry.attributes.position.needsUpdate=false;
+ if(sea.visible){surf.position.y=Math.sin(tt)*.15;rays.children.forEach((m,i)=>m.material.opacity=.05+.04*Math.sin(tt*.6+i));
+  const sp=snow.geometry.attributes.position;for(let i=0;i<sp.count;i++){let y=sp.getY(i)-.008;if(y<-65)y=0;sp.setY(i,y)}sp.needsUpdate=true;
+  const fa=tt*.35,frx=1.8,frz=1.2;
+  fishRig.position.set(Math.cos(fa)*frx,-50+Math.sin(tt*.8)*.25,-12+Math.sin(fa)*frz);
+  fishObj.group.rotation.y=-Math.atan2(Math.cos(fa)*frz,-Math.sin(fa)*frx);
+  fishObj.update(tt)}
+ R.render(S,C)}
+requestAnimationFrame(frame);
+</script></body></html>
