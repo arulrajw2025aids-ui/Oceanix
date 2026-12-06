@@ -260,7 +260,7 @@ const LiveMarineMap = () => {
     debounceRef.current = setTimeout(async () => {
       const bounds = map.getBounds();
       try {
-        const res = await fetch(`http://localhost:8000/api/demo/vessels?north=${bounds.getNorth()}&south=${bounds.getSouth()}&east=${bounds.getEast()}&west=${bounds.getWest()}`);
+        const res = await fetch(`/api/demo/vessels?north=${bounds.getNorth()}&south=${bounds.getSouth()}&east=${bounds.getEast()}&west=${bounds.getWest()}`);
         if (res.ok) {
           const data = await res.json();
           setTotalDemo(data.total || 0);

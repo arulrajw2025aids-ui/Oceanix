@@ -36,13 +36,13 @@ const FishingPressurePage = () => {
     setLoading(true);
     try {
       const [zonesRes, statsRes, alertsRes] = await Promise.all([
-        axios.get('http://localhost:8000/api/pressure/zones', {
+        axios.get('/api/pressure/zones', {
           headers: { Authorization: `Bearer ${token}` },
         }),
-        axios.get('http://localhost:8000/api/pressure/stats', {
+        axios.get('/api/pressure/stats', {
           headers: { Authorization: `Bearer ${token}` },
         }),
-        axios.get('http://localhost:8000/api/pressure/alerts', {
+        axios.get('/api/pressure/alerts', {
           headers: { Authorization: `Bearer ${token}` },
         }),
       ]);

@@ -9,11 +9,24 @@ load_dotenv()
 # regardless of which directory scripts are run from
 _backend_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _db_path = os.path.join(_backend_dir, "oceanix.db")
-SQLALCHEMY_DATABASE_URL = f"sqlite:///{_db_path}"
+SQLALCHEMY_DATABASE_URL = os.getenv("DATABASE_URL")
+if not SQLALCHEMY_DATABASE_URL:
+    if os.getenv("VERCEL"):
+        raise RuntimeError("DATABASE_URL must be configured for Vercel deployments.")
+    SQLALCHEMY_DATABASE_URL = f"sqlite:///{_db_path}"
 
-# SQLite requires check_same_thread=False
+if SQLALCHEMY_DATABASE_URL.startswith("postgres://"):
+    SQLALCHEMY_DATABASE_URL = SQLALCHEMY_DATABASE_URL.replace(
+        "postgres://", "postgresql://", 1
+    )
+
+connect_args = (
+    {"check_same_thread": False}
+    if SQLALCHEMY_DATABASE_URL.startswith("sqlite:")
+    else {}
+)
 engine = create_engine(
-    SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
+    SQLALCHEMY_DATABASE_URL, connect_args=connect_args
 )
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 

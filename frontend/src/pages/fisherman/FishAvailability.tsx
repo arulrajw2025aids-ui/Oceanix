@@ -74,7 +74,7 @@ const FishAvailability = () => {
     setIsSimulating(true);
     try {
       // 1. Fetch live vessels
-      const res = await fetch(`http://localhost:8000/api/demo/vessels?north=90&south=-90&east=180&west=-180`);
+      const res = await fetch(`/api/demo/vessels?north=90&south=-90&east=180&west=-180`);
       let vessels = [];
       if (res.ok) {
         const data = await res.json();

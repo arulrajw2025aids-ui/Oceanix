@@ -40,7 +40,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
           setUser(DEMO_USERS[token]);
         } else {
           try {
-            const res = await axios.get('http://localhost:8000/api/auth/me', {
+            const res = await axios.get('/api/auth/me', {
               headers: { Authorization: `Bearer ${token}` }
             });
             setUser(res.data);
@@ -61,7 +61,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     if (DEMO_USERS[token]) {
       setUser(DEMO_USERS[token]);
     } else {
-      const res = await axios.get('http://localhost:8000/api/auth/me', {
+      const res = await axios.get('/api/auth/me', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setUser(res.data);

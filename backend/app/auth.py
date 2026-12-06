@@ -11,7 +11,11 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-SECRET_KEY = os.getenv("JWT_SECRET", "super_secret_jwt_key_for_oceanix_demo_change_in_prod")
+SECRET_KEY = os.getenv("JWT_SECRET")
+if not SECRET_KEY:
+    if os.getenv("VERCEL"):
+        raise RuntimeError("JWT_SECRET must be configured for Vercel deployments.")
+    SECRET_KEY = "super_secret_jwt_key_for_oceanix_demo_change_in_prod"
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 # 1 day
 

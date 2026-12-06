@@ -1451,7 +1451,7 @@ const Ocean3DMap: React.FC<Ocean3DMapProps> = ({
           ) {
             const response =
               await axios.get(
-                `http://localhost:8000/api/environment/marine-grid?${queryParams.toString()}`,
+                `/api/environment/marine-grid?${queryParams.toString()}`,
                 config
               );
 
@@ -1472,7 +1472,7 @@ const Ocean3DMap: React.FC<Ocean3DMapProps> = ({
           ) {
             const response =
               await axios.get(
-                "http://localhost:8000/api/environment/pollution",
+                "/api/environment/pollution",
                 config
               );
 
@@ -1493,7 +1493,7 @@ const Ocean3DMap: React.FC<Ocean3DMapProps> = ({
           ) {
             const response =
               await axios.get(
-                `http://localhost:8000/api/environment/migration-paths?${queryParams.toString()}`,
+                `/api/environment/migration-paths?${queryParams.toString()}`,
                 config
               );
 

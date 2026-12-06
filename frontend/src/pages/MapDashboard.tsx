@@ -108,7 +108,9 @@ const MapDashboard = () => {
       setLoadingVessels(true);
       setVesselError(null);
       
-      ws = new WebSocket('ws://localhost:8000/ws/vessels');
+      const websocketUrl = new URL('/ws/vessels', window.location.href);
+      websocketUrl.protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+      ws = new WebSocket(websocketUrl);
       
       ws.onopen = () => {
         setLoadingVessels(false);

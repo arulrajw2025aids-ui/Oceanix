@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:8000/api/vessels';
+const API_BASE_URL = '/api/vessels';
 
 export interface DataDockedVessel {
   id: string;
@@ -48,7 +48,7 @@ export const fetchVesselLocation = async (imoOrMmsi: string): Promise<DataDocked
     if (error.response?.status === 404) {
       // Try Demo Search
       try {
-        const demoRes = await axios.get(`http://localhost:8000/api/demo/vessels/search`, {
+        const demoRes = await axios.get('/api/demo/vessels/search', {
            params: { query: imoOrMmsi }
         });
         const v = demoRes.data;

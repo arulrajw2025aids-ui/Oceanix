@@ -58,7 +58,7 @@ const LandingPage = () => {
   useEffect(() => {
     const fetchStats = async () => {
       try {
-        const res = await axios.get('http://localhost:8000/api/demo/landing-stats');
+        const res = await axios.get('/api/demo/landing-stats');
         if (Array.isArray(res.data)) {
           setStats(res.data);
         }

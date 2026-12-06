@@ -71,7 +71,7 @@ const MigrationMap: React.FC<MigrationMapProps> = ({
       try {
         setLoading(true);
         // Build query string based on provided props
-        let url = `http://localhost:8000/api/v1/migration/predict?forecast_days=${forecastDays}`;
+        let url = `/api/v1/migration/predict?forecast_days=${forecastDays}`;
         if (speciesId) url += `&species_id=${speciesId}`;
         else if (commonName) url += `&common_name=${commonName}`;
 

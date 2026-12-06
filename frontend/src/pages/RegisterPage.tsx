@@ -37,7 +37,7 @@ const RegisterPage = () => {
     
     setLoading(true);
     try {
-      await axios.post('http://localhost:8000/api/auth/register', {
+      await axios.post('/api/auth/register', {
         full_name: formData.full_name,
         email: formData.email,
         password: formData.password,

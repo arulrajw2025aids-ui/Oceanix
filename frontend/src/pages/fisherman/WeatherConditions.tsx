@@ -80,7 +80,7 @@ const WeatherConditions = () => {
         activeBoats: activeBoats.toString()
       });
 
-      const res = await fetch(`http://localhost:8000/api/environment/weather-forecast?${params}`);
+      const res = await fetch(`/api/environment/weather-forecast?${params}`);
       
       if (res.ok) {
         const json = await res.json();

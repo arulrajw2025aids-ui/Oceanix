@@ -76,7 +76,7 @@ export default function ProhibitionDecider() {
 
   const performAnalysis = async (currentRegion = region, currentSpecies = species, currentYear = year, currentMethod = method) => {
     try {
-      const res = await fetch('http://localhost:8000/api/prohibition/analyze', {
+      const res = await fetch('/api/prohibition/analyze', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ region: currentRegion, species: currentSpecies, year: currentYear, method: currentMethod })
@@ -132,7 +132,7 @@ export default function ProhibitionDecider() {
     }
 
     try {
-      const res = await fetch('http://localhost:8000/api/prohibition/generate-report', {
+      const res = await fetch('/api/prohibition/generate-report', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ 

@@ -94,7 +94,7 @@ const LoginPage = () => {
       formData.append('username', email);
       formData.append('password', password);
 
-      const response = await axios.post('http://localhost:8000/api/auth/login', formData, {
+      const response = await axios.post('/api/auth/login', formData, {
         headers: {
           'Content-Type': 'application/x-www-form-urlencoded',
         },
@@ -104,7 +104,7 @@ const LoginPage = () => {
       await login(token);
       
       // Fetch user to know role for redirect
-      const userRes = await axios.get('http://localhost:8000/api/auth/me', {
+      const userRes = await axios.get('/api/auth/me', {
         headers: { Authorization: `Bearer ${token}` }
       });
       
