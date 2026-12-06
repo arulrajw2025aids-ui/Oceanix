@@ -45,7 +45,6 @@ const Reveal = ({ children, delay = 0, className = "" }: { children: React.React
 };
 
 const LandingPage = () => {
-  const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [stats, setStats] = useState<any[]>([
     { label: 'Live Vessels', value: '127', trend: '+12 Active', color: 'text-white' },
@@ -73,19 +72,6 @@ const LandingPage = () => {
   const textBody = isVideoEnabled ? 'text-slate-300' : 'text-slate-500';
   const textLabel = isVideoEnabled ? 'text-white' : 'text-slate-700';
 
-  const navText = isScrolled || !isVideoEnabled ? 'text-slate-600' : 'text-white drop-shadow-md';
-  const navLogoText = isScrolled || !isVideoEnabled ? 'text-[#0B1527]' : 'text-white drop-shadow-md';
-  const navIconBg = isScrolled || !isVideoEnabled ? 'bg-[#0B1527] shadow-md' : 'bg-white shadow-lg';
-  const navIconColor = isScrolled || !isVideoEnabled ? 'text-white' : 'text-[#0B1527]';
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   return (
     <div className="min-h-screen text-slate-800 font-sans selection:bg-sky-200 selection:text-sky-900 overflow-x-hidden relative">
       
@@ -105,25 +91,25 @@ const LandingPage = () => {
       </div>
 
       {/* ── NAVIGATION ────────────────────────────────────────────── */}
-      <nav className={`fixed w-full z-50 transition-all duration-300 ${isScrolled || !isVideoEnabled ? 'bg-white/90 backdrop-blur-lg border-b border-slate-200 shadow-sm py-4' : 'bg-transparent py-6'}`}>
-        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <nav className="fixed inset-x-0 top-0 z-50 border-b border-slate-300/80 bg-slate-100/95 py-4 shadow-sm backdrop-blur-md">
+        <div className="max-w-7xl mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center gap-3">
-            <div className={`w-10 h-10 rounded-xl flex items-center justify-center transition-colors ${navIconBg}`}>
-              <Anchor className={`w-5 h-5 ${navIconColor}`} />
+            <div className="w-10 h-10 rounded-xl bg-[#0B1527] shadow-md flex items-center justify-center">
+              <Anchor className="w-5 h-5 text-white" />
             </div>
-            <span className={`text-2xl font-extrabold tracking-widest ${navLogoText}`}>OCEANIX</span>
+            <span className="text-2xl font-extrabold tracking-widest text-[#0B1527]">OCEANIX</span>
           </div>
 
           <div className="hidden md:flex items-center gap-8 text-sm font-bold">
-            <a href="#features" className={`hover:text-sky-400 transition-colors relative group ${navText}`}>
+            <a href="#features" className="text-slate-600 hover:text-sky-600 transition-colors relative group">
               Features
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-sky-500 transition-all group-hover:w-full"></span>
             </a>
-            <a href="#roles" className={`hover:text-sky-400 transition-colors relative group ${navText}`}>
+            <a href="#roles" className="text-slate-600 hover:text-sky-600 transition-colors relative group">
               Who It's For
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-sky-500 transition-all group-hover:w-full"></span>
             </a>
-            <a href="#platform" className={`hover:text-sky-400 transition-colors relative group ${navText}`}>
+            <a href="#platform" className="text-slate-600 hover:text-sky-600 transition-colors relative group">
               Platform
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-sky-500 transition-all group-hover:w-full"></span>
             </a>
@@ -131,16 +117,16 @@ const LandingPage = () => {
 
           <div className="hidden md:flex items-center gap-4">
             <LanguageSelector />
-            <Link to="/login" className={`px-5 py-2.5 text-[15px] font-bold hover:text-sky-400 transition-colors ${navText}`}>
+            <Link to="/login" className="px-5 py-2.5 text-[15px] font-bold text-slate-700 hover:text-sky-600 transition-colors">
               Login
             </Link>
-            <Link to="/login" className={`px-5 py-2.5 rounded-xl font-bold text-[15px] transition-all shadow-md ${isScrolled || !isVideoEnabled ? 'bg-[#0B1527] text-white hover:bg-sky-700 shadow-slate-300' : 'bg-white text-[#0B1527] hover:bg-slate-100 shadow-black/20'}`}>
+            <Link to="/login" className="px-5 py-2.5 rounded-xl bg-[#0B1527] text-white font-bold text-[15px] transition-all shadow-md hover:bg-sky-800">
               Launch Dashboard
             </Link>
           </div>
 
-          <button className="md:hidden" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
-            {mobileMenuOpen ? <X className={`w-6 h-6 ${navLogoText}`} /> : <Menu className={`w-6 h-6 ${navLogoText}`} />}
+          <button className="md:hidden text-[#0B1527]" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
 
