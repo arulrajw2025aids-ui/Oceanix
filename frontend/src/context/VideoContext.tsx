@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect, type ReactNode } from 'react';
+import React, { createContext, useContext, useState, type ReactNode } from 'react';
 
 interface VideoContextType {
   isVideoEnabled: boolean;
@@ -8,14 +8,7 @@ interface VideoContextType {
 const VideoContext = createContext<VideoContextType | undefined>(undefined);
 
 export function VideoProvider({ children }: { children: ReactNode }) {
-  const [isVideoEnabled, setIsVideoEnabled] = useState<boolean>(() => {
-    const saved = localStorage.getItem('oceanix_video_enabled');
-    return saved !== null ? JSON.parse(saved) : false;
-  });
-
-  useEffect(() => {
-    localStorage.setItem('oceanix_video_enabled', JSON.stringify(isVideoEnabled));
-  }, [isVideoEnabled]);
+  const [isVideoEnabled, setIsVideoEnabled] = useState(false);
 
   const toggleVideo = () => setIsVideoEnabled(prev => !prev);
 

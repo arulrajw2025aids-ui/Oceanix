@@ -46,6 +46,8 @@ const Reveal = ({ children, delay = 0, className = "" }: { children: React.React
 
 const LandingPage = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [shouldLoadLowerVideo, setShouldLoadLowerVideo] = useState(false);
+  const lowerVideoSectionRef = useRef<HTMLElement>(null);
   const [stats, setStats] = useState<any[]>([
     { label: 'Live Vessels', value: '127', trend: '+12 Active', color: 'text-white' },
     { label: 'Tuna Forecast', value: '84%', trend: 'High Probability', color: 'text-emerald-400' },
@@ -53,6 +55,21 @@ const LandingPage = () => {
     { label: 'Pressure Zones', value: '3', trend: 'Conservation Alert', color: 'text-rose-400' },
   ]);
   const { isVideoEnabled } = useVideo();
+
+  useEffect(() => {
+    const section = lowerVideoSectionRef.current;
+    if (!section) return;
+
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setShouldLoadLowerVideo(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: '200px' });
+
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const fetchStats = async () => {
@@ -84,6 +101,7 @@ const LandingPage = () => {
             muted
             loop
             playsInline
+            preload="none"
             className="w-full h-full object-cover"
           />
         )}
@@ -423,16 +441,18 @@ const LandingPage = () => {
 
       {/* ── Cinematic Video 2 ────────────────────────────────── */}
       <section 
+        ref={lowerVideoSectionRef}
         className={`relative w-full h-[50vh] overflow-hidden ${isVideoEnabled ? 'bg-[#0B1527]' : 'bg-slate-900'}`}
         style={{ maskImage: 'linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)', WebkitMaskImage: 'linear-gradient(to bottom, transparent, black 15%, black 85%, transparent)' }}
       >
-        {isVideoEnabled && (
+        {isVideoEnabled && shouldLoadLowerVideo && (
           <video
             src="/video2.mp4"
             autoPlay
             muted
             loop
             playsInline
+            preload="none"
             className="w-full h-full object-cover absolute inset-0"
           />
         )}
