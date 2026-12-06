@@ -188,7 +188,6 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
     let mouseVec: THREE.Vector2 | null = null;
     let camAnim: any = null;
     let pointMeta: any[] = [];
-    let obsData: any[] = [];
     let selectedDotIndex: number | null = null;
     let selectedMarkerGroup: THREE.Group | null = null;
     let pulseRing: THREE.Mesh | null = null;
@@ -197,6 +196,7 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
     let migrationArcsGroup: THREE.Group | null = null;
     let migrationData: any[] = [];
     let globalLandMask: any = null;
+    let landMaskBounds: number[][] = [];
     let isPointerDown = false;
     
     // Dive State
@@ -233,16 +233,25 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
       return { lat, lon };
     }
 
-    
+    function isOnLand(longitude: number, latitude: number) {
+      if (!globalLandMask) return false;
 
-    
+      const point = turf.point([longitude, latitude]);
+      return globalLandMask.features.some((feature: any, index: number) => {
+        const bounds = landMaskBounds[index];
+        return bounds &&
+          longitude >= bounds[0] && longitude <= bounds[2] &&
+          latitude >= bounds[1] && latitude <= bounds[3] &&
+          turf.booleanPointInPolygon(point, feature);
+      });
+    }
 
     function buildSpeciesPins(radius: number, records: any[]) {
       if (!records || records.length === 0) return new THREE.InstancedMesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial(), 0);
       
       const count = records.length;
       
-      // Pin shape (4-sided cone / pyramid) to make spinning visible
+      // Pin shape (4-sided cone / pyramid) stays visible against the globe.
       const geometry = new THREE.ConeGeometry(0.008, 0.035, 4);
       geometry.translate(0, 0.0175, 0); // shift up so tip is at origin
       geometry.rotateX(Math.PI / 2); // align to Z axis which points outward from globe
@@ -266,7 +275,7 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
          const col = new THREE.Color(speciesColor(species));
 
          // Add Start Pin if in ocean
-         if (!globalLandMask || !globalLandMask.features.some((f: any) => turf.booleanPointInPolygon(turf.point([record.start_lon, record.start_lat]), f))) {
+         if (!isOnLand(record.start_lon, record.start_lat)) {
            let [x, y, z] = latLonToXYZ(record.start_lat, record.start_lon, radius);
            pts.push(x, y, z);
            dummy.position.set(x, y, z);
@@ -286,7 +295,7 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
          }
 
          // Add End Pin if in ocean
-         if (!globalLandMask || !globalLandMask.features.some((f: any) => turf.booleanPointInPolygon(turf.point([record.end_lon, record.end_lat]), f))) {
+         if (!isOnLand(record.end_lon, record.end_lat)) {
            let [x, y, z] = latLonToXYZ(record.end_lat, record.end_lon, radius);
            pts.push(x, y, z);
            dummy.position.set(x, y, z);
@@ -323,6 +332,10 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
 
       const materialHistorical = new THREE.LineBasicMaterial({ color: 0x64748b, transparent: true, opacity: 0.2 });
       const materialPrediction = new THREE.LineBasicMaterial({ color: 0x0ea5e9, transparent: true, opacity: 0.6, linewidth: 2 });
+      const historicalPositions: number[] = [];
+      const predictionPositions: number[] = [];
+      const historicalRecords: any[] = [];
+      const predictionRecords: any[] = [];
 
       records.forEach(record => {
         const isPrediction = record.predicted_year === 2025;
@@ -344,15 +357,42 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
 
         // Create a smooth curve
         const curve = new THREE.CatmullRomCurve3(pts);
-        const curvePoints = curve.getPoints(50);
-        const geometry = new THREE.BufferGeometry().setFromPoints(curvePoints);
-        
-        const line = new THREE.Line(geometry, isPrediction ? materialPrediction : materialHistorical);
-        line.userData = { data: record, isPrediction };
-        group.add(line);
+        const curvePoints = curve.getPoints(12);
+        const positions = isPrediction ? predictionPositions : historicalPositions;
+        const segmentRecords = isPrediction ? predictionRecords : historicalRecords;
+
+        for (let i = 0; i < curvePoints.length - 1; i++) {
+          const start = curvePoints[i];
+          const end = curvePoints[i + 1];
+          positions.push(start.x, start.y, start.z, end.x, end.y, end.z);
+          segmentRecords.push(record);
+        }
       });
 
+      const addSegments = (positions: number[], segmentRecords: any[], material: THREE.LineBasicMaterial, isPrediction: boolean) => {
+        if (positions.length === 0) return;
+
+        const geometry = new THREE.BufferGeometry();
+        geometry.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
+        geometry.computeBoundingSphere();
+
+        const lines = new THREE.LineSegments(geometry, material);
+        lines.userData = { records: segmentRecords, isPrediction };
+        group.add(lines);
+      };
+
+      addSegments(historicalPositions, historicalRecords, materialHistorical, false);
+      addSegments(predictionPositions, predictionRecords, materialPrediction, true);
       return group;
+    }
+
+    function getMigrationHitData(hit: THREE.Intersection) {
+      const segmentIndex = Math.floor((hit.index ?? 0) / 2);
+      const records = hit.object.userData.records as any[] | undefined;
+      return {
+        data: records?.[segmentIndex],
+        isPrediction: Boolean(hit.object.userData.isPrediction)
+      };
     }
 
     function init3D() {
@@ -365,8 +405,8 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
       camera = new THREE.PerspectiveCamera(45, e.clientWidth / e.clientHeight, 0.001, 100);
       camera.position.z = 3;
       renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
       renderer.setSize(e.clientWidth, e.clientHeight);
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       e.appendChild(renderer.domElement);
       
       globeGroup = new THREE.Group();
@@ -529,33 +569,6 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
         earthPoints.rotation.y = earth.rotation.y;
         if (wireframeMesh) wireframeMesh.rotation.y = earth.rotation.y;
         if (migrationArcsGroup) migrationArcsGroup.rotation.y = earth.rotation.y;
-      }
-      
-      // Make pins spin
-      if (!isDiving && earthPoints) {
-        const time = animationTime * 0.002;
-        const dummy = new THREE.Object3D();
-        for (let i = 0; i < pointMeta.length; i++) {
-          const meta = pointMeta[i];
-          const [x, y, z] = latLonToXYZ(meta.latitude, meta.longitude, 1.02);
-          dummy.position.set(x, y, z);
-          // normal vector pointing outwards
-          const normal = new THREE.Vector3(x, y, z).normalize();
-          // quaternion pointing outwards
-          dummy.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), normal);
-          // add local spin around Z axis (which is outward)
-          dummy.rotateZ(time);
-          
-          if (meta.isHiddenByDepth) {
-            dummy.scale.set(0, 0, 0);
-          } else {
-            dummy.scale.set(1, 1, 1);
-          }
-          
-          dummy.updateMatrix();
-          earthPoints.setMatrixAt(i, dummy.matrix);
-        }
-        earthPoints.instanceMatrix.needsUpdate = true;
       }
 
       // Leftover code removed
@@ -1073,8 +1086,7 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
           }
         } else if (lineHits.length > 0) {
           const hit = lineHits[0];
-          const data = hit.object.userData.data;
-          const isPred = hit.object.userData.isPrediction;
+          const { data, isPrediction: isPred } = getMigrationHitData(hit);
           if (data) {
             hoveredDotIndex = -1;
             renderer.domElement.style.cursor = "pointer";
@@ -1128,8 +1140,8 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
         return;
       } else if (lineHits.length > 0) {
         const hit = lineHits[0];
-        const data = hit.object.userData.data;
-        showMigrationDetail(data, hit.object.userData.isPrediction);
+        const { data, isPrediction } = getMigrationHitData(hit);
+        if (data) showMigrationDetail(data, isPrediction);
         return;
       }
 
@@ -1307,12 +1319,13 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
          for (let i = 0; i < pointMeta.length; i++) {
            const meta = pointMeta[i];
            const d = Number(meta.depth) || 50;
-           
-           if (d < minDepth || d > maxDepth) {
-             meta.isHiddenByDepth = true;
-           } else {
-             meta.isHiddenByDepth = false;
-           }
+
+           meta.isHiddenByDepth = d < minDepth || d > maxDepth;
+           earthPoints.getMatrixAt(i, dummy.matrix);
+           dummy.matrix.decompose(dummy.position, dummy.quaternion, dummy.scale);
+           dummy.scale.setScalar(meta.isHiddenByDepth ? 0 : 1);
+           dummy.updateMatrix();
+           earthPoints.setMatrixAt(i, dummy.matrix);
          }
          earthPoints.instanceMatrix.needsUpdate = true;
       }
@@ -1361,13 +1374,12 @@ const OceanGlobe3D: React.FC<OceanGlobe3DProps> = ({
 
     // Initialize
     Promise.all([
-      fetch('/api/observations').then(r => r.json()).catch(() => []),
       fetch('/data/fish_migration_dataset.json').then(r => r.json()).catch(() => []),
       fetch('/data/land_mask.geojson').then(r => r.json()).catch(() => null)
-    ]).then(([obs, migration, landMask]) => {
-      obsData = obs;
+    ]).then(([migration, landMask]) => {
       migrationData = migration;
       globalLandMask = landMask;
+      landMaskBounds = globalLandMask?.features?.map((feature: any) => turf.bbox(feature)) ?? [];
       if (Array.isArray(migration) && migration.length > 0) {
         const unique = Array.from(new Set(migration.map((m: any) => m.common_name).filter(Boolean))) as string[];
         if (unique.length > 0) {

@@ -1,39 +1,40 @@
 import { BrowserRouter, Routes, Route, Navigate, Outlet } from 'react-router-dom';
-import LandingPage from './pages/LandingPage';
-import LoginPage from './pages/LoginPage';
-import RegisterPage from './pages/RegisterPage';
 import DashboardLayout from './layouts/DashboardLayout';
 import AuthContext, { AuthProvider } from './auth/AuthContext';
 import { VideoProvider } from './context/VideoContext';
-import { useContext } from 'react';
+import { lazy, Suspense, useContext } from 'react';
 
-// Fisherman Pages
-import FishermanOverview from './pages/fisherman/FishermanOverview';
-import LiveMarineMap from './pages/fisherman/LiveMarineMap';
-import FishAvailability from './pages/fisherman/FishAvailability';
-import ProhibitionDecider from './pages/fisherman/ProhibitionDecider';
-import FishingZones from './pages/fisherman/FishingZones';
-import WeatherConditions from './pages/fisherman/WeatherConditions';
-import TripPlanner from './pages/fisherman/TripPlanner';
-import MarketPrices from './pages/fisherman/MarketPrices';
-import FishermanAbout from './pages/fisherman/FishermanAbout';
+const LandingPage = lazy(() => import('./pages/LandingPage'));
+const LoginPage = lazy(() => import('./pages/LoginPage'));
+const RegisterPage = lazy(() => import('./pages/RegisterPage'));
+const FishermanOverview = lazy(() => import('./pages/fisherman/FishermanOverview'));
+const LiveMarineMap = lazy(() => import('./pages/fisherman/LiveMarineMap'));
+const FishAvailability = lazy(() => import('./pages/fisherman/FishAvailability'));
+const ProhibitionDecider = lazy(() => import('./pages/fisherman/ProhibitionDecider'));
+const FishingZones = lazy(() => import('./pages/fisherman/FishingZones'));
+const WeatherConditions = lazy(() => import('./pages/fisherman/WeatherConditions'));
+const TripPlanner = lazy(() => import('./pages/fisherman/TripPlanner'));
+const MarketPrices = lazy(() => import('./pages/fisherman/MarketPrices'));
+const FishermanAbout = lazy(() => import('./pages/fisherman/FishermanAbout'));
+const ExporterOverview = lazy(() => import('./pages/exporter/ExporterOverview'));
+const MarketIntelligence = lazy(() => import('./pages/exporter/MarketIntelligence'));
+const PriceForecast = lazy(() => import('./pages/exporter/PriceForecast'));
+const SupplierNetwork = lazy(() => import('./pages/exporter/SupplierNetwork'));
+const LogisticsPorts = lazy(() => import('./pages/exporter/LogisticsPorts'));
+const ExportInsights = lazy(() => import('./pages/exporter/ExportInsights'));
+const ResearcherOverview = lazy(() => import('./pages/researcher/ResearcherOverview'));
+const SpeciesIntelligence = lazy(() => import('./pages/researcher/SpeciesIntelligence'));
+const OceanGlobe3D = lazy(() => import('./components/OceanGlobe3D'));
+const MigrationAnalytics = lazy(() => import('./pages/researcher/MigrationAnalytics'));
+const PollutionMonitoring = lazy(() => import('./pages/researcher/PollutionMonitoring'));
+const BiodiversityAnalytics = lazy(() => import('./pages/researcher/BiodiversityAnalytics'));
+const DataExplorer = lazy(() => import('./pages/researcher/DataExplorer'));
 
-// Exporter Pages
-import ExporterOverview from './pages/exporter/ExporterOverview';
-import MarketIntelligence from './pages/exporter/MarketIntelligence';
-import PriceForecast from './pages/exporter/PriceForecast';
-import SupplierNetwork from './pages/exporter/SupplierNetwork';
-import LogisticsPorts from './pages/exporter/LogisticsPorts';
-import ExportInsights from './pages/exporter/ExportInsights';
-
-// Researcher Pages
-import ResearcherOverview from './pages/researcher/ResearcherOverview';
-import SpeciesIntelligence from './pages/researcher/SpeciesIntelligence';
-import OceanGlobe3D from './components/OceanGlobe3D';
-import MigrationAnalytics from './pages/researcher/MigrationAnalytics';
-import PollutionMonitoring from './pages/researcher/PollutionMonitoring';
-import BiodiversityAnalytics from './pages/researcher/BiodiversityAnalytics';
-import DataExplorer from './pages/researcher/DataExplorer';
+const RouteLoading = () => (
+  <div role="status" aria-label="Loading page" className="h-screen w-screen flex items-center justify-center bg-background">
+    <div className="w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin" />
+  </div>
+);
 
 // Protected Route wrapper
 const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
@@ -88,6 +89,7 @@ function App() {
     <VideoProvider>
       <AuthProvider>
         <BrowserRouter>
+          <Suspense fallback={<RouteLoading />}>
           <Routes>
             <Route path="/" element={<LandingPage />} />
             <Route path="/login" element={<LoginPage />} />
@@ -136,6 +138,7 @@ function App() {
 
             </Route>
           </Routes>
+          </Suspense>
         </BrowserRouter>
       </AuthProvider>
     </VideoProvider>

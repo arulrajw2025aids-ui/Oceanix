@@ -65,19 +65,7 @@ const DashboardLayout = () => {
     }
   };
   return (
-    <div className="flex h-screen overflow-hidden relative">
-      {/* Dashboard Background Video */}
-      <video 
-        src="/video4.mp4" 
-        autoPlay 
-        loop 
-        muted 
-        playsInline 
-        preload="auto" 
-        className="absolute inset-0 w-full h-full object-cover -z-30 opacity-80"
-      />
-      {/* Subtle overlay to soften the video for dashboard content */}
-      <div className="absolute inset-0 bg-sky-50/60 backdrop-blur-[2px] -z-20" />
+    <div className="flex h-screen overflow-hidden relative bg-sky-50">
       {/* Mobile sidebar overlay */}
       {sidebarOpen && (
         <div 
